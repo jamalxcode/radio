@@ -202,6 +202,7 @@ function openSettings() {
   $('#sTimeout').value = s.timeoutSec;
   $('#sAutoSkip').checked = s.autoSkip;
   $('#sAutoTest').checked = s.autoTest;
+  $('#sBuffer').value = String(s.bufferSec ?? DEFAULT_SETTINGS.bufferSec);
   $('#sConc').value = s.concurrency;
   const cur = S.lists.find(p => p.id === S.ui.currentId);
   $('#curListName').textContent = cur ? `Open list: ${cur.name} (${cur.count} stations)` : 'No list open';
@@ -271,6 +272,7 @@ function wire() {
       timeoutSec: clamp($('#sTimeout').value, 3, 120, d.timeoutSec),
       autoSkip: $('#sAutoSkip').checked,
       autoTest: $('#sAutoTest').checked,
+      bufferSec: clamp($('#sBuffer').value, 0, 30, d.bufferSec),
       concurrency: clamp($('#sConc').value, 1, 16, d.concurrency),
     };
     DB.put('kv', S.settings, 'settings');

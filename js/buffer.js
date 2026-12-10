@@ -1,0 +1,243 @@
+'use strict';
+/* =========================================================================
+   Buffered playback for MP3 and AAC streams (Media Source Extensions).
+   The page downloads the stream itself and feeds it to the <audio> element,
+   so it decides how much is buffered: playback starts once a cushion of a few
+   seconds is ready, and a connection that drops is reopened quietly while the
+   cushion keeps playing. It can also hand over to a backup link without a gap.
+   Needs a server that allows web pages to read the stream (CORS), or the relay;
+   otherwise player.js falls back to the browser's own player.
+   ========================================================================= */
+const MSE = window.MediaSource;
+const BUFFER_KEEP_BEHIND = 30;                       // seconds of already-played audio kept (for small rewinds); older data is freed
+const MSE_RETRY_DELAYS = [300, 1000, 2000, 3000, 4000, 5000]; // reopening a dropped connection while the cushion plays
+const TAIL_BYTES = 512;                                       // last bytes received, to find where a reopened stream overlaps
+
+// Seconds of audio ready after the playhead (works for every engine).
+function bufferedAhead() {
+  const b = audio.buffered, t = audio.currentTime;
+  for (let i = 0; i < b.length; i++) if (b.start(i) <= t + 0.5 && b.end(i) > t) return b.end(i) - t;
+  return 0;
+}
+
+// The MSE type for a stream, from its Content-Type or, failing that, its first bytes. '' if not MP3/AAC.
+function mseMime(contentType, bytes) {
+  const ct = (contentType || '').toLowerCase();
+  if (/ogg|opus|flac|wav|vorbis|mpegurl|x-scpls|html|text/.test(ct)) return '';
+  if (/aac|mp4a/.test(ct)) return 'audio/aac';
+  if (/mpeg|mp3/.test(ct)) return 'audio/mpeg';
+  if (bytes[0] === 0x49 && bytes[1] === 0x44 && bytes[2] === 0x33) return 'audio/mpeg'; // ID3 tag
+  for (let i = 0; i + 1 < Math.min(bytes.length, 4096); i++) {
+    if (bytes[i] === 0xff && (bytes[i + 1] & 0xe0) === 0xe0) {
+      const layer = (bytes[i + 1] >> 1) & 3;
+      if (layer === 0 && (bytes[i + 1] & 0xf0) === 0xf0) return 'audio/aac'; // ADTS
+      if (layer) return 'audio/mpeg';
+    }
+  }
+  return '';
+}
+
+// Whether to try buffered playback for this URL (the browser supports it, and this link hasn't refused before).
+function mseUsable(url, h) {
+  if (!MSE || typeof MSE.isTypeSupported !== 'function') return false;
+  if (h?.mse === false) return false;
+  if (location.protocol === 'https:' && /^http:/i.test(url)) return false; // the page can't read plain-HTTP streams
+  return MSE.isTypeSupported('audio/mpeg') || MSE.isTypeSupported('audio/aac');
+}
+
+// Where `needle` first occurs in `hay`, or -1.
+function findBytes(hay, needle) {
+  const first = needle[0], last = hay.length - needle.length;
+  outer: for (let i = hay.indexOf(first); i !== -1 && i <= last; i = hay.indexOf(first, i + 1)) {
+    for (let j = 1; j < needle.length; j++) if (hay[i + j] !== needle[j]) continue outer;
+    return i;
+  }
+  return -1;
+}
+
+const concatBytes = parts => {
+  if (parts.length === 1) return parts[0];
+  const out = new Uint8Array(parts.reduce((n, p) => n + p.length, 0));
+  let o = 0;
+  for (const p of parts) { out.set(p, o); o += p.length; }
+  return out;
+};
+
+/* One buffered stream on the shared <audio>. events: onFatal(msg), onLost(), onRecovered().
+   start() resolves true once the SourceBuffer is fed, or false when this stream can't be played this way. */
+function mseStream(url, events = {}) {
+  const st = { dead: false, url, ms: null, sb: null, objUrl: '', mime: '', queue: [], cur: null, gen: 0, reconnecting: false, reconnects: 0, bytes: 0, tail: null };
+  const once = (target, type) => new Promise(res => target.addEventListener(type, res, { once: true }));
+
+  async function open(u) {
+    const ctl = new AbortController();
+    const res = await fetch(u, { signal: ctl.signal, cache: 'no-store' });
+    if (!res.ok || !res.body) { ctl.abort(); throw new Error(`HTTP ${res.status}`); }
+    const reader = res.body.getReader();
+    const parts = [];
+    let n = 0;
+    while (n < 2048) { // enough to recognise MP3 or AAC
+      const { done, value } = await reader.read();
+      if (done) break;
+      parts.push(value); n += value.length;
+    }
+    if (!n) { ctl.abort(); throw new Error('Empty stream'); }
+    const first = concatBytes(parts);
+    return { ctl, reader, first, mime: mseMime(res.headers.get('content-type'), first) };
+  }
+
+  function flush() {
+    const sb = st.sb;
+    if (st.dead || !sb || sb.updating) return;
+    // Free audio that played a while ago, so a long listen doesn't fill the memory.
+    const b = sb.buffered;
+    if (b.length && audio.currentTime - b.start(0) > BUFFER_KEEP_BEHIND + 15) {
+      try { sb.remove(b.start(0), audio.currentTime - BUFFER_KEEP_BEHIND); return; } catch { /* try appending instead */ }
+    }
+    if (!st.queue.length) return;
+    const data = concatBytes(st.queue);
+    st.queue = [];
+    try {
+      sb.appendBuffer(data);
+    } catch (e) {
+      if (e.name === 'QuotaExceededError' && b.length && audio.currentTime - b.start(0) > 5) {
+        st.queue.unshift(data);
+        try { sb.remove(b.start(0), audio.currentTime - 3); } catch { /* nothing left to free */ }
+      } else if (e.name !== 'QuotaExceededError') {
+        events.onFatal?.('The stream’s audio couldn’t be decoded');
+      } // quota still full: this chunk is dropped
+    }
+  }
+  const push = chunk => {
+    if (!chunk.length) return;
+    st.bytes += chunk.length;
+    st.tail = chunk.length >= TAIL_BYTES ? chunk.slice(-TAIL_BYTES) : concatBytes([st.tail || new Uint8Array(0), chunk]).slice(-TAIL_BYTES);
+    st.queue.push(chunk);
+    flush();
+  };
+
+  /* A reopened connection starts with a burst of the server's recent audio, which overlaps what we already have.
+     Find the last bytes we received in it and keep only what follows, so nothing is heard twice. True if found. */
+  async function skipOverlap(c) {
+    if (!st.tail || st.tail.length < TAIL_BYTES) return false;
+    let buf = c.first;
+    const t0 = performance.now();
+    for (;;) {
+      const i = findBytes(buf, st.tail);
+      if (i !== -1) { c.first = buf.subarray(i + st.tail.length); return true; }
+      if (buf.length > 262144 || performance.now() - t0 > 1500) { c.first = buf; return false; }
+      const { done, value } = await c.reader.read();
+      if (done) { c.first = buf; return false; }
+      buf = concatBytes([buf, value]);
+    }
+  }
+
+  // Wait until everything queued has gone in, then (for a new connection) switch type if needed and reset the parser,
+  // unless the new bytes continue exactly where the old ones stopped.
+  async function settle(newMime, continues = false) {
+    while (!st.dead) {
+      if (!st.sb.updating && st.queue.length) flush();
+      if (st.sb.updating) await once(st.sb, 'updateend');
+      else break; // nothing in flight (and anything that couldn't go in was dropped)
+    }
+    if (st.dead) return false;
+    if (newMime && newMime !== st.mime) {
+      if (!st.sb.changeType || !MSE.isTypeSupported(newMime)) return false;
+      try { st.sb.changeType(newMime); st.mime = newMime; } catch { return false; }
+    }
+    if (!continues) try { st.sb.abort(); } catch { /* not open any more */ } // a new stream; in sequence mode it follows on seamlessly
+    return true;
+  }
+
+  function attach(c) {
+    st.cur = c;
+    push(c.first);
+    (async () => {
+      try {
+        for (;;) {
+          const { done, value } = await c.reader.read();
+          if (st.dead || st.cur !== c) return;
+          if (done) break;
+          push(value);
+        }
+      } catch { if (st.dead || st.cur !== c) return; }
+      if (!st.dead && st.cur === c) lost();
+    })();
+  }
+
+  // The connection ended or broke: reopen it while the cushion plays. Gives up after a few tries.
+  async function lost() {
+    if (st.reconnecting) return;
+    st.reconnecting = true;
+    st.cur = null;
+    const gen = st.gen;
+    events.onLost?.();
+    for (const wait of MSE_RETRY_DELAYS) {
+      await new Promise(r => setTimeout(r, wait));
+      if (st.dead || gen !== st.gen) return;
+      try {
+        const c = await open(st.url);
+        if (st.dead || gen !== st.gen) { c.ctl.abort(); return; }
+        const continues = c.mime === st.mime && (await skipOverlap(c));
+        if (st.dead || gen !== st.gen) { c.ctl.abort(); return; }
+        if (!(await settle(c.mime, continues))) { c.ctl.abort(); break; }
+        st.reconnecting = false;
+        st.reconnects++;
+        attach(c);
+        events.onRecovered?.();
+        return;
+      } catch { /* still down: wait and try again */ }
+    }
+    st.reconnecting = false;
+    if (!st.dead && gen === st.gen) events.onFatal?.('The stream dropped and didn’t come back');
+  }
+
+  return {
+    async start() {
+      let c;
+      try { c = await open(url); } catch { return false; } // CORS refused, offline, HTTP error: use the browser's player
+      if (st.dead) { c.ctl.abort(); return false; }
+      if (!c.mime || !MSE.isTypeSupported(c.mime)) { c.ctl.abort(); return false; }
+      st.ms = new MSE();
+      st.objUrl = URL.createObjectURL(st.ms);
+      audio.src = st.objUrl;
+      await once(st.ms, 'sourceopen');
+      if (st.dead) { c.ctl.abort(); return false; }
+      try {
+        st.sb = st.ms.addSourceBuffer(c.mime);
+        st.sb.mode = 'sequence'; // streams have no timestamps: frames simply follow each other
+      } catch { c.ctl.abort(); return false; }
+      st.mime = c.mime;
+      st.sb.addEventListener('updateend', flush);
+      attach(c);
+      return true;
+    },
+    // Switch to another link without a gap: its audio follows on from what's already buffered.
+    async handover(u) {
+      if (st.dead || !st.sb) return false;
+      let c;
+      try { c = await open(u); } catch { return false; }
+      if (st.dead) { c.ctl.abort(); return false; }
+      const old = st.cur;
+      st.gen++; st.cur = null; st.reconnecting = false;
+      old?.ctl.abort();
+      // A backup link often carries the very same stream: skip what we already have, as on a reconnect.
+      const continues = c.mime === st.mime && (await skipOverlap(c));
+      if (st.dead) { c.ctl.abort(); return false; }
+      if (!(await settle(c.mime, continues))) { c.ctl.abort(); return false; }
+      st.url = u;
+      attach(c);
+      return true;
+    },
+    get reconnecting() { return st.reconnecting; },
+    get reconnects() { return st.reconnects; },
+    destroy() {
+      st.dead = true;
+      st.gen++;
+      st.cur?.ctl.abort();
+      st.cur = null;
+      st.queue = [];
+      if (st.objUrl) URL.revokeObjectURL(st.objUrl);
+    },
+  };
+}

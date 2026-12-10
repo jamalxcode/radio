@@ -30,7 +30,8 @@ The scripts in `js/` are classic scripts sharing one global scope, loaded in ord
 - `core.js`: storage (IndexedDB `indexedDB.open('m3u-radio', 1)`), helpers, app state `S`.
 - `lists.js`: list sources, M3U/PLS parsing, the Add-list dialog.
 - `health.js`: status badges and the stream tester (brief sampling, per-server limits, bitrate from frame headers, muted `<audio>` fallback for CORS-blocked servers; results re-checked after 6 h).
-- `player.js`: playback, reconnect (up to 3 times, then backup links), pause/mute, Media Session.
+- `buffer.js`: buffered playback for MP3/AAC via Media Source Extensions (`mseStream()`): fetches the stream itself (needs CORS or the relay), reopens dropped connections while the cushion plays and skips the overlapping burst (`skipOverlap()`), hands over to another link without a gap (`handover()`); `bufferedAhead()` for any engine.
+- `player.js`: playback (engines `mse`, `native`, `hls`), the start-up cushion (`cushion()`, `S.settings.bufferSec`, default 6 s), the buffer watch that switches links early (`switchEarly()`), reconnect (up to 3 times, then backup links), pause/mute, Media Session.
 - `nowplaying.js`: song titles (SomaFM API, HLS ID3, ICY metadata, Icecast `status-json.xsl`, Shoutcast `/currentsong`) and the songs-heard log.
 - `share.js`: share links (data after `#`) for presets and lists.
 - `base.js`: playback state, volume, sleep timer, `Presets` store, Radio Browser browsing, settings, backup, keyboard, start-up.
@@ -51,7 +52,7 @@ All user data (lists, presets, test results, history, songs heard, settings) sta
 
 ## Conventions and gotchas
 
-- On each release bump the `?v=` query on changed assets in `index.html` (currently `modern.css?v=34`, `js/core.js`/`player.js`/`base.js?v=31`, other `js/*.js?v=30`, `js/modern.js?v=35`) and `CACHE` in `sw.js` (currently `radio-shell-v16`). New app files must also be added to `SHELL` in `sw.js` and to the script list in load order.
+- On each release bump the `?v=` query on changed assets in `index.html` (currently `modern.css?v=34`, `js/core.js`/`base.js?v=32`, `js/player.js?v=32`, `js/buffer.js?v=1`, other `js/*.js?v=30`, `js/modern.js?v=36`) and `CACHE` in `sw.js` (currently `radio-shell-v17`). New app files must also be added to `SHELL` in `sw.js` and to the script list in load order.
 - Keep the GoatCounter snippet at the end of `index.html` intact (endpoint `https://salacompany.goatcounter.com/count`, skipped on localhost, path prefixed with `location.host`).
 - Don't erase stations, presets, test results, imported lists, history or other user data during UI work; migrations should be one-time and additive (favorites -> presets is the precedent).
 - No framework, no build step; keep the global-script architecture.
@@ -59,4 +60,5 @@ All user data (lists, presets, test results, history, songs heard, settings) sta
 - Picker columns (`.m-column`) use `overscroll-behavior: auto contain`, never plain `contain`: `contain` also stops sideways swipes from reaching the `.m-columns` row, and on phones/folds the stations column becomes unreachable (fixed 2026-11-11, confirmed on a Galaxy Fold). The slide after a tap (`scrollColumns`) sets `holder._goal` so a redraw mid-slide doesn't stop it. Headless Chromium can't scroll with synthesized touch gestures; test sideways scrolling with `page.mouse.wheel(dx, 0)`.
 - Stations that won't play: with `autoSkip` (default on since 2026-11-16; a one-time `S.ui.autoSkipDefault` migration switched it on for saved settings) `onPlayFail` sets `S.skipPending` and moves on after `AUTO_SKIP_DELAY` (3 s), at most `AUTO_SKIP_MAX` (5) in a row; the Retry button reads **Stay** meanwhile (`stayOnStation()`). Failure text shown to people comes from `plainFail()`; technical reasons stay in the test history.
 - Station logos: `image()` in `js/modern.js` remembers logos that failed (`badLogos`, via the global `logoFailed()` onerror handler) and draws the fallback icon for them; the logo slot in station rows has a fixed size. Never hide a failed logo with `display:none`: the picker redraws on every check result and the names would jump (fixed 2026-11-16).
+- Buffering: start-up timing is measured to `s.readyAt` (first audio), not to `playing`, so the cushion doesn't make stations look slow; `onTimeout` ignores sessions whose cushion is filling. A link where buffered playback failed is remembered (`h.mse = false`) and plays natively next time. Test buffering against a local Icecast-like server (live position + 64 KB burst, CORS on/off, `drop`, slow `rate`); headless Chromium supports MSE `audio/mpeg` and `audio/aac`.
 - Rollback branch `backup/pre-redesign-2026-11-09` is immutable by convention (per the implementation notes); update `docs/design/` notes after significant changes.

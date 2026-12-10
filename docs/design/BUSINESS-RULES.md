@@ -2,7 +2,7 @@
 
 What radio.sala.company does, as rules. Keep this in sync with the code: when a rule changes, change it here in the same commit. Interface rules (how things look and behave on screen) are in [INTERFACE-RULES.md](INTERFACE-RULES.md); why each rule exists is in [DECISIONS-2026-11-09.md](DECISIONS-2026-11-09.md).
 
-**Updated:** 2026-11-16
+**Updated:** 2026-12-10
 
 ## Product and data
 1. A free web radio that runs entirely in the browser. No accounts, no server-side user data.
@@ -27,6 +27,10 @@ What radio.sala.company does, as rules. Keep this in sync with the code: when a 
 ## Playback
 15. A station's links are tried best first; a link that fails moves to the next (backup) link.
 16. A stream that drops mid-listen is reconnected quietly **3 times** (after 1, 3, 6 s) before backup links are tried.
+16a. **Playback starts once a cushion is buffered**: 6 seconds by default (Settings: off, 3, 6, 10, 20 s); 3 seconds at most after a drop or a link change, to keep that gap short. The cushion stops waiting when audio stops arriving, or after the cushion plus 4 seconds.
+16b. **MP3/AAC streams are buffered by the page itself** when the server allows it (CORS) or through the relay; otherwise the browser's own player plays them, and that is remembered per link. A dropped connection is reopened quietly (after 0.3, 1, 2, 3, 4, 5 s) while the cushion plays; the reopened stream's overlap with what was already received is skipped, so nothing plays twice.
+16c. **When the cushion falls below 2.5 s and keeps shrinking** (over 2 s lost in 10 s), or a buffered connection has been down for over 2 s, the next link takes over early, at most once a minute; buffered playback hands over without a gap.
+16d. HLS: 5 segments behind live, up to 60 s buffered, patient segment retries (8).
 17. The relay (`radio-relay` Cloudflare Worker) is tried once for streams the browser can't play directly (plain HTTP, no CORS). **Direct always goes first.** HLS isn't relayed. The relay accepts only radio.sala.company and localhost, blocks private hosts, caches nothing.
 18. **A station that won't play is skipped by default** (Settings can turn it off): the reason is shown in plain words, a 3-second **Stay** option keeps the station, a toast names the skipped station, and skipping stops after **5 stations in a row** fail. Skipping follows the picker's current station list and skips stations already known to be bad.
 19. Pause keeps your place a little behind live; after a pause longer than a minute, resuming reconnects at the live point.

@@ -259,7 +259,8 @@ const Modern = (() => {
     const states={standby:['Ready','Choose a station to listen'],stopped:['Stopped','Tap Play to listen'],live:['Connected · On air','Audio playback confirmed'],buffering:['Buffering / reconnecting','Trying to restore the stream'],tuning:['Connecting…','Opening the selected stream'],paused:['Paused','Tap Play to resume'],nosignal:['Can’t play this station','This station isn’t playing right now']};
     const [title,generic]=states[status]||states.standby;
     // While connecting or after a failure, say what's actually happening ("Trying backup link 2 of 3…").
-    const detail=['tuning','buffering','nosignal'].includes(status)&&S.note?S.note:generic;
+    const detail=['tuning','buffering','nosignal'].includes(status)&&S.note?S.note:
+      status==='live'&&S.buffered>=1?'Playing · '+S.buffered+' s buffered against dropouts':generic;
     $m('mConnection').dataset.state=status;
     $m('mConnTitle').textContent=title;
     $m('mConnSub').textContent=detail;

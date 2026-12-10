@@ -2,7 +2,7 @@
 
 Ideas for improving the experience that the owner hasn't chosen yet. Most come from the UX critique of 2026-11-16 ([conversation record](conversations/2026-11-16-ux-critique-presets-dead-stations.md)). When one is built, move it into [DECISIONS-2026-11-09.md](DECISIONS-2026-11-09.md) and remove it here.
 
-**Updated:** 2026-11-16
+**Updated:** 2026-12-10
 
 ## Already built from the critique
 - ~~3. Saving a preset hidden behind a long-press~~: ☆ Save to presets button and tap-an-empty-slot (2026-11-16).
@@ -27,6 +27,15 @@ Ideas for improving the experience that the owner hasn't chosen yet. Most come f
 9. Make worldwide search easier to reach: most people expect to type a name and find the station anywhere, but searching inside the current filters is the default.
 10. Auto-skip follows the picker's list even when the station came from a preset; skipping to the next preset may fit better there.
 11. Tapping an empty slot can save a station that's already another preset (duplicates are allowed); consider pointing to the existing preset instead.
+
+## Buffering ideas not built yet (from the 2026-12-10 suggestions)
+Built: head start, our own buffer, HLS buffer, early switch. Still open:
+- **Slow down slightly to rebuild the cushion:** play at 0.97× when the buffer runs low until it refills (inaudible), so a gap becomes a slowdown.
+- **Prefer a lower bitrate on slow connections:** try a station's 64 kbps link before its 320 kbps one on mobile data or weak Wi-Fi (the tester already measures speed against bitrate).
+- **Gapless reconnect for the browser's own player:** open the new connection in a second hidden player and crossfade (buffered playback already reconnects without a gap).
+- **Tune the stall rules:** sit out short stalls quietly; reconnect fast only on real drops.
+- **Rank links by steadiness:** try links with the fewest recorded stalls first; mark chronic stutterers Weak.
+- **A stream info panel:** buffered seconds, bitrate, stalls, which link, direct or relayed, buffered or native player, to tell network, server and browser problems apart.
 
 ## Earlier ideas still open
 - On-device checks not yet done: iPhone Duo folded/unfolded, long-press and focus on iOS Safari, screen readers, background playback, sleep expiry, offline updates (see IMPLEMENTATION-NOTES "Not independently verified").

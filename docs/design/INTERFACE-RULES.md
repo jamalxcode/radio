@@ -2,7 +2,7 @@
 
 How the radio screen must look and behave on every device. Check a change against these before pushing. Product rules are in [BUSINESS-RULES.md](BUSINESS-RULES.md); the reasons behind them are in [DECISIONS-2026-11-09.md](DECISIONS-2026-11-09.md) and [LESSONS-LEARNED.md](LESSONS-LEARNED.md).
 
-**Updated:** 2026-11-16
+**Updated:** 2026-12-10
 
 ## Layout and devices
 1. **Check every change at phone (~390 px), Fold inner screen (~480–600 px), landscape phone, a two-segment fold, and desktop.** The owner uses a Samsung Galaxy Fold; the Fold has been where bugs showed.
@@ -27,7 +27,7 @@ How the radio screen must look and behave on every device. Check a change agains
 
 ## Words and states
 16. **Plain words, no jargon or technical errors on screen.** Say what happened and what to do ("This station is off air, or uses a format this browser can't play. Trying the next station…"). Technical reasons go to the test history.
-17. Status shows the **real** player state (Ready, Connecting…, Connected · On air, Buffering, Paused, Can't play this station); never a decorative animation pretending to be signal.
+17. Status shows the **real** player state (Ready, Connecting…, Connected · On air, Buffering, Paused, Can't play this station); never a decorative animation pretending to be signal. While the cushion fills it counts up ("Filling the buffer… 4 of 6 s"); while playing it shows the real cushion ("Playing · 6 s buffered against dropouts").
 18. Every failure offers a way forward: Stay / Retry, the next station, or a hint (check your connection).
 19. Toasts confirm actions that change saved things ("Saved X to preset 3", "Skipped X").
 

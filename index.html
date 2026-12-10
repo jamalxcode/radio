@@ -110,6 +110,8 @@
     <h3>Settings</h3>
     <label class="check"><input id="sAutoSkip" type="checkbox"> Skip to the next working station when one fails</label>
     <label class="check"><input id="sAutoTest" type="checkbox"> Check stations quietly as they come into view in the picker</label>
+    <label for="sBuffer">Buffer before playing (fewer gaps, slightly slower start)</label>
+    <select id="sBuffer"><option value="0">Off: start right away</option><option value="3">3 seconds</option><option value="6">6 seconds (recommended)</option><option value="10">10 seconds</option><option value="20">20 seconds (very unsteady connections)</option></select>
     <details class="adv">
       <summary>Advanced</summary>
       <label for="sSlow">Count as a "slow start" after (seconds)</label>
@@ -165,14 +167,15 @@
 </dialog>
 
 <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
-<script src="js/core.js?v=31"></script>
+<script src="js/core.js?v=32"></script>
 <script src="js/lists.js?v=30"></script>
 <script src="js/health.js?v=30"></script>
-<script src="js/player.js?v=31"></script>
+<script src="js/buffer.js?v=1"></script>
+<script src="js/player.js?v=32"></script>
 <script src="js/nowplaying.js?v=30"></script>
 <script src="js/share.js?v=30"></script>
-<script src="js/base.js?v=31"></script>
-<script src="js/modern.js?v=35"></script>
+<script src="js/base.js?v=32"></script>
+<script src="js/modern.js?v=36"></script>
 <!-- Offline shell: the app's files are kept in the browser (sw.js), so it opens instantly and without network -->
 <script>
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});

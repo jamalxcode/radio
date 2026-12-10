@@ -65,6 +65,17 @@ Internet radio is a graveyard of dead links. So before you waste a tap, the radi
 
 One vocabulary everywhere: **On air · Weak · Off air · Blocked · New**. In the picker: ✓ verified, ! weak, × unavailable, ? not checked yet. Results are re-checked after 6 hours and stay in your browser only.
 
+## A cushion against dropouts
+
+Live radio over the internet hiccups: a busy Wi-Fi, a train tunnel, a station server having a moment. So the radio keeps **a few seconds of audio in hand** before it starts playing:
+
+- **A 6-second cushion by default** (Settings → *Buffer before playing*: off, 3, 6, 10 or 20 seconds). Many stations send a burst on connect, so it often fills in a couple of seconds. While it fills you'll see *Filling the buffer… 4 of 6 s*; once playing, *Playing · 6 s buffered against dropouts*.
+- **For MP3 and AAC stations whose servers allow it, the page downloads the stream itself** (Media Source Extensions, `js/buffer.js`), so it, not the browser, decides how much is buffered.
+- **A dropped connection is reopened quietly** while the cushion keeps playing. Radio servers send a few seconds of recent audio to every new listener, so the radio finds where the new connection overlaps what it already has and skips the repeat. You hear neither a gap nor the same three seconds twice.
+- **A link that can't keep up gets replaced early.** If the cushion keeps shrinking, the next link of the station takes over before the sound stops, without a gap where possible.
+- **HLS stations** get a deeper buffer and more patient retries.
+- **Servers that don't allow it** fall back to the browser's own player (and the radio remembers that, so it doesn't ask again).
+
 ## When a station won't play
 
 Some stations will still let you down. The radio's job is to make that painless:
@@ -86,6 +97,7 @@ And for streams a browser simply refuses to play (plain HTTP on this HTTPS page,
 
 ## Recent adventures
 
+- **Dec 10: a cushion against dropouts.** Stations used to play from the live edge with whatever the browser felt like buffering, so every network wobble became silence. Now there's a 6-second cushion, connections that drop are reopened behind the scenes, and a link that can't keep up hands over to a backup early. The fun part: radio servers greet every reconnect with a burst of recent audio, so a naive reconnect replays a few seconds. The radio now looks for the last bytes it received inside that burst and starts right after them.
 - **Nov 16: the case of the jumping station names.** On the Fold, names in the picker kept twitching right and back. The culprit: broken station logos. Each failed logo was hidden, the name slid left, then the picker redrew (it does that every time a check finishes), the broken logo got another try, and the name slid right again. Several times a second. Now a broken logo is remembered and swapped for the antenna icon, in a slot that never changes size.
 - **Nov 16: presets you can actually find.** Saving used to need a long-press nobody discovered. Now there's a ☆ Save to presets button, and tapping an empty slot works.
 - **Nov 16: no more dead ends.** A station that won't play now gets a plain-English reason and an automatic skip to the next one, with a Stay button for the stubborn.
@@ -103,7 +115,8 @@ Plain HTML, CSS and JavaScript. No framework, no bundler, no `node_modules`. The
 | `core.js` | Storage, helpers, app state |
 | `lists.js` | List sources, M3U/PLS parsing, the Add-list dialog |
 | `health.js` | Status badges and the stream tester |
-| `player.js` | Playback, reconnecting, skipping, pause / mute, lock-screen controls |
+| `buffer.js` | The cushion: downloads MP3/AAC streams itself, reopens dropped connections, skips repeated audio, hands over to backup links |
+| `player.js` | Playback, the cushion and buffer watch, reconnecting, skipping, pause / mute, lock-screen controls |
 | `nowplaying.js` | Song titles and the songs-heard log |
 | `share.js` | Share links for presets and lists |
 | `base.js` | Volume, sleep timer, presets, Radio Browser browsing, settings, backup, keyboard, start-up |
@@ -135,5 +148,6 @@ Everything that was decided, built, broken and fixed is written down in `docs/de
   - [Nov 9–12, from the video.sala.company session](docs/design/conversations/2026-11-09-to-11-12-video-session.md): radio as the model for video, and the every-device layer.
   - [Nov 11, the station picker on the Galaxy Fold](docs/design/conversations/2026-11-11-fold-station-picker.md).
   - [Nov 16, a UX critique, easier presets, skipping dead stations, and the jumping names](docs/design/conversations/2026-11-16-ux-critique-presets-dead-stations.md).
+  - [Dec 10, a buffer against dropouts](docs/design/conversations/2026-12-10-buffer-against-dropouts.md).
 
 Favorites, by the way, were folded into presets: the first visit after the change moved any saved favorites into empty preset slots. The pre-redesign version of the whole site is preserved on the `backup/pre-redesign-2026-11-09` branch, just in case.

@@ -2,7 +2,7 @@
 
 Things that went wrong or were hard to find, and what to do differently. Add to this when a bug teaches something.
 
-**Updated:** 2026-11-16
+**Updated:** 2026-12-10
 
 ## Mobile and foldables
 - **`overscroll-behavior: contain` blocks both directions.** Set on the picker's vertically scrolling columns, it also stopped sideways swipes from reaching the horizontally scrolling row, so on the Fold the Stations column (names, ✓ marks) couldn't be reached. Use `overscroll-behavior: auto contain` (only vertical). 2026-11-11.
@@ -11,10 +11,17 @@ Things that went wrong or were hard to find, and what to do differently. Add to 
 - **Test on the owner's device size.** The Fold's inner screen in portrait is roughly 480–600 CSS px wide: narrow enough to need the phone layout, wide enough to look like it should fit. Both Fold bugs were invisible at 390 px and at desktop width.
 - **The same layout bug can sit in sibling sites.** video.sala.company shares this UI and had both picker problems; when fixing one, check the other.
 
+## Streaming and buffering
+- **Reconnecting replays audio unless you look for the overlap.** Icecast-style servers greet every new connection with a burst of their most recent audio (often 64 KB, ~4 s at 128 kbps). A naive quiet reconnect appended that burst again: ~3.5 s heard twice per reconnect, and the delay behind live kept growing (6 → 9 → 13 → 16 s). Finding the last bytes received inside the new burst and continuing after them fixed both. 2026-12-10.
+- **The browser's own player won't buffer ahead much for live streams.** Chromium kept ~2.3 s ahead and didn't download more while paused, so a head start only works with our own buffer (MSE). Don't make people wait for a cushion the native player will never fill.
+- **Measure start time to the first audio, not to playback,** once you deliberately wait before playing; otherwise every station looks "slow" in the stats.
+- **A delayed `play()` can be refused** by browsers that only allow sound right after a tap (iOS Safari). Treat `NotAllowedError` as "tap ▶ to start", never as a failed station, or auto-skip will skip good stations.
+
 ## Testing
 - **Headless Chromium can't scroll with synthesized touch.** `Input.synthesizeScrollGesture` and `Input.dispatchTouchEvent` scrolled nothing, even on a plain test page. `page.mouse.wheel(dx, 0)` follows the same scroll-chaining rules; use it for sideways scrolling.
 - **Measure the bug before fixing it.** Recording each name's position relative to its row during checks turned "jerky" into numbers (9 ↔ 43 px across 13 redraws) and proved the fix (43 px, no movement). Measure relative to the row, not the page, or the picker's own slide-in pollutes the numbers.
 - **A screenshot can catch a slide mid-way.** An early screenshot looked wrong because it was taken during the smooth scroll; wait or measure before judging.
+- **A fake Icecast server makes buffering testable.** A small Node server with a shared live position, a burst per connection, CORS on/off, `drop=SEC` and slow `rate=X` reproduced reconnects, repeats, fallbacks and slow links in seconds (`ffmpeg -f lavfi -i sine=…` makes the MP3).
 - **The sandbox can't reach Radio Browser or the live site.** Test with a local M3U served next to the app (`?m3u=http://localhost:PORT/list.m3u`, accept the `confirm()` in Playwright). Unplayable stream URLs (e.g. `http://127.0.0.1:9/…`) are a quick way to test failure paths.
 - **A minimal page isolates CSS behaviour fast.** A three-element test page proved the `overscroll-behavior` cause before touching the app.
 
