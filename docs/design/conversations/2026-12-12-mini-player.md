@@ -1,12 +1,12 @@
 # 2026-12-12: A mini player
 
-Owner conversation with Claude Code. Decisions: [DECISIONS-2026-11-09.md](../DECISIONS-2026-11-09.md) §3d; technical notes: [IMPLEMENTATION-NOTES.md](../IMPLEMENTATION-NOTES.md) #22; rules: [BUSINESS-RULES.md](../BUSINESS-RULES.md) 18a, [INTERFACE-RULES.md](../INTERFACE-RULES.md) 5a.
+Owner conversation with Claude Code. Decisions: [DECISIONS-2026-11-09.md](../DECISIONS-2026-11-09.md) §3d; technical notes: [IMPLEMENTATION-NOTES.md](../IMPLEMENTATION-NOTES.md) #22; rules: [BUSINESS-RULES.md](../BUSINESS-RULES.md) 18a–18b, [INTERFACE-RULES.md](../INTERFACE-RULES.md) 5a–5b; pop-out: implementation note #23.
 
 ## The request
 **Owner:** "Can we have a mini version showing what's playing with stop and play and volume controls, so we can see what's playing and skip to other stations or songs if allowed?"
 
 ## How it was read
-- **Mini version** became a bar inside the app, not a separate window. A pop-out window that stays on top of other apps (Document Picture-in-Picture) only works in desktop Chrome and Edge, not on the owner's Galaxy Fold, so it went to the design ideas instead. Phones already show the station, the song and controls on the lock screen and in the notification shade (Media Session).
+- **Mini version** became a bar inside the app, not a separate window. A pop-out window that stays on top of other apps (Document Picture-in-Picture) only works in desktop Chrome and Edge, not on the owner's Galaxy Fold, so it went to the design ideas at first, and was built later the same day on request (below). Phones already show the station, the song and controls on the lock screen and in the notification shade (Media Session).
 - **When it shows:** only when it helps. That means a station is chosen and the big player can't be seen, because the page is scrolled to the presets or Recently played, or because the station picker or menu covers it. On desktop, with the picker beside the player, it stays hidden until you scroll.
 - **Skip songs "if allowed":** live radio can't skip a song, since everyone hears the same broadcast, so next and previous change the station. Started from a preset, they go through the presets like a car radio. Otherwise they go through the list in the picker, skipping stations already known to be off air. The keyboard (N / P), headset buttons and lock-screen controls now follow the same rule.
 
@@ -33,3 +33,22 @@ Owner conversation with Claude Code. Decisions: [DECISIONS-2026-11-09.md](../DEC
   - stop;
   - tapping the name.
 - **No problems:** no sideways page scroll and no page errors.
+
+## Follow-up: the pop-out window
+**Owner:** "Explain this: add the pop-out mini window for desktop." Claude explained the idea:
+- a small window that stays on top of every other app, holding the mini player;
+- it uses Document Picture-in-Picture, so it works only in Chrome and Edge on computers (not Firefox, Safari or phones);
+- it opens only with a click, and it closes with the tab;
+- the audio stays in the tab, and the window is just a remote control.
+
+**Owner:** "Add the pop-out mini window for desktop."
+
+**What was built:**
+- A ⧉ **Pop out** button in the big player, next to the volume, and one in the mini bar. Each appears only where the feature works.
+- The button opens a 400 × 128 window with the mini player: station, song, previous / play-pause / next / stop / mute and volume. Space, M, N and P work inside it.
+- To get the controls back in the page, close the window, tap the station name, or tap **Popped out**.
+
+**Testing:**
+- **Setup:** headless Chromium, which supports the feature, with the same local stream server.
+- **Every control in the window drove the tab.** The window opened and closed correctly, the layout fit at 400 × 128 and 560 × 90, and touch phones show no pop-out button.
+- **One bug was found and fixed:** the bar stayed hidden in the window because a check compared the window object with `true`.

@@ -65,7 +65,8 @@ const Modern = (() => {
     '<div class="m-connection" id="mConnection" role="status" aria-live="polite"><span class="m-connection-dot"></span><div><strong id="mConnTitle">Ready</strong><small id="mConnSub">Choose a station to listen</small></div><button id="mRetry" hidden>Retry</button></div>' +
     '<div class="m-player-tools">' +
     '<div class="m-timer"><select id="mSleep" aria-label="Sleep timer"><option value="0">Sleep Off</option><option value="15">15 min</option><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option><option value="90">90 min</option><option value="120">2 hours</option><option value="150">2½ hours</option><option value="180">3 hours</option></select></div>' +
-    '<div class="m-volume"><label for="mVolume">Volume</label><input id="mVolume" type="range" min="0" max="100" step="1" value="80" aria-label="Volume"></div></div></section>' +
+    '<div class="m-volume"><label for="mVolume">Volume</label><input id="mVolume" type="range" min="0" max="100" step="1" value="80" aria-label="Volume"></div>' +
+    '<button type="button" id="mPopOut" class="m-popout" title="A small window with the controls that stays on top of other apps" hidden>' + ico('<path d="M14 4h6v6M20 4l-8 8M10 5H5v14h14v-5"/>', 16) + ' <span>Pop out</span></button></div></section>' +
     '<section class="m-section"><div class="m-section-head"><h2>Presets</h2><span>Tap an empty slot to save · long-press to replace</span></div><div id="mPresets" class="m-presets"></div></section>' +
     '<section class="m-section"><div class="m-section-head"><h2>Recently played</h2><button data-action="recent">See all</button></div><div id="mRecent" class="m-recent"></div></section>' +
     '</div></section>' +
@@ -84,6 +85,7 @@ const Modern = (() => {
     '<button type="button" id="mMiniStop" aria-label="Stop" title="Stop">' + ico('<rect x="6" y="6" width="12" height="12" rx="1.5"/>') + '</button>' +
     '<button type="button" id="mMiniMute" aria-label="Mute" title="Mute (M)"></button>' +
     '<input id="mMiniVol" type="range" min="0" max="100" step="1" value="80" aria-label="Volume">' +
+    '<button type="button" id="mMiniPop" class="m-pop" aria-label="Pop out the mini player" title="Pop out: a small window that stays on top of other apps" hidden>' + ico('<path d="M14 4h6v6M20 4l-8 8M10 5H5v14h14v-5"/>') + '</button>' +
     '</div></div>' +
     '<div id="mBackdrop" class="m-backdrop"></div>';
   for(const option of $m('mSleep').options) option.dataset.originalLabel=option.textContent;
@@ -325,27 +327,69 @@ const Modern = (() => {
      Shown while a station is chosen and the big player can't be seen: scrolled away (presets, recently played),
      or covered by the picker or the menu. It sits under the screen, never on top of it, so nothing is hidden. */
   let bigInView = true, miniKey = '';
+  const miniBar = $m('mMini');
   function bigCovered() { return (overlayMode() && browserOpen) || (navOverlay() && navOpen); }
   function paintMini(busy,title,song) {
-    const st=S.current, bar=$m('mMini');
-    const show=!!st && (!bigInView || bigCovered());
-    if(bar.hidden===show){bar.hidden=!show;root.classList.toggle('m-mini-on',show);}
-    const h=show?bar.offsetHeight+'px':'0px'; // messages (the toast) pop up above the bar
+    const st=S.current, bar=miniBar, q=id=>bar.querySelector('#'+id); // the bar may live in the pop-out window
+    const show=!!popped || (!!st && (!bigInView || bigCovered()));
+    if(bar.hidden===show){bar.hidden=!show;}
+    const inPage=show&&!popped;
+    root.classList.toggle('m-mini-on',inPage);
+    const h=inPage?bar.offsetHeight+'px':'0px'; // messages (the toast) pop up above the bar
     if(document.documentElement.style.getPropertyValue('--mini')!==h)document.documentElement.style.setProperty('--mini',h);
+    paintPop();
     if(!show)return;
-    if(miniKey!==st.key){miniKey=st.key;$m('mMiniName').textContent=st.name;$m('mMiniLogo').innerHTML=image(st,true);$m('mMiniNow').title='Show the full player: '+st.name;}
+    const key=st?.key||'';
+    if(miniKey!==key||!q('mMiniName').textContent){miniKey=key;q('mMiniName').textContent=st?.name||'Pick a station';q('mMiniLogo').innerHTML=st?image(st,true):'♫';
+      q('mMiniNow').title=popped?'Back to the radio tab':'Show the full player'+(st?': '+st.name:'');}
     // The song when the station sends titles, otherwise what the player is doing.
-    const sub=song?'♪ '+song:Radio.state==='live'?(S.buffered>=1?'On air · '+S.buffered+' s buffered':'On air'):title;
-    if($m('mMiniSub').textContent!==sub)$m('mMiniSub').textContent=sub;
+    const sub=!st?'Choose a station in the radio tab':song?'♪ '+song:Radio.state==='live'?(S.buffered>=1?'On air · '+S.buffered+' s buffered':'On air'):title;
+    if(q('mMiniSub').textContent!==sub)q('mMiniSub').textContent=sub;
     bar.dataset.state=Radio.state;
-    const play=$m('mMiniPlay'),want=busy?'pause':'play';
+    const play=q('mMiniPlay'),want=busy?'pause':'play';
     if(play.dataset.icon!==want){play.dataset.icon=want;play.innerHTML=icons[want];play.setAttribute('aria-label',busy?'Pause':'Play');}
-    const mute=$m('mMiniMute'),quiet=audio.muted||audio.volume===0,mi=quiet?'muted':'sound';
+    play.disabled=!st;
+    const mute=q('mMiniMute'),quiet=audio.muted||audio.volume===0,mi=quiet?'muted':'sound';
     if(mute.dataset.icon!==mi){mute.dataset.icon=mi;mute.innerHTML=icons[mi];mute.setAttribute('aria-label',quiet?'Unmute':'Mute');mute.setAttribute('aria-pressed',String(quiet));}
-    const vol=$m('mMiniVol');if(document.activeElement!==vol)vol.value=Math.round((audio.volume||0)*100);
+    const vol=q('mMiniVol');if(bar.ownerDocument.activeElement!==vol)vol.value=Math.round((audio.volume||0)*100);
     const where=S.playFrom==='presets'&&Presets.all().filter(Boolean).length>1?'preset':'station';
-    if($m('mMiniNext').dataset.where!==where){$m('mMiniNext').dataset.where=where;
-      for(const [id,w] of [['mMiniPrev','Previous'],['mMiniNext','Next']]){$m(id).setAttribute('aria-label',w+' '+where);$m(id).title=w+' '+where;}}
+    if(q('mMiniNext').dataset.where!==where){q('mMiniNext').dataset.where=where;
+      for(const [id,w] of [['mMiniPrev','Previous'],['mMiniNext','Next']]){q(id).setAttribute('aria-label',w+' '+where);q(id).title=w+' '+where;}}
+  }
+  /* ---------- the pop-out: the mini player in a small window that stays on top of other apps ----------
+     Document Picture-in-Picture (Chrome and Edge on computers). The bar itself moves into the window, with its
+     buttons still wired to this page, and moves back when the window closes. Audio always plays in this tab. */
+  const canPop=()=>'documentPictureInPicture' in window && !matchMedia('(pointer:coarse)').matches;
+  let popped=null; // the pop-out window while it's open
+  function paintPop(){
+    const btn=$m('mPopOut'),on=!!popped,can=canPop();
+    btn.hidden=!can||(!S.current&&!on);
+    const label=on?'Popped out':'Pop out';
+    if(btn.lastChild.textContent!==label){btn.lastChild.textContent=label;btn.setAttribute('aria-pressed',String(on));
+      btn.title=on?'Close the pop-out window and bring the controls back':'A small window with the controls that stays on top of other apps';}
+    miniBar.querySelector('#mMiniPop').hidden=!can||on;
+  }
+  async function popOut(){
+    if(popped){popped.close();return;}
+    if(!canPop())return;
+    let win;
+    try{win=await documentPictureInPicture.requestWindow({width:400,height:128});}
+    catch(e){return toast('Your browser didn’t open the pop-out window');}
+    // The window gets this page's styles and the same wrappers, so the bar looks the same.
+    for(const el of document.querySelectorAll('link[rel="stylesheet"],style'))win.document.head.append(el.cloneNode(true));
+    win.document.title='radio.sala.company';
+    win.document.body.className='modern-ui';
+    const holder=win.document.createElement('div');holder.id='modernApp';holder.className='m-pip';
+    win.document.body.append(holder);
+    win.logoFailed=window.logoFailed; // logo error handlers run in the window
+    holder.append(miniBar);
+    popped=win;
+    // Keyboard in the pop-out: Space pause, M mute, N / P next and previous.
+    win.document.addEventListener('keydown',e=>{if(e.target.closest?.('input'))return;const k=e.key;
+      if(k===' '&&!e.target.closest?.('button')){e.preventDefault();togglePause();}else if(k==='m'||k==='M')setMuted(!audio.muted);
+      else if(k==='n'||k==='N')skip(1);else if(k==='p'||k==='P')skip(-1);});
+    win.addEventListener('pagehide',()=>{popped=null;root.insertBefore(miniBar,$m('mBackdrop'));miniKey='';paintLive();});
+    miniKey='';paintLive();
   }
   // Is the big play button on screen? (Scrolling the page, or a phone rotating, changes it.)
   new IntersectionObserver(es=>{for(const e of es)bigInView=e.isIntersecting;paintLive();},
@@ -400,7 +444,9 @@ const Modern = (() => {
   });
   function flashPreset(i){const b=$m('mPresets').querySelector('[data-preset="'+i+'"]');if(!b)return;b.classList.remove('m-flash');void b.offsetWidth;b.classList.add('m-flash');b.scrollIntoView({block:'nearest',behavior:'smooth'});}
   $m('mSleep').addEventListener('change',e=>Sleep.set(+e.target.value));
-  $m('mMiniNow').addEventListener('click',showBigPlayer);
+  $m('mMiniNow').addEventListener('click',()=>{if(popped){popped.close();window.focus();}else showBigPlayer();});
+  $m('mMiniPop').addEventListener('click',popOut);
+  $m('mPopOut').addEventListener('click',popOut);
   $m('mMiniPlay').addEventListener('click',()=>togglePause());
   $m('mMiniStop').addEventListener('click',()=>stopPlayback());
   $m('mMiniPrev').addEventListener('click',()=>skip(-1));

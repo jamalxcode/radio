@@ -29,7 +29,6 @@ Ideas for improving the experience that the owner hasn't chosen yet. Most come f
 11. Tapping an empty slot can save a station that's already another preset (duplicates are allowed); consider pointing to the existing preset instead.
 
 ## Mini player ideas not built yet (2026-12-12)
-- **Pop-out mini window** that stays on top of other apps (Document Picture-in-Picture): desktop Chrome/Edge only, not Android or iOS.
 - Swipe the mini bar left/right to change station; swipe up to open the big player.
 - A sleep-timer countdown in the mini bar while a timer runs.
 

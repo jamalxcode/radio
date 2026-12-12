@@ -13,6 +13,9 @@ Things that went wrong or were hard to find, and what to do differently. Add to 
 
 - **A bottom bar should take space, not cover it.** The mini player is a sibling after `.m-shell` in a flex column, so the screen above shrinks to make room: no last row or picker footer hidden underneath, no extra padding to keep in sync, and it stays outside the overlays that make the screen `inert`. Anything else pinned to the bottom (the toast) moves up by `--mini`.
 
+- **An element moved into another window leaves `document.getElementById` behind.** The pop-out moves the mini bar into a Picture-in-Picture window; lookups by id in the page then return null. Hold the element and query inside it.
+- **Compare booleans, not objects.** `show = popped || …` was the window object, so `bar.hidden === show` never matched and the bar stayed hidden in the pop-out. `!!popped` fixed it.
+
 ## Streaming and buffering
 - **Reconnecting replays audio unless you look for the overlap.** Icecast-style servers greet every new connection with a burst of their most recent audio (often 64 KB, ~4 s at 128 kbps). A naive quiet reconnect appended that burst again: ~3.5 s heard twice per reconnect, and the delay behind live kept growing (6 → 9 → 13 → 16 s). Finding the last bytes received inside the new burst and continuing after them fixed both. 2026-12-10.
 - **The browser's own player won't buffer ahead much for live streams.** Chromium kept ~2.3 s ahead and didn't download more while paused, so a head start only works with our own buffer (MSE). Don't make people wait for a cushion the native player will never fill.
