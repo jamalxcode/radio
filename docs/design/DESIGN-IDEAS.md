@@ -29,6 +29,7 @@ Ideas for improving the experience that the owner hasn't chosen yet. Most come f
 11. Tapping an empty slot can save a station that's already another preset (duplicates are allowed); consider pointing to the existing preset instead.
 
 ## Mini player ideas not built yet (2026-12-12)
+- A pop-out for Safari: a canvas-drawn video in macOS picture-in-picture was tried and showed nothing in the owner's Safari (2026-12-12, implementation notes #24–#27). Needs a real Mac with Safari to debug.
 - Swipe the mini bar left/right to change station; swipe up to open the big player.
 - A sleep-timer countdown in the mini bar while a timer runs.
 

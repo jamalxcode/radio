@@ -86,3 +86,8 @@ Owner conversation with Claude Code. Decisions: [DECISIONS-2026-11-09.md](../DEC
 - **Best guess:** Safari doesn't draw a canvas that isn't part of the page, so the video stayed empty.
 - **Fix:** the canvas is now in the page (invisible), and a new frame is requested after each draw.
 - **Test page:** since real Safari can't be run here, a test page went up at radio.sala.company/pip-test.html. It tries picture-in-picture three ways, each with Safari's own call and the standard one, and shows what Safari reports. The owner's results from it will show which way works.
+
+## Outcome: Safari dropped
+**Owner:** "I gave up on Safari, it works in Opera."
+
+The Safari version and its test page were removed, so Safari doesn't show a Pop out button that does nothing. The pop-out is for Chromium browsers: Opera, Chrome and Edge. Why Safari showed nothing was never pinned down. It's in the design ideas, for when a Mac with Safari is available to debug on.

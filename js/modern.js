@@ -338,7 +338,6 @@ const Modern = (() => {
     const h=inPage?bar.offsetHeight+'px':'0px'; // messages (the toast) pop up above the bar
     if(document.documentElement.style.getPropertyValue('--mini')!==h)document.documentElement.style.setProperty('--mini',h);
     const subText=!st?'Choose a station in the radio tab':song?'♪ '+song:Radio.state==='live'?(S.buffered>=1?'On air · '+S.buffered+' s buffered':'On air'):title;
-    videoPopText(st?.name||'Pick a station',subText);
     paintPop();
     if(!show)return;
     const key=st?.key||'';
@@ -359,114 +358,21 @@ const Modern = (() => {
       for(const [id,w] of [['mMiniPrev','Previous'],['mMiniNext','Next']]){q(id).setAttribute('aria-label',w+' '+where);q(id).title=w+' '+where;}}
   }
   /* ---------- the pop-out: the mini player in a small window that stays on top of other apps ----------
-     Document Picture-in-Picture (Chrome and Edge on computers). The bar itself moves into the window, with its
+     Document Picture-in-Picture (Chrome, Edge, Opera and other Chromium browsers on computers; not Safari or Firefox). The bar itself moves into the window, with its
      buttons still wired to this page, and moves back when the window closes. Audio always plays in this tab. */
   const canPop=()=>'documentPictureInPicture' in window && !matchMedia('(pointer:coarse)').matches;
   let popped=null; // the pop-out window while it's open
   function paintPop(){
-    const on=!!popped||!!vp?.active,can=canPop()||canVideoPop(),btn=$m('mPopOut');
-    // Safari: the video is made ready in advance, so the click can open it straight away (it must happen in the click).
-    if(S.current&&canVideoPop())vpSetup();
+    const on=!!popped,can=canPop(),btn=$m('mPopOut');
     btn.hidden=!can||(!S.current&&!on);
     const label=on?'Popped out':'Pop out';
     if(btn.lastChild.textContent!==label){btn.lastChild.textContent=label;btn.setAttribute('aria-pressed',String(on));
       btn.title=on?'Close the pop-out window and bring the controls back':'A small window with the controls that stays on top of other apps';}
     miniBar.querySelector('#mMiniPop').hidden=!can||on;
   }
-  /* Safari (no Document Picture-in-Picture): a picture-in-picture *video* of the mini player, drawn on a canvas.
-     macOS keeps that window on top and on every desktop (Space). Its own ⏯ button plays and pauses the radio;
-     the video itself is silent and keeps running so the text stays current. */
-  const canVideoPop=()=>!('documentPictureInPicture' in window)&&!!document.pictureInPictureEnabled&&
-    !!HTMLCanvasElement.prototype.captureStream&&!matchMedia('(pointer:coarse)').matches;
-  let vp=null, vpText=['',''];
-  function vpSetup(){
-    if(vp)return vp;
-    const canvas=document.createElement('canvas');canvas.width=720;canvas.height=200;
-    const video=document.createElement('video');
-    video.muted=true;video.playsInline=true;video.setAttribute('playsinline','');video.setAttribute('aria-hidden','true');
-    video.style.cssText='position:fixed;left:0;bottom:0;width:2px;height:2px;opacity:.01;pointer-events:none';
-    vp={canvas,video,active:false,ours:false};
-    // Safari only sends a frame when the canvas is drawn after the capture starts; a video without a picture
-    // can't go into picture-in-picture. So: capture first, then draw, and keep drawing (twice a second).
-    // Safari may never draw a canvas that isn't in the page, so it sits in the page too (invisible, not hidden).
-    canvas.setAttribute('aria-hidden','true');
-    canvas.style.cssText='position:fixed;left:0;bottom:0;width:2px;height:2px;opacity:.01;pointer-events:none';
-    document.body.append(canvas);
-    video.srcObject=canvas.captureStream(5);
-    vp.track=video.srcObject.getVideoTracks()[0];
-    document.body.append(video);
-    drawVideoPop();
-    video.play().catch(()=>{});
-    const pipState=()=>{const on=vpInPip();if(on!==vp.active){vp.active=on;drawVideoPop();paintLive();}};
-    for(const ev of ['enterpictureinpicture','leavepictureinpicture','webkitpresentationmodechanged'])video.addEventListener(ev,pipState);
-    // ⏯ in the window pauses the video: pass it on to the radio, then keep the video running.
-    // Closing the window may pause the video too, so only a pause while the window stays open counts.
-    video.addEventListener('pause',()=>{
-      if(vp.ours||!vp.active)return;
-      setTimeout(()=>{
-        if(!vp.active||!vpInPip())return;
-        if(S.current)togglePause();
-        vp.ours=true;video.play().catch(()=>{}).finally(()=>{vp.ours=false;});
-      },350);
-    });
-    // Back from the window: keep the (hidden) video running for next time.
-    video.addEventListener('leavepictureinpicture',()=>{if(video.paused)video.play().catch(()=>{});});
-    setInterval(drawVideoPop,500); // keeps frames coming, so the video always has a picture
-    return vp;
-  }
-  // Safari reports picture-in-picture through its own presentation mode as well as the standard API.
-  const vpInPip=()=>!!vp&&(document.pictureInPictureElement===vp.video||vp.video.webkitPresentationMode==='picture-in-picture');
-  function videoPopText(name,sub){
-    if(vpText[0]===name&&vpText[1]===sub)return;
-    vpText=[name,sub];
-    if(vp?.active)drawVideoPop();
-  }
-  function drawVideoPop(){
-    const c=vp.canvas.getContext('2d'),W=vp.canvas.width,H=vp.canvas.height;
-    const fit=(t,max)=>{if(c.measureText(t).width<=max)return t;while(t.length>1&&c.measureText(t+'…').width>max)t=t.slice(0,-1);return t+'…';};
-    const font='system-ui,-apple-system,"Segoe UI",sans-serif';
-    c.fillStyle='#18293b';c.fillRect(0,0,W,H);
-    c.fillStyle='#2c4660';c.strokeStyle='#648199';c.lineWidth=2;
-    c.beginPath();c.roundRect?c.roundRect(28,40,120,120,22):c.rect(28,40,120,120);c.fill();c.stroke();
-    c.fillStyle='#b1dcf4';c.font='64px '+font;c.textAlign='center';c.textBaseline='middle';c.fillText('♫',88,102);
-    c.textAlign='left';c.textBaseline='alphabetic';
-    const playing=PLAYING_STATES.includes(Radio.state);
-    c.fillStyle=Radio.state==='live'?'#a2e6cd':playing?'#ffda8b':Radio.state==='nosignal'?'#ffb48c':'#d0dbe7';
-    c.beginPath();c.arc(180,79,8,0,7);c.fill();
-    c.fillStyle='#f3f7fc';c.font='700 40px '+font;c.fillText(fit(vpText[0],W-210),200,93);
-    c.fillStyle=Radio.state==='nosignal'?'#ffd0a4':'#c7d7e4';c.font='30px '+font;c.fillText(fit(vpText[1],W-180),180,140);
-    c.fillStyle='#8aa2b8';c.font='20px '+font;c.fillText('radio.sala.company',180,178);
-    vp.track?.requestFrame?.(); // ask for a frame now, where the browser supports it
-  }
-  async function videoPopOut(){
-    const v=vpSetup(),video=v.video;
-    if(vpInPip()){
-      if(typeof video.webkitSetPresentationMode==='function'&&video.webkitPresentationMode==='picture-in-picture')video.webkitSetPresentationMode('inline');
-      else document.exitPictureInPicture().catch(()=>{});
-      return;
-    }
-    drawVideoPop();
-    if(video.paused)video.play().catch(()=>{});
-    // Safari's own call first: it works straight from the click. The standard call otherwise.
-    try{
-      if(typeof video.webkitSetPresentationMode==='function'&&video.webkitSupportsPresentationMode?.('picture-in-picture')){
-        video.webkitSetPresentationMode('picture-in-picture');
-        setTimeout(()=>{if(!vpInPip())toast('The pop-out didn’t open. Click Pop out again in a second.');},1500);
-        return;
-      }
-      await video.requestPictureInPicture();
-    }catch(e){
-      console.warn('Pop-out refused:',e);
-      // Plain words, but different for each cause, so a report says what went wrong.
-      toast(video.readyState<1?'The pop-out isn’t ready yet. Click Pop out again in a second.':
-        e?.name==='NotAllowedError'?'The browser only allows the pop-out right after a click. Click Pop out again.':
-        e?.name==='NotSupportedError'?'This browser can’t pop out the player.':'Your browser didn’t open the pop-out window ('+(e?.name||'unknown reason')+').');
-    }
-  }
   let autoPopped=false; // opened by the browser when you left the tab, not by a click
   async function popOut(auto=false){
     if(popped){if(!auto)popped.close();return;}
-    if(!canPop()&&canVideoPop()&&!auto)return videoPopOut();
     if(!canPop())return;
     let win;
     try{win=await documentPictureInPicture.requestWindow({width:400,height:128});}
