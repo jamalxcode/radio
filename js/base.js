@@ -17,6 +17,11 @@ function scheduleRender() {
   setTimeout(go, 100); // rAF doesn't fire in background tabs
 }
 const renderNow = scheduleRender;
+// Next / previous station (mini player, keyboard, headset, lock screen): the screen decides between presets and list.
+function skipStation(dir) {
+  if (typeof Modern !== 'undefined' && Modern?.skip) return Modern.skip(dir);
+  step(dir, true);
+}
 
 const Radio = {
   state: 'standby', // standby | stopped | tuning | live | buffering | paused | nosignal
@@ -298,8 +303,8 @@ function wire() {
     const k = e.key, onButton = !!e.target.closest?.('button, a');
     if ((k === ' ' && !onButton) || k === 'MediaPlayPause') { e.preventDefault(); togglePause(); }
     else if (k === 'm' || k === 'M') setMuted(!audio.muted);
-    else if (k === 'n' || k === 'N' || k === 'MediaTrackNext') step(1);
-    else if (k === 'p' || k === 'P' || k === 'MediaTrackPrevious') step(-1);
+    else if (k === 'n' || k === 'N' || k === 'MediaTrackNext') skipStation(1);
+    else if (k === 'p' || k === 'P' || k === 'MediaTrackPrevious') skipStation(-1);
   });
 
   let volTimer;

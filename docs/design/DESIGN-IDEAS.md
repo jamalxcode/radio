@@ -2,7 +2,7 @@
 
 Ideas for improving the experience that the owner hasn't chosen yet. Most come from the UX critique of 2026-11-16 ([conversation record](conversations/2026-11-16-ux-critique-presets-dead-stations.md)). When one is built, move it into [DECISIONS-2026-11-09.md](DECISIONS-2026-11-09.md) and remove it here.
 
-**Updated:** 2026-12-10
+**Updated:** 2026-12-12
 
 ## Already built from the critique
 - ~~3. Saving a preset hidden behind a long-press~~: ☆ Save to presets button and tap-an-empty-slot (2026-11-16).
@@ -25,8 +25,13 @@ Ideas for improving the experience that the owner hasn't chosen yet. Most come f
 7. A list's raw name shows as-is (a file name like "zz"); suggest a friendly name when it's added.
 8. The play button looks tappable before any station is chosen. Dim it, or make it play the last or a suggested station.
 9. Make worldwide search easier to reach: most people expect to type a name and find the station anywhere, but searching inside the current filters is the default.
-10. Auto-skip follows the picker's list even when the station came from a preset; skipping to the next preset may fit better there.
+10. Auto-skip (after a station fails) follows the picker's list even when the station came from a preset; next/previous already go through the presets in that case (2026-12-12), and auto-skip could do the same.
 11. Tapping an empty slot can save a station that's already another preset (duplicates are allowed); consider pointing to the existing preset instead.
+
+## Mini player ideas not built yet (2026-12-12)
+- **Pop-out mini window** that stays on top of other apps (Document Picture-in-Picture): desktop Chrome/Edge only, not Android or iOS.
+- Swipe the mini bar left/right to change station; swipe up to open the big player.
+- A sleep-timer countdown in the mini bar while a timer runs.
 
 ## Buffering ideas not built yet (from the 2026-12-10 suggestions)
 Built: head start, our own buffer, HLS buffer, early switch. Still open:

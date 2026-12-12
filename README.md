@@ -25,6 +25,7 @@ That's it. Everything else is there to make sure the station you tapped actually
 | **Recently played** | Your last 40 stations, in case "what was that one?" strikes. |
 | **Stations picker** | The four-column browser, with **Search** (inside the current view) and **Worldwide** (all of Radio Browser by name). A silver ✓ means a stream has *proven* it works, by a test or a real play. |
 | **Settings ⚙** | Skip stations that won't play (on by default), quiet checks, timings; refresh, share or remove a list; share presets; backup export and import; clear test history; erase everything. |
+| **Mini player** | Scroll down to your presets or open the station picker and a slim bar slides in at the bottom: what's on (and the song, when the station tells us), previous · play/pause · next · stop · mute, plus a volume slider if you have a mouse. Tap the name to get the big player back. |
 | **Keyboard** | Space pause · M mute · N / P next and previous · Esc closes the menu or picker. Media keys, headphone buttons and lock-screen controls work too. |
 
 ## Built for the phone in your pocket (and the weird ones too)
@@ -97,6 +98,7 @@ And for streams a browser simply refuses to play (plain HTTP on this HTTPS page,
 
 ## Recent adventures
 
+- **Dec 12: a mini player.** Scroll down to your presets, or dive into the station picker, and the big player used to vanish with no way to pause or skip. Now a slim bar slides in at the bottom with the station, the song, and previous · play/pause · next · stop · mute (plus a volume slider on computers). It takes its own strip of screen instead of covering anything, and it works even while the picker is open. Live radio can't skip a song, so ⏭ means the next station: through your presets if that's where you started, like a car radio, or else down the list you're browsing.
 - **Dec 10: a cushion against dropouts.** Stations used to play from the live edge with whatever the browser felt like buffering, so every network wobble became silence. Now there's a 6-second cushion, connections that drop are reopened behind the scenes, and a link that can't keep up hands over to a backup early. The fun part: radio servers greet every reconnect with a burst of recent audio, so a naive reconnect replays a few seconds. The radio now looks for the last bytes it received inside that burst and starts right after them.
 - **Nov 16: the case of the jumping station names.** On the Fold, names in the picker kept twitching right and back. The culprit: broken station logos. Each failed logo was hidden, the name slid left, then the picker redrew (it does that every time a check finishes), the broken logo got another try, and the name slid right again. Several times a second. Now a broken logo is remembered and swapped for the antenna icon, in a slot that never changes size.
 - **Nov 16: presets you can actually find.** Saving used to need a long-press nobody discovered. Now there's a ☆ Save to presets button, and tapping an empty slot works.
@@ -149,5 +151,6 @@ Everything that was decided, built, broken and fixed is written down in `docs/de
   - [Nov 11, the station picker on the Galaxy Fold](docs/design/conversations/2026-11-11-fold-station-picker.md).
   - [Nov 16, a UX critique, easier presets, skipping dead stations, and the jumping names](docs/design/conversations/2026-11-16-ux-critique-presets-dead-stations.md).
   - [Dec 10, a buffer against dropouts](docs/design/conversations/2026-12-10-buffer-against-dropouts.md).
+  - [Dec 12, a mini player](docs/design/conversations/2026-12-12-mini-player.md).
 
 Favorites, by the way, were folded into presets: the first visit after the change moved any saved favorites into empty preset slots. The pre-redesign version of the whole site is preserved on the `backup/pre-redesign-2026-11-09` branch, just in case.

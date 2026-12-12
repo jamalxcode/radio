@@ -10,13 +10,14 @@ How the radio screen must look and behave on every device. Check a change agains
 3. No sideways scrolling of the page itself. The only horizontal scroller is the picker's row of columns.
 4. Below 1050 px the picker and the menu slide over the screen (`#modernApp.m-browser-open` / `m-nav-open`, a backdrop behind, the screen behind made `inert`). Short wide screens (landscape, ≤ 560 px tall) get a vertical **side rail** (`m-rail`). Two viewport segments get **one pane per screen** with nothing under the hinge (`m-dual-h` / `m-dual-v`).
 5. Folding, rotating or resizing never interrupts audio (CSS-only layout changes). The picker's collection, filters, search and scroll survive a reload in the same session.
-6. Dialogs and toasts stay inside the safe area and above the on-screen keyboard (`--kb` from `visualViewport`).
+5a. **The mini player** (station, song or state, previous / play-pause / next / stop / mute, plus a volume slider on mouse screens ≥ 620 px) appears **below** the screen whenever a station is chosen and the big player can't be seen: scrolled away, or covered by the picker or menu. It never overlays content (the screen shrinks to make room), stays usable while an overlay is open, and tapping the station name brings back the big player. Portrait phones get two rows (station, then controls) so names stay readable.
+6. Dialogs and toasts stay inside the safe area and above the on-screen keyboard (`--kb` from `visualViewport`) and the mini player (`--mini`).
 
 ## Touch and input
 7. On touch screens every control is **at least 44 px**; inputs use 16 px text (stops iOS zooming).
 8. No double-tap delay (`touch-action: manipulation` on buttons).
 9. Important actions must be **visible taps**. Long-press is only a shortcut (replace a preset), never the only way to do something.
-10. Keyboard: Space pause, M mute, N / P next/previous, Esc closes the menu then the picker; Shift+Enter replaces a preset. Media keys and lock-screen controls work.
+10. Keyboard: Space pause, M mute, N / P next/previous (presets when playing from a preset), Esc closes the menu then the picker; Shift+Enter replaces a preset. Media keys and lock-screen controls work.
 
 ## Station picker
 11. **The Stations column must always be reachable and readable.** On narrow screens it fills the space beside Genres (228–380 px); choosing a collection, country or genre slides to the next columns, and a redraw mid-slide must not stop the slide (`holder._goal`).

@@ -71,6 +71,13 @@ The owner heard pauses while streaming and asked whether a buffer could reduce t
 4. **Watch the buffer and act early:** when the cushion keeps shrinking or a buffered connection stays down, the next link takes over before the sound stops, without a gap where possible.
 Trade-off accepted: stations start a little later (often 1–2 s thanks to the server's burst, up to the cushion length), and the radio plays a few seconds behind live.
 
+## 3d. A mini player (2026-12-12)
+The owner asked for "a mini version showing what's playing with stop and play and volume controls, so we can see what's playing and skip to other stations or songs if allowed" ([conversation record](conversations/2026-12-12-mini-player.md)).
+- **Where:** a bar along the bottom of the app, shown only when a station is chosen and the big player is out of sight: scrolled down to the presets or Recently played, or covered by the station picker or the menu. It sits **under** the screen, never on top, so nothing is hidden, and stays usable while the picker is open, so you can browse and still pause, skip or turn it down.
+- **What:** logo, station name, and the song when the station sends titles (otherwise On air / Connecting… / Paused / Stopped / Can't play this station); previous, play/pause, next, stop, mute, and a volume slider where a mouse is used (touch screens use the device's volume buttons, as in the big player). Tapping the station name brings back the big player.
+- **Skipping:** live radio can't skip songs, so next/previous change the station. Started from a preset, they go through the presets like a car radio; otherwise through the picker's list, skipping stations known to be off air. The keyboard (N / P), headset buttons and lock-screen controls follow the same rule.
+- **Not chosen:** a pop-out always-on-top mini window (Document Picture-in-Picture) works only in desktop Chrome/Edge, not on the owner's Fold; it's in the design ideas. Phones already show the station, song and controls on the lock screen and in the notification shade (Media Session).
+
 ## 4. Implementation and deployment log
 | PR | Decision implemented |
 | --- | --- |
@@ -89,13 +96,14 @@ Trade-off accepted: stations start a little later (often 1–2 s thanks to the s
 | [#15](https://github.com/jamalxcode/radio/pull/15) | Merge 1–2-station countries/genres into groups of 6+ with abbreviated names (owner request: shorter lists) |
 | [#16](https://github.com/jamalxcode/radio/pull/16) | Classic interface removed entirely (no `?classic=1`); favorites folded into presets; picker tabs and chips removed; song + artist shown; Knight Rider scanner on the Stations button (owner requests) |
 | [#17](https://github.com/jamalxcode/radio/pull/17) | Picker shows a newly opened list's stations, dropping old filters (owner question about new lists) |
+| 2026-12-12 | A mini player below the screen while the big player is out of sight; next/previous follow the presets when playing from one (owner request; [conversation record](conversations/2026-12-12-mini-player.md)) |
 | 2026-12-10 | A buffer against dropouts: start-up cushion, buffered MP3/AAC playback with quiet reconnects and overlap skipping, deeper HLS buffer, early switch to a backup link (owner chose 4 of 10 suggestions; [conversation record](conversations/2026-12-10-buffer-against-dropouts.md)) |
 | 2026-11-16 | Station names no longer jump sideways in the picker: a logo that fails to load becomes the antenna icon in a same-sized slot and stays that way across redraws (owner report from the Fold; [conversation record](conversations/2026-11-16-ux-critique-presets-dead-stations.md)) |
 | 2026-11-16 | Easier presets (☆ Save to presets button, tap an empty slot to save) and stations that won't play (skip by default with Stay, plain-words reasons, stop after 5 in a row) (owner chose points 3 and 4 of a UX critique; [conversation record](conversations/2026-11-16-ux-critique-presets-dead-stations.md)) |
 | direct to `main`, 2026-11-11, `304c860` | Station picker reachable on phones and folds: sideways swipes on the columns scroll the row, the slide after a tap isn't cut short by redraws, wider Stations column on narrow screens (owner report from a Galaxy Fold; owner confirmed the fix on the device; [conversation record](conversations/2026-11-11-fold-station-picker.md)) |
 | direct to `main`, 2026-11-11 | Every device: safe areas on all sides, side rail, folding screens, keyboard-aware dialogs, touch sizes, session state, installable-app polish (owner request, applied the same as video.sala.company; [conversation record](conversations/2026-11-09-to-11-12-video-session.md)) |
 
-**Latest functional release:** 2026-12-10 (§3c). Before it: 2026-11-16 (§3b); `304c860` (2026-11-11, station picker on phones and folds); `130e7db`, `759c013`, `d9afc3d`, `06925b2` were documentation only. The earlier baseline used when these discussions began was merge commit `b5626722608b3933fd982c221181413b7235a078` (PR #9).
+**Latest functional release:** 2026-12-12 (§3d). Before it: 2026-12-10 (§3c); 2026-11-16 (§3b); `304c860` (2026-11-11, station picker on phones and folds); `130e7db`, `759c013`, `d9afc3d`, `06925b2` were documentation only. The earlier baseline used when these discussions began was merge commit `b5626722608b3933fd982c221181413b7235a078` (PR #9).
 
 ## 5. Known limitations and checks still needed
 - Static JavaScript syntax, expected source structure and selected test logic were checked in the course of implementation. **There is no claim that the full UI has been browser/device-tested** on the actual iPhone Duo, Samsung Fold, desktop Safari or all stream types. One exception: the owner confirmed on a Samsung Galaxy Fold (2026-11-11) that the station picker scrolls sideways to the Stations column with full names and ✓ marks.

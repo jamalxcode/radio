@@ -19,6 +19,12 @@ const Modern = (() => {
   const ico = (path, size = 20) => '<svg width="' + size + '" height="' + size + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + path + '</svg>';
   const antenna = ico('<path d="M12 20v-8m-4 8h8M12 8v1m-4-5a11 11 0 0 0-2 13m14 0a11 11 0 0 0-2-13M5 7a7 7 0 0 0 0 10m14 0a7 7 0 0 0 0-10"/><circle cx="12" cy="10" r="1.6"/>');
 
+  const icons = {
+    play: ico('<path d="M7 4.5v15l12-7.5z" fill="currentColor"/>', 22),
+    pause: ico('<path d="M8 5v14M16 5v14" stroke-width="3.2"/>', 22),
+    sound: ico('<path d="M4 9v6h4l5 4V5L8 9zm12.5-.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/>'),
+    muted: ico('<path d="M4 9v6h4l5 4V5L8 9zm12 .5 5 5m0-5-5 5"/>'),
+  };
   const safe = x => esc(String(x ?? ''));
   // A logo that fails is remembered and replaced by the fallback icon in the same-sized slot, so redraws
   // (several a second while stations are checked) don't keep re-trying it and shifting the names beside it.
@@ -67,7 +73,19 @@ const Modern = (() => {
     '<div class="m-browser-search"><input type="search" id="mSearch" placeholder="Search stations in this view…" aria-label="Search stations"><button id="mSearchWorld" title="Search Radio Browser worldwide">Worldwide</button></div>' +
     '<div class="m-columns" id="mColumns" aria-label="Finder-style station browser"></div>' +
     '<footer class="m-browser-footer"><span class="m-silver-key">✓ Verified working</span><span class="m-failed-key">× Unavailable</span><button id="mTest">Check visible</button></footer></aside>' +
-    '</div><div id="mBackdrop" class="m-backdrop"></div>';
+    '</div>' +
+    // The mini player: what's on and the controls, whenever the big player is out of sight.
+    '<div class="m-mini" id="mMini" role="region" aria-label="Mini player" hidden>' +
+    '<button type="button" class="m-mini-now" id="mMiniNow" title="Show the full player"><span class="m-mini-logo" id="mMiniLogo"></span><span class="m-mini-text"><strong id="mMiniName"></strong><small id="mMiniSub"></small></span></button>' +
+    '<div class="m-mini-ctl">' +
+    '<button type="button" id="mMiniPrev" aria-label="Previous station" title="Previous station">' + ico('<path d="M6 5v14M19 5 9 12l10 7z"/>') + '</button>' +
+    '<button type="button" id="mMiniPlay" class="m-mini-play" aria-label="Play" title="Play / Pause"></button>' +
+    '<button type="button" id="mMiniNext" aria-label="Next station" title="Next station">' + ico('<path d="M18 5v14M5 5l10 7-10 7z"/>') + '</button>' +
+    '<button type="button" id="mMiniStop" aria-label="Stop" title="Stop">' + ico('<rect x="6" y="6" width="12" height="12" rx="1.5"/>') + '</button>' +
+    '<button type="button" id="mMiniMute" aria-label="Mute" title="Mute (M)"></button>' +
+    '<input id="mMiniVol" type="range" min="0" max="100" step="1" value="80" aria-label="Volume">' +
+    '</div></div>' +
+    '<div id="mBackdrop" class="m-backdrop"></div>';
   for(const option of $m('mSleep').options) option.dataset.originalLabel=option.textContent;
   // Layouts: one screen (narrow, wide, rail) or two screens either side of a hinge.
   const railMode = () => !dual && matchMedia(RAIL).matches;
@@ -89,6 +107,7 @@ const Modern = (() => {
     browserOpen = open;
     syncInert();
     root.classList.toggle('m-browser-open', open);
+    paintLive();
     $m('mStationToggle').setAttribute('aria-expanded', String(open));
     if (open) { drawBrowser(); if (overlayMode()) $m('mBrowserClose').focus({preventScroll:true}); }
     else if (!auto && overlayMode()) $m('mStationToggle').focus({preventScroll:true});
@@ -97,6 +116,7 @@ const Modern = (() => {
     navOpen = open;
     syncInert();
     root.classList.toggle('m-nav-open', open);
+    paintLive();
     if (open) root.querySelector('.m-navitem')?.focus({ preventScroll: true });
   }
   function setView(v) {
@@ -299,6 +319,54 @@ const Modern = (() => {
       const selected=select.selectedOptions[0];
       if(selected && selected.textContent!==display)selected.textContent=display;
     }
+    paintMini(busy,title,song);
+  }
+  /* ---------- the mini player ----------
+     Shown while a station is chosen and the big player can't be seen: scrolled away (presets, recently played),
+     or covered by the picker or the menu. It sits under the screen, never on top of it, so nothing is hidden. */
+  let bigInView = true, miniKey = '';
+  function bigCovered() { return (overlayMode() && browserOpen) || (navOverlay() && navOpen); }
+  function paintMini(busy,title,song) {
+    const st=S.current, bar=$m('mMini');
+    const show=!!st && (!bigInView || bigCovered());
+    if(bar.hidden===show){bar.hidden=!show;root.classList.toggle('m-mini-on',show);}
+    const h=show?bar.offsetHeight+'px':'0px'; // messages (the toast) pop up above the bar
+    if(document.documentElement.style.getPropertyValue('--mini')!==h)document.documentElement.style.setProperty('--mini',h);
+    if(!show)return;
+    if(miniKey!==st.key){miniKey=st.key;$m('mMiniName').textContent=st.name;$m('mMiniLogo').innerHTML=image(st,true);$m('mMiniNow').title='Show the full player: '+st.name;}
+    // The song when the station sends titles, otherwise what the player is doing.
+    const sub=song?'♪ '+song:Radio.state==='live'?(S.buffered>=1?'On air · '+S.buffered+' s buffered':'On air'):title;
+    if($m('mMiniSub').textContent!==sub)$m('mMiniSub').textContent=sub;
+    bar.dataset.state=Radio.state;
+    const play=$m('mMiniPlay'),want=busy?'pause':'play';
+    if(play.dataset.icon!==want){play.dataset.icon=want;play.innerHTML=icons[want];play.setAttribute('aria-label',busy?'Pause':'Play');}
+    const mute=$m('mMiniMute'),quiet=audio.muted||audio.volume===0,mi=quiet?'muted':'sound';
+    if(mute.dataset.icon!==mi){mute.dataset.icon=mi;mute.innerHTML=icons[mi];mute.setAttribute('aria-label',quiet?'Unmute':'Mute');mute.setAttribute('aria-pressed',String(quiet));}
+    const vol=$m('mMiniVol');if(document.activeElement!==vol)vol.value=Math.round((audio.volume||0)*100);
+    const where=S.playFrom==='presets'&&Presets.all().filter(Boolean).length>1?'preset':'station';
+    if($m('mMiniNext').dataset.where!==where){$m('mMiniNext').dataset.where=where;
+      for(const [id,w] of [['mMiniPrev','Previous'],['mMiniNext','Next']]){$m(id).setAttribute('aria-label',w+' '+where);$m(id).title=w+' '+where;}}
+  }
+  // Is the big play button on screen? (Scrolling the page, or a phone rotating, changes it.)
+  new IntersectionObserver(es=>{for(const e of es)bigInView=e.isIntersecting;paintLive();},
+    {root:root.querySelector('.m-center-scroll'),threshold:.6}).observe($m('mPlay'));
+  // Next / previous: through the presets when you started from a preset (like a car radio),
+  // otherwise through the stations the picker shows, skipping ones known to be off air.
+  function skip(dir) {
+    const all=Presets.all(),filled=all.map((p,i)=>p?i:-1).filter(i=>i>=0);
+    if(S.playFrom==='presets'&&filled.length>1){
+      const cur=S.current?.key,from=all[chosenPreset]?.key===cur?chosenPreset:all.findIndex(p=>p?.key===cur);
+      const at=filled.indexOf(from);
+      const next=filled[at<0?(dir>0?0:filled.length-1):(at+dir+filled.length)%filled.length];
+      chosenPreset=next;playStation(stationFor(all[next]));paintPresets(true);return;
+    }
+    step(dir,true);
+  }
+  function showBigPlayer() {
+    openNav(false);
+    if(overlayMode())openBrowser(false);
+    $m('mPlay').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+    $m('mPlay').focus({preventScroll:true});
   }
   function refresh() {
     paintLive();paintPresets();paintRecent();
@@ -332,6 +400,13 @@ const Modern = (() => {
   });
   function flashPreset(i){const b=$m('mPresets').querySelector('[data-preset="'+i+'"]');if(!b)return;b.classList.remove('m-flash');void b.offsetWidth;b.classList.add('m-flash');b.scrollIntoView({block:'nearest',behavior:'smooth'});}
   $m('mSleep').addEventListener('change',e=>Sleep.set(+e.target.value));
+  $m('mMiniNow').addEventListener('click',showBigPlayer);
+  $m('mMiniPlay').addEventListener('click',()=>togglePause());
+  $m('mMiniStop').addEventListener('click',()=>stopPlayback());
+  $m('mMiniPrev').addEventListener('click',()=>skip(-1));
+  $m('mMiniNext').addEventListener('click',()=>skip(1));
+  $m('mMiniMute').addEventListener('click',()=>{if(audio.volume===0){setVolume(.5);setMuted(false);}else setMuted(!audio.muted);});
+  $m('mMiniVol').addEventListener('input',e=>setVolume(+e.target.value/100));
   $m('mVolume').addEventListener('input',e=>setVolume(+e.target.value/100));
   $m('mSearch').addEventListener('input',e=>{query=e.target.value.toLowerCase().trim();drawBrowser();});
   $m('mSearch').addEventListener('keydown',e=>{if(e.key==='Enter'&&query.length>=2)$m('mSearchWorld').click();});
@@ -349,9 +424,9 @@ const Modern = (() => {
     }
     if(b.dataset.country!==undefined){country=b.dataset.country;genre='';drawBrowser();return scrollColumns(2);}
     if(b.dataset.genre!==undefined){genre=b.dataset.genre;drawBrowser();return scrollColumns(3);}
-    if(b.dataset.st!==undefined){const st=$m('mColumns')._shown[+b.dataset.st];if(st){playStation(st);if(!dual)openBrowser(false);}return;}
-    if(b.dataset.recent!==undefined){const r=S.recent[+b.dataset.recent];if(r)playStation(stationFor(r));return;}
-    if(b.dataset.preset!==undefined){clearTimeout(holdTimer);if(held){held=false;return;}const i=+b.dataset.preset,p=Presets.all()[i];if(p){chosenPreset=i;playStation(stationFor(p));paintPresets(true);}else if(S.current){assign(i);flashPreset(i);}else toast('Play a station first, then tap an empty preset to save it');}
+    if(b.dataset.st!==undefined){const st=$m('mColumns')._shown[+b.dataset.st];if(st){S.playFrom='list';playStation(st);if(!dual)openBrowser(false);}return;}
+    if(b.dataset.recent!==undefined){const r=S.recent[+b.dataset.recent];if(r){S.playFrom='list';playStation(stationFor(r));}return;}
+    if(b.dataset.preset!==undefined){clearTimeout(holdTimer);if(held){held=false;return;}const i=+b.dataset.preset,p=Presets.all()[i];if(p){chosenPreset=i;S.playFrom='presets';playStation(stationFor(p));paintPresets(true);}else if(S.current){assign(i);flashPreset(i);}else toast('Play a station first, then tap an empty preset to save it');}
   });
   const presetsEl=$m('mPresets');
   presetsEl.addEventListener('pointerdown',e=>{const b=e.target.closest('[data-preset]');if(!b)return;downKey=+b.dataset.preset;held=false;clearTimeout(holdTimer);holdTimer=setTimeout(()=>{held=true;assign(downKey);navigator.vibrate?.(30)},650);});
@@ -448,5 +523,5 @@ const Modern = (() => {
   keyboardInset();
   setInterval(refresh,900);
   refresh();
-  return {refresh,openBrowser};
+  return {refresh,openBrowser,skip};
 })();

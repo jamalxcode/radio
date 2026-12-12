@@ -475,8 +475,8 @@ if ('mediaSession' in navigator) {
   on('play', () => (Radio.state === 'paused' ? resumePlayback() : Radio.state !== 'live' && togglePlay()));
   on('pause', pausePlayback);
   on('stop', stopPlayback);
-  on('nexttrack', () => step(1));
-  on('previoustrack', () => step(-1));
+  on('nexttrack', () => skipStation(1));
+  on('previoustrack', () => skipStation(-1));
 }
 
 // What's happening with the stream in words ("Trying backup link 2 of 3…"): the screen shows it under the status.

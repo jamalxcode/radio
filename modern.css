@@ -395,3 +395,38 @@ body.modern-ui .toast{bottom:calc(20px + var(--sa-b) + var(--kb));max-width:calc
 /* Station rows: the logo slot is always the same size (logo, loading, or fallback icon), so names never shift. */
 #modernApp .m-st-select>img,#modernApp .m-st-select>.m-fallback{flex:none;width:32px;height:32px;min-width:32px}
 @media(max-width:1049px){#modernApp .m-st-select>img,#modernApp .m-st-select>.m-fallback{width:27px;height:27px;min-width:27px}}
+
+/* ---------- Mini player: under the screen (never over it) while the big player is out of sight ----------
+   The app becomes a column: the screen above, the bar below, both inside the safe area. */
+body.modern-ui #modernApp{display:flex;flex-direction:column}
+#modernApp .m-shell{flex:1 1 auto;min-height:0;height:auto}
+#modernApp .m-mini{flex:none;position:relative;z-index:22;display:flex;align-items:center;gap:10px;padding:7px 12px;background:#18293b;border-top:1px solid var(--m-border);box-shadow:0 -6px 24px #020a1480}
+#modernApp .m-mini[hidden]{display:none}
+#modernApp .m-mini-now{flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:10px;text-align:left;padding:4px!important;border-radius:10px!important;min-height:44px}
+#modernApp .m-mini-now:hover,#modernApp .m-mini-now:focus-visible{background:#243a50!important}
+#modernApp .m-mini-logo{flex:none;width:38px;height:38px;border-radius:9px;background:#2c4660;border:1px solid #648199;display:grid;place-items:center;overflow:hidden}
+#modernApp .m-mini-logo img,#modernApp .m-mini-logo .m-fallback{width:100%;height:100%;object-fit:contain;display:grid;place-items:center}
+#modernApp .m-mini-text{min-width:0;display:flex;flex-direction:column;gap:2px}
+#modernApp .m-mini-text strong,#modernApp .m-mini-text small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#modernApp .m-mini-text strong{font-size:14px}
+#modernApp .m-mini-text small{font-size:12px;color:#c7d7e4}
+#modernApp .m-mini[data-state="nosignal"] .m-mini-text small{color:#ffd0a4}
+#modernApp .m-mini-ctl{flex:none;display:flex;align-items:center;gap:4px}
+#modernApp .m-mini-ctl button{width:44px;height:44px;display:grid!important;place-items:center;border-radius:50%!important;padding:0!important;color:#e9f3fb!important}
+#modernApp .m-mini-ctl button:hover,#modernApp .m-mini-ctl button:focus-visible{background:#2a4257!important}
+#modernApp .m-mini-ctl .m-mini-play{color:#0a2537!important;background:#b1dcf4!important}
+#modernApp .m-mini-ctl .m-mini-play:hover{background:#d0ecfb!important}
+#modernApp .m-mini-ctl button[aria-pressed="true"]{color:#ffd0a4!important}
+#modernApp #mMiniVol{width:96px;margin-left:4px;accent-color:#8dd0f3}
+/* Touch screens and narrow windows: the device's own volume buttons, so just mute */
+@media (pointer:coarse),(max-width:620px){#modernApp #mMiniVol{display:none}}
+/* Phones in portrait: station and song on one row, the controls spread out on the next */
+@media(max-width:479px){
+  #modernApp .m-mini{flex-wrap:wrap;gap:2px 8px;padding:6px 10px 4px}
+  #modernApp .m-mini-now{flex-basis:100%}
+  #modernApp .m-mini-ctl{flex:1 1 100%;justify-content:space-around}
+}
+/* Rail (landscape phones and other short screens): a slimmer bar */
+#modernApp.m-rail .m-mini{padding-block:3px}
+/* Messages pop up above the bar, not over it */
+body.modern-ui .toast{bottom:calc(20px + var(--sa-b) + var(--kb) + var(--mini,0px))}

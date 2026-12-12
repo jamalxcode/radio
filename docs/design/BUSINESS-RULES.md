@@ -33,6 +33,7 @@ What radio.sala.company does, as rules. Keep this in sync with the code: when a 
 16d. HLS: 5 segments behind live, up to 60 s buffered, patient segment retries (8).
 17. The relay (`radio-relay` Cloudflare Worker) is tried once for streams the browser can't play directly (plain HTTP, no CORS). **Direct always goes first.** HLS isn't relayed. The relay accepts only radio.sala.company and localhost, blocks private hosts, caches nothing.
 18. **A station that won't play is skipped by default** (Settings can turn it off): the reason is shown in plain words, a 3-second **Stay** option keeps the station, a toast names the skipped station, and skipping stops after **5 stations in a row** fail. Skipping follows the picker's current station list and skips stations already known to be bad.
+18a. **Next / previous station** (mini player, N / P, headset and lock-screen buttons) go through the **presets** when the station was started from a preset (in slot order, skipping empty slots, wrapping round), otherwise through the picker's current list, skipping stations already known to be off air. Live radio has no songs to skip: "next" always means the next station.
 19. Pause keeps your place a little behind live; after a pause longer than a minute, resuming reconnects at the live point.
 20. Song titles come from the SomaFM API, HLS ID3, ICY metadata, Icecast `status-json.xsl` and Shoutcast `/currentsong`; every song heard is kept in **All songs heard**.
 
