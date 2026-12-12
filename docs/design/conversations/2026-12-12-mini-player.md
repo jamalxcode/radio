@@ -78,3 +78,11 @@ Owner conversation with Claude Code. Decisions: [DECISIONS-2026-11-09.md](../DEC
 - **Fix:** start recording first, then keep redrawing twice a second.
 - **Also:** Safari's own picture-in-picture call is now tried first. If it still fails, the message now says why in plain words (not ready yet, only right after a click, not supported), so the next report pinpoints the cause.
 - **Status:** retested in Chromium, including an imitation of Safari's call. A real Safari retest by the owner is the final check.
+
+## Follow-up: "it says Popped out, but nothing is shown"
+**Owner** (Safari, after the fix above): "I tried it, it says Popped out, but nothing is shown."
+
+**What this means:** Safari accepted the request but showed no picture.
+- **Best guess:** Safari doesn't draw a canvas that isn't part of the page, so the video stayed empty.
+- **Fix:** the canvas is now in the page (invisible), and a new frame is requested after each draw.
+- **Test page:** since real Safari can't be run here, a test page went up at radio.sala.company/pip-test.html. It tries picture-in-picture three ways, each with Safari's own call and the standard one, and shows what Safari reports. The owner's results from it will show which way works.

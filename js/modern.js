@@ -388,7 +388,12 @@ const Modern = (() => {
     vp={canvas,video,active:false,ours:false};
     // Safari only sends a frame when the canvas is drawn after the capture starts; a video without a picture
     // can't go into picture-in-picture. So: capture first, then draw, and keep drawing (twice a second).
+    // Safari may never draw a canvas that isn't in the page, so it sits in the page too (invisible, not hidden).
+    canvas.setAttribute('aria-hidden','true');
+    canvas.style.cssText='position:fixed;left:0;bottom:0;width:2px;height:2px;opacity:.01;pointer-events:none';
+    document.body.append(canvas);
     video.srcObject=canvas.captureStream(5);
+    vp.track=video.srcObject.getVideoTracks()[0];
     document.body.append(video);
     drawVideoPop();
     video.play().catch(()=>{});
@@ -431,6 +436,7 @@ const Modern = (() => {
     c.fillStyle='#f3f7fc';c.font='700 40px '+font;c.fillText(fit(vpText[0],W-210),200,93);
     c.fillStyle=Radio.state==='nosignal'?'#ffd0a4':'#c7d7e4';c.font='30px '+font;c.fillText(fit(vpText[1],W-180),180,140);
     c.fillStyle='#8aa2b8';c.font='20px '+font;c.fillText('radio.sala.company',180,178);
+    vp.track?.requestFrame?.(); // ask for a frame now, where the browser supports it
   }
   async function videoPopOut(){
     const v=vpSetup(),video=v.video;

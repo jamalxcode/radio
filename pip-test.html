@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pop-out test</title>
+<!-- A diagnostic page for the Safari pop-out (macOS picture-in-picture of a canvas-drawn video).
+     Each test opens picture-in-picture a different way and shows what the browser reports. Not linked from the app. -->
+<style>
+  :root{color-scheme:dark}
+  body{margin:0;padding:24px 16px 48px;background:#0e1927;color:#f3f7fc;font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{max-width:760px;margin:0 auto}
+  h1{font-size:22px;margin:0 0 6px}
+  p{color:#c7d7e4;margin:0 0 14px}
+  .test{background:#18293b;border:1px solid #415a72;border-radius:14px;padding:14px;margin:14px 0}
+  .test h2{font-size:16px;margin:0 0 4px}
+  .test p{font-size:13px;margin:0 0 10px}
+  .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  button{font:inherit;font-weight:650;color:#0a2537;background:#b1dcf4;border:0;border-radius:999px;padding:9px 16px;cursor:pointer}
+  button.alt{background:#304d64;color:#e9f3fb;border:1px solid #64849e}
+  .status{font:12px/1.5 ui-monospace,Menlo,monospace;color:#cfe0ee;background:#0f1c2b;border-radius:8px;padding:8px 10px;margin-top:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+  .preview{width:288px;max-width:100%;height:80px;border-radius:8px;background:#000;margin-top:10px;display:block}
+  .hide{position:fixed;left:0;bottom:0;width:2px;height:2px;opacity:.01;pointer-events:none}
+  #ua{font:12px ui-monospace,Menlo,monospace;color:#8aa2b8}
+</style>
+</head>
+<body>
+<main>
+  <h1>Pop-out test</h1>
+  <p>Try each test with both buttons. For each one, note whether a small window appeared with the picture in it (a clock and a counter), an empty window, or nothing. Then send a screenshot of this page.</p>
+  <div id="tests"></div>
+  <p id="ua"></p>
+</main>
+<script>
+'use strict';
+document.getElementById('ua').textContent = navigator.userAgent;
+const TESTS = [
+  { id: 'a', title: 'A. Like the radio now', note: 'Canvas in the page, video almost invisible (2 px).', canvasInPage: true, visibleVideo: false },
+  { id: 'b', title: 'B. Visible video', note: 'Canvas in the page, video shown below at normal size.', canvasInPage: true, visibleVideo: true },
+  { id: 'c', title: 'C. Like the first Safari version', note: 'Canvas not in the page, video almost invisible.', canvasInPage: false, visibleVideo: false },
+];
+for (const t of TESTS) {
+  const box = document.createElement('section');
+  box.className = 'test';
+  box.innerHTML = `<h2>${t.title}</h2><p>${t.note}</p><div class="row">
+    <button data-way="webkit">Pop out (Safari way)</button><button class="alt" data-way="standard">Pop out (standard way)</button>
+    <button class="alt" data-way="close">Close</button></div><div class="status">Starting…</div>`;
+  document.getElementById('tests').append(box);
+  const status = box.querySelector('.status');
+  const canvas = document.createElement('canvas');
+  canvas.width = 720; canvas.height = 200;
+  if (t.canvasInPage) { canvas.className = 'hide'; document.body.append(canvas); }
+  const video = document.createElement('video');
+  video.muted = true; video.playsInline = true; video.setAttribute('playsinline', ''); video.autoplay = true;
+  if (t.visibleVideo) { video.className = 'preview'; box.append(video); } else { video.className = 'hide'; document.body.append(video); }
+  const stream = canvas.captureStream(5), track = stream.getVideoTracks()[0];
+  video.srcObject = stream;
+  let n = 0, frames = 0, last = '';
+  const ctx = canvas.getContext('2d');
+  function draw() {
+    n++;
+    ctx.fillStyle = '#18293b'; ctx.fillRect(0, 0, 720, 200);
+    ctx.fillStyle = '#b1dcf4'; ctx.font = '700 64px system-ui,-apple-system,sans-serif';
+    ctx.fillText(new Date().toLocaleTimeString(), 30, 95);
+    ctx.fillStyle = '#c7d7e4'; ctx.font = '34px system-ui,-apple-system,sans-serif';
+    ctx.fillText(`Test ${t.id.toUpperCase()} · frame ${n}`, 30, 160);
+    track.requestFrame?.();
+  }
+  draw(); setInterval(draw, 500);
+  video.play().catch(e => { last = 'play: ' + e.name; });
+  if (video.requestVideoFrameCallback) { const count = () => { frames++; video.requestVideoFrameCallback(count); }; video.requestVideoFrameCallback(count); }
+  const mode = () => video.webkitPresentationMode || (document.pictureInPictureElement === video ? 'picture-in-picture' : 'inline');
+  for (const ev of ['enterpictureinpicture', 'leavepictureinpicture', 'webkitpresentationmodechanged', 'pause', 'play'])
+    video.addEventListener(ev, () => { last = ev + ' (' + new Date().toLocaleTimeString() + ')'; });
+  setInterval(() => {
+    status.textContent =
+      `video: ${video.videoWidth}×${video.videoHeight}, readyState ${video.readyState}, ${video.paused ? 'paused' : 'playing'}, frames shown ${video.requestVideoFrameCallback ? frames : 'n/a'}\n` +
+      `mode: ${mode()} · Safari way ${typeof video.webkitSetPresentationMode === 'function' ? (video.webkitSupportsPresentationMode?.('picture-in-picture') ? 'ready' : 'not ready') : 'missing'} · standard ${document.pictureInPictureEnabled ? 'yes' : 'no'} · requestFrame ${track.requestFrame ? 'yes' : 'no'}\n` +
+      `last: ${last || '—'}`;
+  }, 400);
+  box.addEventListener('click', e => {
+    const way = e.target.closest('button')?.dataset.way;
+    if (!way) return;
+    try {
+      if (video.paused) video.play().catch(() => {});
+      if (way === 'close') {
+        if (typeof video.webkitSetPresentationMode === 'function' && video.webkitPresentationMode === 'picture-in-picture') video.webkitSetPresentationMode('inline');
+        else if (document.pictureInPictureElement) document.exitPictureInPicture();
+      } else if (way === 'webkit') {
+        if (typeof video.webkitSetPresentationMode !== 'function') { last = 'Safari way: not in this browser'; return; }
+        video.webkitSetPresentationMode('picture-in-picture'); last = 'Safari way: asked';
+      } else {
+        video.requestPictureInPicture().then(() => { last = 'standard: opened'; }, err => { last = 'standard: ' + err.name + ': ' + err.message; });
+      }
+    } catch (err) { last = way + ': ' + err.name + ': ' + err.message; }
+  });
+}
+</script>
+</body>
+</html>
