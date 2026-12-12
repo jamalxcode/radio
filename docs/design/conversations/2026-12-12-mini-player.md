@@ -52,3 +52,20 @@ Owner conversation with Claude Code. Decisions: [DECISIONS-2026-11-09.md](../DEC
 - **Setup:** headless Chromium, which supports the feature, with the same local stream server.
 - **Every control in the window drove the tab.** The window opened and closed correctly, the layout fit at 400 × 128 and 560 × 90, and touch phones show no pop-out button.
 - **One bug was found and fixed:** the bar stayed hidden in the window because a check compared the window object with `true`.
+
+## Follow-up: other desktops, and Safari
+**Owner:** "I'm on multiple desktops on my Mac and I've got radio.sala.company in one browser on a separate desktop, and don't get a mini window when I change desktops, fix it." Then: "It's running on Safari."
+
+**What Claude found:**
+- Safari doesn't support the pop-out window built earlier (Document Picture-in-Picture), so the **Pop out** button never appeared there.
+- No browser lets a page open a window by itself without a click. The one exception is Chrome/Edge 134+, which can ask the page to pop out when you leave the tab while audio plays.
+
+**What was built:**
+- **Safari:** **Pop out** shows a live picture of the mini player (station, song or state) in macOS's own picture-in-picture. macOS keeps that window on top and on every desktop, so you pop it out once and it follows you. Its ⏯ plays and pauses the radio. Next and previous still work from the keyboard's media keys and Control Center.
+- **Chrome and Edge:** they can now pop out by themselves when you leave the tab while a station plays, and close that window when you come back.
+
+**Testing:**
+- **Setup:** headless Chromium, with the Safari route forced.
+- **Results:** the window opened, ⏯ paused and resumed the radio, the picture followed a station change, and the button closed the window.
+- **Bug found and fixed:** the buttons passed their click event into the pop-out function, which read it as "opened automatically". Clicks then did nothing on the Safari route, and **Popped out** didn't close the Chrome window.
+- **Not checked here:** real Safari and macOS behaviour, including the window on every desktop.

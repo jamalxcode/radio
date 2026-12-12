@@ -14,6 +14,8 @@ Things that went wrong or were hard to find, and what to do differently. Add to 
 - **A bottom bar should take space, not cover it.** The mini player is a sibling after `.m-shell` in a flex column, so the screen above shrinks to make room: no last row or picker footer hidden underneath, no extra padding to keep in sync, and it stays outside the overlays that make the screen `inert`. Anything else pinned to the bottom (the toast) moves up by `--mini`.
 
 - **An element moved into another window leaves `document.getElementById` behind.** The pop-out moves the mini bar into a Picture-in-Picture window; lookups by id in the page then return null. Hold the element and query inside it.
+- **Never hand a click handler a function that takes an option.** `addEventListener('click', popOut)` passed the event as `popOut(auto)`, so every click looked automatic. Wrap it: `() => popOut()`. A test step that printed "closed by button: pip true" showed it and was missed; read every line of a test's output.
+- **Safari isn't Chrome on a Mac.** The owner's browser lacked the API the pop-out was built on, so the button never appeared. Ask or check which browser before building on a Chromium-only API, and test the fallback by deleting the API in an init script.
 - **Compare booleans, not objects.** `show = popped || …` was the window object, so `bar.hidden === show` never matched and the bar stayed hidden in the pop-out. `!!popped` fixed it.
 
 ## Streaming and buffering
