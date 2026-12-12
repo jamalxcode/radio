@@ -69,3 +69,12 @@ Owner conversation with Claude Code. Decisions: [DECISIONS-2026-11-09.md](../DEC
 - **Results:** the window opened, ⏯ paused and resumed the radio, the picture followed a station change, and the button closed the window.
 - **Bug found and fixed:** the buttons passed their click event into the pop-out function, which read it as "opened automatically". Clicks then did nothing on the Safari route, and **Popped out** didn't close the Chrome window.
 - **Not checked here:** real Safari and macOS behaviour, including the window on every desktop.
+
+## Follow-up: "Your browser didn't open the pop-out window" in Safari
+**Owner** (screenshot from Safari on macOS): "I tried Pop out in Safari and got this. How do I fix it from the browser, or from your side?"
+
+**Answer:** nothing to change in Safari, which has no setting for this. The fault was in the page.
+- **Cause:** the picture was drawn once, *before* recording of the canvas started. Chrome keeps sending frames anyway, so the tests in Chromium passed. Safari only sends a frame when the canvas is redrawn, so it got a video with no picture and refused to pop it out.
+- **Fix:** start recording first, then keep redrawing twice a second.
+- **Also:** Safari's own picture-in-picture call is now tried first. If it still fails, the message now says why in plain words (not ready yet, only right after a click, not supported), so the next report pinpoints the cause.
+- **Status:** retested in Chromium, including an imitation of Safari's call. A real Safari retest by the owner is the final check.

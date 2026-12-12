@@ -386,27 +386,31 @@ const Modern = (() => {
     video.muted=true;video.playsInline=true;video.setAttribute('playsinline','');video.setAttribute('aria-hidden','true');
     video.style.cssText='position:fixed;left:0;bottom:0;width:2px;height:2px;opacity:.01;pointer-events:none';
     vp={canvas,video,active:false,ours:false};
-    drawVideoPop();
+    // Safari only sends a frame when the canvas is drawn after the capture starts; a video without a picture
+    // can't go into picture-in-picture. So: capture first, then draw, and keep drawing (twice a second).
     video.srcObject=canvas.captureStream(5);
     document.body.append(video);
+    drawVideoPop();
     video.play().catch(()=>{});
-    video.addEventListener('enterpictureinpicture',()=>{vp.active=true;drawVideoPop();paintLive();});
-    video.addEventListener('leavepictureinpicture',()=>{vp.active=false;paintLive();});
+    const pipState=()=>{const on=vpInPip();if(on!==vp.active){vp.active=on;drawVideoPop();paintLive();}};
+    for(const ev of ['enterpictureinpicture','leavepictureinpicture','webkitpresentationmodechanged'])video.addEventListener(ev,pipState);
     // ⏯ in the window pauses the video: pass it on to the radio, then keep the video running.
     // Closing the window may pause the video too, so only a pause while the window stays open counts.
     video.addEventListener('pause',()=>{
       if(vp.ours||!vp.active)return;
       setTimeout(()=>{
-        if(!vp.active||document.pictureInPictureElement!==video)return;
+        if(!vp.active||!vpInPip())return;
         if(S.current)togglePause();
         vp.ours=true;video.play().catch(()=>{}).finally(()=>{vp.ours=false;});
       },350);
     });
     // Back from the window: keep the (hidden) video running for next time.
     video.addEventListener('leavepictureinpicture',()=>{if(video.paused)video.play().catch(()=>{});});
-    setInterval(()=>{if(vp.active)drawVideoPop();},1000); // keeps frames coming
+    setInterval(drawVideoPop,500); // keeps frames coming, so the video always has a picture
     return vp;
   }
+  // Safari reports picture-in-picture through its own presentation mode as well as the standard API.
+  const vpInPip=()=>!!vp&&(document.pictureInPictureElement===vp.video||vp.video.webkitPresentationMode==='picture-in-picture');
   function videoPopText(name,sub){
     if(vpText[0]===name&&vpText[1]===sub)return;
     vpText=[name,sub];
@@ -429,11 +433,29 @@ const Modern = (() => {
     c.fillStyle='#8aa2b8';c.font='20px '+font;c.fillText('radio.sala.company',180,178);
   }
   async function videoPopOut(){
-    const v=vpSetup();
-    if(document.pictureInPictureElement===v.video){document.exitPictureInPicture().catch(()=>{});return;}
+    const v=vpSetup(),video=v.video;
+    if(vpInPip()){
+      if(typeof video.webkitSetPresentationMode==='function'&&video.webkitPresentationMode==='picture-in-picture')video.webkitSetPresentationMode('inline');
+      else document.exitPictureInPicture().catch(()=>{});
+      return;
+    }
     drawVideoPop();
-    try{if(v.video.paused)v.video.play().catch(()=>{});await v.video.requestPictureInPicture();}
-    catch(e){toast('Your browser didn’t open the pop-out window');}
+    if(video.paused)video.play().catch(()=>{});
+    // Safari's own call first: it works straight from the click. The standard call otherwise.
+    try{
+      if(typeof video.webkitSetPresentationMode==='function'&&video.webkitSupportsPresentationMode?.('picture-in-picture')){
+        video.webkitSetPresentationMode('picture-in-picture');
+        setTimeout(()=>{if(!vpInPip())toast('The pop-out didn’t open. Click Pop out again in a second.');},1500);
+        return;
+      }
+      await video.requestPictureInPicture();
+    }catch(e){
+      console.warn('Pop-out refused:',e);
+      // Plain words, but different for each cause, so a report says what went wrong.
+      toast(video.readyState<1?'The pop-out isn’t ready yet. Click Pop out again in a second.':
+        e?.name==='NotAllowedError'?'The browser only allows the pop-out right after a click. Click Pop out again.':
+        e?.name==='NotSupportedError'?'This browser can’t pop out the player.':'Your browser didn’t open the pop-out window ('+(e?.name||'unknown reason')+').');
+    }
   }
   let autoPopped=false; // opened by the browser when you left the tab, not by a click
   async function popOut(auto=false){
