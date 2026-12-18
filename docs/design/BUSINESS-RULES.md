@@ -13,6 +13,7 @@ What radio.sala.company does, as rules. Keep this in sync with the code: when a 
 ## Station sources
 5. **Radio Browser** is the default source (live API, only stations that passed its own check). On a first visit its top stations load **once**; if the person removes that list it stays removed (`S.ui.seeded`).
 6. Other sources: SomaFM (official API), junguler's genre M3U lists on GitHub, curated public collections (`lists/curated.json`, refreshed daily, committed copy as fallback), mirrored lists for servers that block browsers (copied daily into the published site, never into git), and the person's own M3U/PLS (URL, file or pasted text).
+6a. Curated collections (`scripts/curated.mjs`): IPRD by country; Radio Playlists by genre (AlonDrilich/radio-playlists since 2026-12-18; the dderry2 copy stopped updating on 2026-10-26, and saved lists pointing at it were moved once); Recommended Radio Streams; Internet Radio Streams; High-quality streams (Pulham, FLAC and 320 kbps, added 2026-12-18). The committed `curated.json` is only replaced when all five answer.
 7. A `?m3u=<url>` link adds a list **only after the person confirms** it (a link must not add a list silently).
 8. Saved lists refresh after 24 hours.
 

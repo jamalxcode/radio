@@ -22,13 +22,14 @@ try {
   console.log(`ok   iprd: ${items.length} countries`);
 } catch (e) { console.error('fail iprd:', e.message); }
 
-// dderry2/radio-playlists (CC0): Radio Browser repackaged weekly into clean genre and top files.
+// AlonDrilich/radio-playlists (CC0 data): Radio Browser repackaged weekly into clean genre and top files.
+// (Was dderry2/radio-playlists until 2026-12-18: that copy stopped updating on 2026-10-26.)
 try {
-  const base = 'https://raw.githubusercontent.com/dderry2/radio-playlists/main/';
-  const api = await (await get('https://api.github.com/repos/dderry2/radio-playlists/contents/genres')).json();
+  const base = 'https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/';
+  const api = await (await get('https://api.github.com/repos/AlonDrilich/radio-playlists/contents/genres')).json();
   const items = api.filter((f) => f.name.endsWith('.m3u')).map((f) => ({ name: title(f.name), url: base + 'genres/' + f.name, size: f.size }));
   items.unshift({ name: 'Top 500 worldwide', url: base + 'top/top-500.m3u' });
-  groups.push({ id: 'rp', name: 'Radio Playlists · by genre (weekly)', home: 'https://github.com/dderry2/radio-playlists',
+  groups.push({ id: 'rp', name: 'Radio Playlists · by genre (weekly)', home: 'https://github.com/AlonDrilich/radio-playlists',
     blurb: 'Working stations from the Radio Browser directory, rebuilt every week into one file per genre, plus a worldwide top 500.', items });
   console.log(`ok   rp: ${items.length} files`);
 } catch (e) { console.error('fail rp:', e.message); }
@@ -67,6 +68,19 @@ try {
   console.log(`ok   mp: ${items.length} files`);
 } catch (e) { console.error('fail mp:', e.message); }
 
+// Pulham/Internet-Radio-HQ-URL-playlists: one listener's list of high-quality streams (FLAC, AAC/MP3 320 kbps).
+try {
+  const url = 'https://raw.githubusercontent.com/Pulham/Internet-Radio-HQ-URL-playlists/main/Radio%20Stations.m3u';
+  const text = await (await get(url)).text();
+  const count = text.split(/\r?\n/).filter((l) => /^https?:\/\//i.test(l.trim())).length;
+  if (!count) throw new Error('no stream URLs in the file');
+  groups.push({ id: 'hq', name: 'High-quality streams · FLAC and 320 kbps', home: 'https://github.com/Pulham/Internet-Radio-HQ-URL-playlists',
+    blurb: `About ${count} hand-picked streams chosen for sound quality: lossless FLAC (Radio Paradise, Naim, Mother Earth and more) and AAC/MP3 at 320 kbps.`,
+    items: [{ name: 'All stations', url }] });
+  console.log(`ok   hq: ${count} streams`);
+} catch (e) { console.error('fail hq:', e.message); }
+
 // The committed curated.json is the fallback: only replace it when every collection answered.
-if (groups.length === 4) await writeFile('lists/curated.json', JSON.stringify({ updated: new Date().toISOString(), groups }, null, 1) + '\n');
-else { console.error(`only ${groups.length}/4 collections answered; keeping the committed catalogue`); process.exit(1); }
+const EXPECTED = 5;
+if (groups.length === EXPECTED) await writeFile('lists/curated.json', JSON.stringify({ updated: new Date().toISOString(), groups }, null, 1) + '\n');
+else { console.error(`only ${groups.length}/${EXPECTED} collections answered; keeping the committed catalogue`); process.exit(1); }

@@ -44,4 +44,10 @@ GitHub was searched for radio list collections updated recently and compared wit
 | niftyopen/OpenStations | 52 curated stations, new, mostly SomaFM/KEXP-style favourites | Skip for now: small, overlaps |
 | AirwaveDB/streams | JSON with codec, bitrate and availability, new, no stars | Watch: not M3U, unknown source |
 
-Waiting for the owner's choice before changing the sources.
+**Owner:** "Swap AlonDrilich/radio-playlists, add Pulham/Internet-Radio-HQ-URL-playlists."
+
+**Done:**
+- **Radio Playlists by genre** now comes from AlonDrilich. Lists the owner had added from the old copy were moved over once.
+- **New collection: "High-quality streams · FLAC and 320 kbps"**, under Curated collections in the Add-list dialog.
+- **Station names** that begin with " - " are now cleaned up.
+- **Tested:** the high-quality list loads all 167 stations.

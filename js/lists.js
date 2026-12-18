@@ -91,7 +91,8 @@ function langNames(raw) {
     .map(l => l.replace(/(^|[\s-])\p{L}/gu, c => c.toUpperCase())))].slice(0, 3).join(';');
 }
 const langsOf = st => (st.lang || '').split(';').filter(Boolean);
-const cleanName = n => n.replace(/\([^)]*\)|\[[^\]]*\]/g, ' ').replace(/\s+/g, ' ').trim();
+// Brackets go; so do separators left at the start (" - RP MELLOW" in some lists).
+const cleanName = n => n.replace(/\([^)]*\)|\[[^\]]*\]/g, ' ').replace(/\s+/g, ' ').trim().replace(/^[-–—·|:•]+\s*/, '');
 const stationKey = e => 'n:' + cleanName(e.name).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim() + '|' + (e.country || '');
 function mergeStations(entries) {
   const map = new Map();

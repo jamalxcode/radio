@@ -335,6 +335,16 @@ async function init() {
     const n = Presets.fill(oldFavs.sort((a, b) => (a.addedAt || 0) - (b.addedAt || 0)));
     if (n) toast(`Your ${n} favorite station${n > 1 ? 's are' : ' is'} now in your presets`);
   }
+  // "Radio Playlists by genre" moved (2026-12-18): dderry2's copy stopped updating; AlonDrilich's carries on.
+  // Once, point lists added from the old copy at the new one; they refresh from there as usual.
+  if (!S.ui.rpMoved) {
+    S.ui.rpMoved = true;
+    saveUi();
+    const OLD = 'https://raw.githubusercontent.com/dderry2/radio-playlists/', NEW = 'https://raw.githubusercontent.com/AlonDrilich/radio-playlists/';
+    let moved = 0;
+    for (const p of S.lists) if (p.url?.startsWith(OLD)) { p.url = NEW + p.url.slice(OLD.length); p.updatedAt = 1; moved++; }
+    if (moved) DB.put('kv', S.lists, 'lists');
+  }
   // The buffer's default went from 6 to 10 seconds (2026-12-18): once, move settings still on the old default.
   if (!S.ui.bufferDefault10) {
     S.ui.bufferDefault10 = true;

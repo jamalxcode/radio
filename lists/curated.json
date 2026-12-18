@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-05T14:21:04.958Z",
+ "updated": "2026-12-18T00:00:00.000Z",
  "groups": [
   {
    "id": "iprd",
@@ -1363,252 +1363,312 @@
   {
    "id": "rp",
    "name": "Radio Playlists · by genre (weekly)",
-   "home": "https://github.com/dderry2/radio-playlists",
+   "home": "https://github.com/AlonDrilich/radio-playlists",
    "blurb": "Working stations from the Radio Browser directory, rebuilt every week into one file per genre, plus a worldwide top 500.",
    "items": [
     {
      "name": "Top 500 worldwide",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/top/top-500.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/top/top-500.m3u"
     },
     {
      "name": "2000s",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/2000s.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/2000s.m3u",
+     "size": 78239
     },
     {
      "name": "60s",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/60s.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/60s.m3u",
+     "size": 75144
     },
     {
      "name": "70s",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/70s.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/70s.m3u",
+     "size": 70823
     },
     {
      "name": "80s",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/80s.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/80s.m3u",
+     "size": 71916
     },
     {
      "name": "90s",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/90s.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/90s.m3u",
+     "size": 73424
     },
     {
      "name": "Adult Contemporary",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/adult-contemporary.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/adult-contemporary.m3u",
+     "size": 72985
     },
     {
      "name": "Alternative",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/alternative.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/alternative.m3u",
+     "size": 72814
     },
     {
      "name": "Ambient",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/ambient.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/ambient.m3u",
+     "size": 74254
     },
     {
      "name": "Blues",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/blues.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/blues.m3u",
+     "size": 73506
     },
     {
      "name": "Chill",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/chill.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/chill.m3u",
+     "size": 77235
     },
     {
      "name": "Chillout",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/chillout.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/chillout.m3u",
+     "size": 74431
     },
     {
      "name": "Christian",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/christian.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/christian.m3u",
+     "size": 67206
     },
     {
      "name": "Christmas",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/christmas.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/christmas.m3u",
+     "size": 77615
     },
     {
      "name": "Classic Hits",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/classic-hits.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/classic-hits.m3u",
+     "size": 70503
     },
     {
      "name": "Classic Rock",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/classic-rock.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/classic-rock.m3u",
+     "size": 74956
     },
     {
      "name": "Classical",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/classical.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/classical.m3u",
+     "size": 70141
     },
     {
      "name": "Country",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/country.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/country.m3u",
+     "size": 69176
     },
     {
      "name": "Cumbia",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/cumbia.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/cumbia.m3u",
+     "size": 42351
     },
     {
      "name": "Dance",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/dance.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/dance.m3u",
+     "size": 70189
     },
     {
      "name": "Deep House",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/deep-house.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/deep-house.m3u",
+     "size": 50343
     },
     {
      "name": "Disco",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/disco.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/disco.m3u",
+     "size": 71977
     },
     {
      "name": "Drum And Bass",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/drum-and-bass.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/drum-and-bass.m3u",
+     "size": 32818
     },
     {
      "name": "Easy Listening",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/easy-listening.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/easy-listening.m3u",
+     "size": 80401
     },
     {
      "name": "Edm",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/edm.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/edm.m3u",
+     "size": 58217
     },
     {
      "name": "Electronic",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/electronic.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/electronic.m3u",
+     "size": 68437
     },
     {
      "name": "Folk",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/folk.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/folk.m3u",
+     "size": 64794
     },
     {
      "name": "Funk",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/funk.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/funk.m3u",
+     "size": 72986
     },
     {
      "name": "Gospel",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/gospel.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/gospel.m3u",
+     "size": 76118
     },
     {
      "name": "Hard Rock",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/hard-rock.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/hard-rock.m3u",
+     "size": 52174
     },
     {
      "name": "Hip Hop",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/hip-hop.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/hip-hop.m3u",
+     "size": 73593
     },
     {
      "name": "House",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/house.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/house.m3u",
+     "size": 70444
     },
     {
      "name": "Indie",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/indie.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/indie.m3u",
+     "size": 71870
     },
     {
      "name": "Instrumental",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/instrumental.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/instrumental.m3u",
+     "size": 46328
     },
     {
      "name": "Jazz",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/jazz.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/jazz.m3u",
+     "size": 70955
     },
     {
      "name": "Kids",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/kids.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/kids.m3u",
+     "size": 41152
     },
     {
      "name": "Latin",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/latin.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/latin.m3u",
+     "size": 83865
     },
     {
      "name": "Lounge",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/lounge.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/lounge.m3u",
+     "size": 74252
     },
     {
      "name": "Metal",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/metal.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/metal.m3u",
+     "size": 67684
     },
     {
      "name": "News",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/news.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/news.m3u",
+     "size": 74162
     },
     {
      "name": "Oldies",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/oldies.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/oldies.m3u",
+     "size": 72198
     },
     {
      "name": "Pop",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/pop.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/pop.m3u",
+     "size": 67288
     },
     {
      "name": "Punk",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/punk.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/punk.m3u",
+     "size": 42246
     },
     {
      "name": "R And B",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/r-and-b.m3u"
-    },
-    {
-     "name": "Ranchera",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/ranchera.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/r-and-b.m3u",
+     "size": 73687
     },
     {
      "name": "Reggae",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/reggae.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/reggae.m3u",
+     "size": 64044
     },
     {
      "name": "Reggaeton",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/reggaeton.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/reggaeton.m3u",
+     "size": 53954
     },
     {
      "name": "Regional Mexican",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/regional-mexican.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/regional-mexican.m3u",
+     "size": 36201
     },
     {
      "name": "Religious",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/religious.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/religious.m3u",
+     "size": 75992
     },
     {
      "name": "Rock",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/rock.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/rock.m3u",
+     "size": 71027
     },
     {
      "name": "Salsa",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/salsa.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/salsa.m3u",
+     "size": 71701
     },
     {
      "name": "Schlager",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/schlager.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/schlager.m3u",
+     "size": 53394
     },
     {
      "name": "Smooth Jazz",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/smooth-jazz.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/smooth-jazz.m3u",
+     "size": 60564
+    },
+    {
+     "name": "Soft Rock",
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/soft-rock.m3u",
+     "size": 34704
     },
     {
      "name": "Soul",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/soul.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/soul.m3u",
+     "size": 72184
     },
     {
      "name": "Sports",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/sports.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/sports.m3u",
+     "size": 77879
     },
     {
      "name": "Talk",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/talk.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/talk.m3u",
+     "size": 71456
     },
     {
      "name": "Techno",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/techno.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/techno.m3u",
+     "size": 74178
     },
     {
      "name": "Top 40",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/top-40.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/top-40.m3u",
+     "size": 70978
     },
     {
      "name": "Trance",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/trance.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/trance.m3u",
+     "size": 60863
     },
     {
      "name": "Tropical",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/tropical.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/tropical.m3u",
+     "size": 51051
     },
     {
      "name": "World",
-     "url": "https://raw.githubusercontent.com/dderry2/radio-playlists/main/genres/world.m3u"
+     "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/world.m3u",
+     "size": 77428
     }
    ]
   },
@@ -1958,6 +2018,18 @@
     {
      "name": "WorldwideFM",
      "url": "https://raw.githubusercontent.com/mikepierce/internet-radio-streams/main/WorldwideFM.m3u"
+    }
+   ]
+  },
+  {
+   "id": "hq",
+   "name": "High-quality streams · FLAC and 320 kbps",
+   "home": "https://github.com/Pulham/Internet-Radio-HQ-URL-playlists",
+   "blurb": "About 167 hand-picked streams chosen for sound quality: lossless FLAC (Radio Paradise, Naim, Mother Earth and more) and AAC/MP3 at 320 kbps.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "https://raw.githubusercontent.com/Pulham/Internet-Radio-HQ-URL-playlists/main/Radio%20Stations.m3u"
     }
    ]
   }

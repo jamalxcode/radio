@@ -87,6 +87,12 @@ The owner was still hearing drops: "make it default to 10 seconds … and in cas
 - **How it grows:** live radio can't be downloaded faster than it's broadcast, so the radio plays 3 % slower (pitch kept, hard to hear) until the extra seconds are in hand, then normal speed. The status line shows "12 of 20 s buffered" while it grows. This was the "slow down slightly" idea from the 2026-12-10 suggestions.
 - Trade-off: the radio drifts further behind live (up to about 20 s plus what was there).
 
+## 3f. Station list sources (2026-12-18)
+- **Radio Playlists by genre** now comes from AlonDrilich/radio-playlists. The dderry2 copy stopped updating on 26 October; this is the same project, rebuilt weekly from Radio Browser, with 68,000 stations against 51,000. Lists people had added from the old copy were pointed at the new one once, and they refresh from there.
+- **New collection: High-quality streams** (Pulham/Internet-Radio-HQ-URL-playlists), about 170 hand-picked FLAC and 320 kbps stations, updated 5 December. Most of its links are plain `http://`, so on the site they play through the relay.
+- **Not added:** M3UPT (Portuguese radio, which IPRD already covers by country), OpenStations (small, overlapping), AirwaveDB (not M3U, new).
+- Station names that start with a separator (" - RP MELLOW") are now cleaned. Station keys already ignored punctuation, so presets are unaffected.
+
 ## 4. Implementation and deployment log
 | PR | Decision implemented |
 | --- | --- |
@@ -105,6 +111,7 @@ The owner was still hearing drops: "make it default to 10 seconds … and in cas
 | [#15](https://github.com/jamalxcode/radio/pull/15) | Merge 1–2-station countries/genres into groups of 6+ with abbreviated names (owner request: shorter lists) |
 | [#16](https://github.com/jamalxcode/radio/pull/16) | Classic interface removed entirely (no `?classic=1`); favorites folded into presets; picker tabs and chips removed; song + artist shown; Knight Rider scanner on the Stations button (owner requests) |
 | [#17](https://github.com/jamalxcode/radio/pull/17) | Picker shows a newly opened list's stations, dropping old filters (owner question about new lists) |
+| 2026-12-18 | Curated lists: Radio Playlists by genre moved to the maintained copy (AlonDrilich); High-quality streams collection added (owner choice; [conversation record](conversations/2026-12-18-bigger-buffer-and-lists.md)) |
 | 2026-12-18 | Buffer 10 s by default, growing to 20 s on trouble by playing 3 % slower (owner request; [conversation record](conversations/2026-12-18-bigger-buffer-and-lists.md)) |
 | 2026-12-12 | Safari pop-out removed after it showed nothing in the owner's Safari; Opera (Chromium) works (owner decision) |
 | 2026-12-12 | Pop-out for Safari (macOS picture-in-picture, follows you across desktops) and automatic pop-out in Chrome/Edge when leaving the tab (owner report from Safari on a Mac with several desktops; [conversation record](conversations/2026-12-12-mini-player.md)) |
