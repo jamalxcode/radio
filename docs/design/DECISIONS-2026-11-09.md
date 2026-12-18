@@ -80,6 +80,13 @@ The owner asked for "a mini version showing what's playing with stop and play an
 - **Other desktops and Safari (same day, owner: "I'm on multiple desktops on my Mac … in Safari, and don't get a mini window when I change desktops"):** browsers only open such windows on a click, so nothing can appear by itself in Safari. Safari got the pop-out too, as a picture of the mini player in macOS picture-in-picture (station, song or state; ⏯ plays and pauses), which macOS keeps on top on every desktop: pop it out once and it follows you. Chrome and Edge 134+ can now pop out by themselves when you leave the tab while a station plays (if the browser allows it), and close that window when you come back.
 - **Safari dropped (same day):** in the owner's Safari the picture-in-picture video reported "Popped out" but showed nothing, even after two fixes. The owner: "I gave up on Safari, it works in Opera." The Safari route and its test page were removed so Safari shows no broken button; the pop-out is for Chromium browsers (Chrome, Edge, Opera). Phones already show the station, song and controls on the lock screen and in the notification shade (Media Session).
 
+## 3e. A bigger buffer that grows (2026-12-18)
+The owner was still hearing drops: "make it default to 10 seconds … and in case of any slight delay or jumps have it grow larger all the way to 20 seconds as it streams" ([conversation record](conversations/2026-12-18-bigger-buffer-and-lists.md)).
+- **10 seconds by default** (was 6). Settings still on the old default were moved once; other choices were kept. Stations start a few seconds later (about 6 s in testing, often less thanks to the server's burst).
+- **Grows by itself up to 20 seconds**: every stall, dropped connection, reconnect or shrinking cushion adds 5 seconds to the goal (one step per 10 seconds), for the rest of the visit.
+- **How it grows:** live radio can't be downloaded faster than it's broadcast, so the radio plays 3 % slower (pitch kept, hard to hear) until the extra seconds are in hand, then normal speed. The status line shows "12 of 20 s buffered" while it grows. This was the "slow down slightly" idea from the 2026-12-10 suggestions.
+- Trade-off: the radio drifts further behind live (up to about 20 s plus what was there).
+
 ## 4. Implementation and deployment log
 | PR | Decision implemented |
 | --- | --- |
@@ -98,6 +105,7 @@ The owner asked for "a mini version showing what's playing with stop and play an
 | [#15](https://github.com/jamalxcode/radio/pull/15) | Merge 1–2-station countries/genres into groups of 6+ with abbreviated names (owner request: shorter lists) |
 | [#16](https://github.com/jamalxcode/radio/pull/16) | Classic interface removed entirely (no `?classic=1`); favorites folded into presets; picker tabs and chips removed; song + artist shown; Knight Rider scanner on the Stations button (owner requests) |
 | [#17](https://github.com/jamalxcode/radio/pull/17) | Picker shows a newly opened list's stations, dropping old filters (owner question about new lists) |
+| 2026-12-18 | Buffer 10 s by default, growing to 20 s on trouble by playing 3 % slower (owner request; [conversation record](conversations/2026-12-18-bigger-buffer-and-lists.md)) |
 | 2026-12-12 | Safari pop-out removed after it showed nothing in the owner's Safari; Opera (Chromium) works (owner decision) |
 | 2026-12-12 | Pop-out for Safari (macOS picture-in-picture, follows you across desktops) and automatic pop-out in Chrome/Edge when leaving the tab (owner report from Safari on a Mac with several desktops; [conversation record](conversations/2026-12-12-mini-player.md)) |
 | 2026-12-12 | Pop-out mini player window for Chrome/Edge on computers (owner request; [conversation record](conversations/2026-12-12-mini-player.md)) |
@@ -108,7 +116,7 @@ The owner asked for "a mini version showing what's playing with stop and play an
 | direct to `main`, 2026-11-11, `304c860` | Station picker reachable on phones and folds: sideways swipes on the columns scroll the row, the slide after a tap isn't cut short by redraws, wider Stations column on narrow screens (owner report from a Galaxy Fold; owner confirmed the fix on the device; [conversation record](conversations/2026-11-11-fold-station-picker.md)) |
 | direct to `main`, 2026-11-11 | Every device: safe areas on all sides, side rail, folding screens, keyboard-aware dialogs, touch sizes, session state, installable-app polish (owner request, applied the same as video.sala.company; [conversation record](conversations/2026-11-09-to-11-12-video-session.md)) |
 
-**Latest functional release:** 2026-12-12 (§3d). Before it: 2026-12-10 (§3c); 2026-11-16 (§3b); `304c860` (2026-11-11, station picker on phones and folds); `130e7db`, `759c013`, `d9afc3d`, `06925b2` were documentation only. The earlier baseline used when these discussions began was merge commit `b5626722608b3933fd982c221181413b7235a078` (PR #9).
+**Latest functional release:** 2026-12-18 (§3e). Before it: 2026-12-12 (§3d); 2026-12-10 (§3c); 2026-11-16 (§3b); `304c860` (2026-11-11, station picker on phones and folds); `130e7db`, `759c013`, `d9afc3d`, `06925b2` were documentation only. The earlier baseline used when these discussions began was merge commit `b5626722608b3933fd982c221181413b7235a078` (PR #9).
 
 ## 5. Known limitations and checks still needed
 - Static JavaScript syntax, expected source structure and selected test logic were checked in the course of implementation. **There is no claim that the full UI has been browser/device-tested** on the actual iPhone Duo, Samsung Fold, desktop Safari or all stream types. One exception: the owner confirmed on a Samsung Galaxy Fold (2026-11-11) that the station picker scrolls sideways to the Stations column with full names and ✓ marks.

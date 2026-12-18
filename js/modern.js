@@ -282,7 +282,7 @@ const Modern = (() => {
     const [title,generic]=states[status]||states.standby;
     // While connecting or after a failure, say what's actually happening ("Trying backup link 2 of 3…").
     const detail=['tuning','buffering','nosignal'].includes(status)&&S.note?S.note:
-      status==='live'&&S.buffered>=1?'Playing · '+S.buffered+' s buffered against dropouts':generic;
+      status==='live'&&S.buffered>=1?'Playing · '+S.buffered+(S.filling>S.buffered?' of '+S.filling:'')+' s buffered against dropouts':generic;
     $m('mConnection').dataset.state=status;
     $m('mConnTitle').textContent=title;
     $m('mConnSub').textContent=detail;
@@ -337,7 +337,7 @@ const Modern = (() => {
     root.classList.toggle('m-mini-on',inPage);
     const h=inPage?bar.offsetHeight+'px':'0px'; // messages (the toast) pop up above the bar
     if(document.documentElement.style.getPropertyValue('--mini')!==h)document.documentElement.style.setProperty('--mini',h);
-    const subText=!st?'Choose a station in the radio tab':song?'♪ '+song:Radio.state==='live'?(S.buffered>=1?'On air · '+S.buffered+' s buffered':'On air'):title;
+    const subText=!st?'Choose a station in the radio tab':song?'♪ '+song:Radio.state==='live'?(S.buffered>=1?'On air · '+S.buffered+(S.filling>S.buffered?' of '+S.filling:'')+' s buffered':'On air'):title;
     paintPop();
     if(!show)return;
     const key=st?.key||'';

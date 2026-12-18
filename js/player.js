@@ -15,6 +15,24 @@ const RETRY_DELAYS = [1000, 3000, 6000]; // reconnect attempts after a drop, bef
 const STALL_LIMIT = 8000;                // buffering this long counts as a drop: reconnect rather than sit in silence
 const RECONNECT_CUSHION = 3;             // seconds buffered before playing again after a drop (shorter gap than the full cushion)
 const LOW_WATER = 2.5, SWITCH_GAP = 60000; // cushion this low and shrinking: switch links early (at most once a minute)
+// A buffer that grows when the stream stutters: each stall, dropped connection or shrinking cushion raises the goal
+// by BUFFER_STEP seconds, up to BUFFER_MAX. Live radio arrives at listening speed, so the buffer can only grow by
+// playing slightly slower (GROW_RATE, pitch kept) until the goal is reached; then normal speed again.
+const BUFFER_MAX = 20, BUFFER_STEP = 5, GROW_RATE = 0.97, GROW_GAP = 10000;
+function bufferGoal() { return Math.max(Number(S.settings.bufferSec) || 0, S.bufferGoal || 0); }
+function growBuffer() {
+  const base = Number(S.settings.bufferSec) || 0;
+  if (!base) return; // buffering is switched off in Settings
+  const now = Date.now();
+  if (now - (S.grewAt || 0) < GROW_GAP) return; // one step per trouble spell, not one per event
+  const goal = Math.min(BUFFER_MAX, Math.max(bufferGoal(), base) + BUFFER_STEP);
+  if (goal <= bufferGoal() && S.bufferGoal) return;
+  S.grewAt = now;
+  S.bufferGoal = goal;
+  if (session) session.fillStuck = false;
+  scheduleRender();
+}
+function setRate(r) { if (audio.playbackRate !== r) { audio.preservesPitch = true; audio.playbackRate = r; } }
 
 function teardown() {
   NowPlaying.stop();
@@ -23,6 +41,7 @@ function teardown() {
   if (mse) { mse.destroy(); mse = null; }
   nativeFail = null;
   engine = '';
+  setRate(1);
   audio.removeAttribute('src');
   audio.load();
 }
@@ -148,7 +167,7 @@ function startEngine(kind, url, token) {
     engine = 'mse';
     mse = mseStream(url, {
       onFatal: msg => fail(msg),
-      onLost: () => { if (token === playToken) s.netLost = Date.now(); },
+      onLost: () => { if (token === playToken) { s.netLost = Date.now(); growBuffer(); } },
       onRecovered: () => { if (token === playToken) { s.netLost = 0; s.quietReconnects = (s.quietReconnects || 0) + 1; } },
     });
     mse.start().then(ok => {
@@ -237,7 +256,7 @@ function onPlayFail(msg) {
   clearTimeout(stallTimer);
   // It was playing and dropped (or a reconnect attempt failed): reconnect the same link quietly a few times.
   if ((s.started || s.reconnecting) && s.retries < RETRY_DELAYS.length) {
-    if (s.started) { const h = H(s.url); h.stalls++; h.lastNote = msg; saveH(h); }
+    if (s.started) { const h = H(s.url); h.stalls++; h.lastNote = msg; saveH(h); growBuffer(); }
     teardown();
     s.reconnecting = true;
     s.retries++;
@@ -406,6 +425,7 @@ audio.addEventListener('waiting', () => {
   if (!s?.started || s.token !== playToken || s.failed || Radio.state === 'paused') return;
   Radio.setState('buffering');
   s.stalls++;
+  growBuffer();
   clearTimeout(stallTimer);
   const tok = s.token;
   stallTimer = setTimeout(() => { if (session === s && s.token === tok && Radio.state === 'buffering') onPlayFail('Stream stalled'); }, STALL_LIMIT);
@@ -491,13 +511,24 @@ function clearNote() { S.note = ''; scheduleRender(); }
    shrinking (the link can't keep up, or its connection is down), move to the next link before the sound stops. */
 setInterval(() => {
   const s = session;
-  if (!s?.started || s.token !== playToken || Radio.state !== 'live') { if (S.buffered != null) { S.buffered = null; scheduleRender(); } return; }
+  if (!s?.started || s.token !== playToken || Radio.state !== 'live') { if (S.buffered != null) { S.buffered = null; S.filling = 0; scheduleRender(); } return; }
   const ahead = bufferedAhead();
   const shown = Math.floor(ahead);
   if (shown !== S.buffered) { S.buffered = shown; scheduleRender(); }
   (s.trend ||= []).push(ahead);
   if (s.trend.length > 12) s.trend.shift();
   const shrinking = s.trend.length >= 10 && s.trend[0] - ahead > 2; // lost over 2 s of cushion in 10 s
+  if (shrinking) growBuffer();
+  // Grow toward the goal by playing 3 % slower; give up for now if the buffer doesn't grow for 30 s
+  // (some players won't hold more), and try again at the next trouble spell.
+  const goal = bufferGoal();
+  if (!s.fillStuck && goal > 0 && ahead < goal - 0.5) {
+    if (audio.playbackRate !== GROW_RATE) { s.fillBest = ahead; s.fillAt = Date.now(); }
+    if (ahead > (s.fillBest || 0) + 0.5) { s.fillBest = ahead; s.fillAt = Date.now(); }
+    if (Date.now() - (s.fillAt || 0) > 30000) { s.fillStuck = true; setRate(1); }
+    else setRate(GROW_RATE);
+  } else if (audio.playbackRate !== 1 && (ahead >= goal || s.fillStuck)) setRate(1);
+  S.filling = audio.playbackRate === GROW_RATE ? goal : 0;
   const down = engine === 'mse' && mse?.reconnecting && s.netLost && Date.now() - s.netLost > 2000;
   if (ahead < LOW_WATER && (shrinking || down) && hasBackup() && !s.switching && Date.now() - (s.switchedAt || 0) > SWITCH_GAP) switchEarly(s);
 }, 1000);

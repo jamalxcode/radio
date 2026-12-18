@@ -70,7 +70,7 @@ One vocabulary everywhere: **On air · Weak · Off air · Blocked · New**. In t
 
 Live radio over the internet hiccups: a busy Wi-Fi, a train tunnel, a station server having a moment. So the radio keeps **a few seconds of audio in hand** before it starts playing:
 
-- **A 6-second cushion by default** (Settings → *Buffer before playing*: off, 3, 6, 10 or 20 seconds). Many stations send a burst on connect, so it often fills in a couple of seconds. While it fills you'll see *Filling the buffer… 4 of 6 s*; once playing, *Playing · 6 s buffered against dropouts*.
+- **A 10-second cushion by default, growing to 20 when the stream stutters.** After a stall or a dropped connection the radio plays 3 % slower (you won't hear it, the pitch stays put) until it has 5 more seconds in hand, up to 20. Earlier it was a 6-second cushion by default (Settings → *Buffer before playing*: off, 3, 6, 10 or 20 seconds). Many stations send a burst on connect, so it often fills in a couple of seconds. While it fills you'll see *Filling the buffer… 4 of 6 s*; once playing, *Playing · 6 s buffered against dropouts*.
 - **For MP3 and AAC stations whose servers allow it, the page downloads the stream itself** (Media Source Extensions, `js/buffer.js`), so it, not the browser, decides how much is buffered.
 - **A dropped connection is reopened quietly** while the cushion keeps playing. Radio servers send a few seconds of recent audio to every new listener, so the radio finds where the new connection overlaps what it already has and skips the repeat. You hear neither a gap nor the same three seconds twice.
 - **A link that can't keep up gets replaced early.** If the cushion keeps shrinking, the next link of the station takes over before the sound stops, without a gap where possible.

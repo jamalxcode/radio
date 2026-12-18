@@ -335,6 +335,12 @@ async function init() {
     const n = Presets.fill(oldFavs.sort((a, b) => (a.addedAt || 0) - (b.addedAt || 0)));
     if (n) toast(`Your ${n} favorite station${n > 1 ? 's are' : ' is'} now in your presets`);
   }
+  // The buffer's default went from 6 to 10 seconds (2026-12-18): once, move settings still on the old default.
+  if (!S.ui.bufferDefault10) {
+    S.ui.bufferDefault10 = true;
+    saveUi();
+    if (Number(S.settings.bufferSec) === 6) { S.settings.bufferSec = 10; DB.put('kv', S.settings, 'settings'); }
+  }
   // Skipping stations that won't play became the default: once, switch it on for settings saved before then.
   if (!S.ui.autoSkipDefault) {
     S.ui.autoSkipDefault = true;

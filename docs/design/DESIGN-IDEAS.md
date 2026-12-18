@@ -35,7 +35,6 @@ Ideas for improving the experience that the owner hasn't chosen yet. Most come f
 
 ## Buffering ideas not built yet (from the 2026-12-10 suggestions)
 Built: head start, our own buffer, HLS buffer, early switch. Still open:
-- **Slow down slightly to rebuild the cushion:** play at 0.97× when the buffer runs low until it refills (inaudible), so a gap becomes a slowdown.
 - **Prefer a lower bitrate on slow connections:** try a station's 64 kbps link before its 320 kbps one on mobile data or weak Wi-Fi (the tester already measures speed against bitrate).
 - **Gapless reconnect for the browser's own player:** open the new connection in a second hidden player and crossfade (buffered playback already reconnects without a gap).
 - **Tune the stall rules:** sit out short stalls quietly; reconnect fast only on real drops.
