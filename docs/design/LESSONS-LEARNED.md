@@ -22,6 +22,8 @@ Things that went wrong or were hard to find, and what to do differently. Add to 
 
 ## Streaming and buffering
 - **Reconnecting replays audio unless you look for the overlap.** Icecast-style servers greet every new connection with a burst of their most recent audio (often 64 KB, ~4 s at 128 kbps). A naive quiet reconnect appended that burst again: ~3.5 s heard twice per reconnect, and the delay behind live kept growing (6 → 9 → 13 → 16 s). Finding the last bytes received inside the new burst and continuing after them fixed both. 2026-12-10.
+- **Racing a stream read against a timeout must keep the read.** `Promise.race([reader.read(), timeout])` leaves the read pending; calling `read()` again queues a second one, and whatever the first resolves with is lost (a chunk of audio missing). Keep the pending promise and consume it next. 2026-12-22.
+- **Without a log, gaps are guesswork.** Three rounds of buffer fixes were based on suggestions; the playback log (2026-12-22) records what actually happened (engine, buffered seconds, drops, overlap handling) so the next fix can be chosen from evidence.
 - **The browser's own player won't buffer ahead much for live streams.** Chromium kept ~2.3 s ahead and didn't download more while paused, so a head start only works with our own buffer (MSE). Don't make people wait for a cushion the native player will never fill.
 - **Measure start time to the first audio, not to playback,** once you deliberately wait before playing; otherwise every station looks "slow" in the stats.
 - **A delayed `play()` can be refused** by browsers that only allow sound right after a tap (iOS Safari). Treat `NotAllowedError` as "tap ▶ to start", never as a failed station, or auto-skip will skip good stations.

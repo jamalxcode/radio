@@ -3,6 +3,8 @@
      core.js       storage, helpers, constants, app state
      lists.js      station lists: parsing, Radio Browser / SomaFM / M3U sources, the Add-list dialog
      health.js     what we know about each stream (badges) and the in-browser stream tester
+     playlog.js    the playback log (stalls, drops, reconnects) kept for reviewing gaps later
+     buffer.js     buffered playback (Media Source Extensions)
      player.js     playback: engines, backup links, reconnecting, pause / mute, lock-screen controls
      nowplaying.js song / show titles and the "songs heard" log
      share.js      share links for presets and lists

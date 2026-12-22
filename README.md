@@ -72,12 +72,18 @@ One vocabulary everywhere: **On air · Weak · Off air · Blocked · New**. In t
 
 Live radio over the internet hiccups: a busy Wi-Fi, a train tunnel, a station server having a moment. So the radio keeps **a few seconds of audio in hand** before it starts playing:
 
-- **A 10-second cushion by default, growing to 20 when the stream stutters.** After a stall or a dropped connection the radio plays 3 % slower (you won't hear it, the pitch stays put) until it has 5 more seconds in hand, up to 20. Earlier it was a 6-second cushion by default (Settings → *Buffer before playing*: off, 3, 6, 10 or 20 seconds). Many stations send a burst on connect, so it often fills in a couple of seconds. While it fills you'll see *Filling the buffer… 4 of 6 s*; once playing, *Playing · 6 s buffered against dropouts*.
+- **A 10-second cushion by default, growing to 45 when the stream stutters.** After a stall or a dropped connection the radio plays a little slower (5 % while it's far behind, 3 % when close; the pitch stays put) until it has 5 more seconds in hand, up to 45. Settings → *Buffer before playing*: off, 3, 6, 10, 20 or **30 seconds (steady)** for really bad connections. Many stations send a burst on connect, so it often fills in a couple of seconds. While it fills you'll see *Filling the buffer… 4 of 6 s*; once playing, *Playing · 6 s buffered against dropouts*.
 - **For MP3 and AAC stations whose servers allow it, the page downloads the stream itself** (Media Source Extensions, `js/buffer.js`), so it, not the browser, decides how much is buffered.
 - **A dropped connection is reopened quietly** while the cushion keeps playing. Radio servers send a few seconds of recent audio to every new listener, so the radio finds where the new connection overlaps what it already has and skips the repeat. You hear neither a gap nor the same three seconds twice.
 - **A link that can't keep up gets replaced early.** If the cushion keeps shrinking, the next link of the station takes over before the sound stops, without a gap where possible.
 - **HLS stations** get a deeper buffer and more patient retries.
-- **Servers that don't allow it** fall back to the browser's own player (and the radio remembers that, so it doesn't ask again).
+- **Servers that don't allow it go through the relay**, which adds the permission, so they get the same buffer. Only if that fails too does the browser's own player take over (and the radio tries buffering that link again after two days).
+- **If the exact overlap can't be found** (a station spread over several servers sends different bytes), the radio estimates it from the size of the burst and how long the connection was gone, so you still don't hear a repeat.
+- **A station that keeps dropping out switches to a lighter link**: three dropouts within ten minutes, and if the station has a lower-bitrate link (say 64 instead of 128 kbps), that one takes over.
+- **HLS links go first** when a station has several equally good links: they come in small chunks and cope with weak networks best.
+- **iPhone and iPad use the system's own player**, which keeps playing with the screen locked (Safari pauses a page's own buffer then).
+- **Links that drop out often are marked *Shaky*** in the picker (more than one dropout per 10 minutes of listening), and the steadier link of the station is tried first next time.
+- **A playback log** quietly records every stall, dropped connection, reconnect and link switch with how much was buffered at that moment. It stays in your browser; Settings → *Download playback log* saves it as a file, to find out afterwards what caused a gap.
 
 ## When a station won't play
 

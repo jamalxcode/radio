@@ -20,12 +20,16 @@ function saveH(h) {
 const mk = (cls, label, tip) => ({ cls, label, tip });
 const RANK = { good: 0, warn: 1, untested: 2, blocked: 3, bad: 4 };
 const LABEL = { good: 'On air', warn: 'Weak', bad: 'Off air', blocked: 'Blocked', untested: 'New' };
+// Shaky: a link that plays but drops out often while you listen (more than once per SHAKY_EVERY minutes, at least 3 times).
+const SHAKY_EVERY = 10;
+const isShaky = h => (h.drops || 0) >= 3 && (h.listenMs || 0) > 0 && h.listenMs / h.drops < SHAKY_EVERY * 60000;
 
 function fromHistory(h) {
   const tip = `You played it ${h.plays}×: ${h.fails} failed, ${h.stalls} with dropouts`;
   if (h.lastResult === 'fail') return mk('bad', LABEL.bad, `Failed last time (${h.lastNote || 'error'}). ${tip}`);
   if (h.plays >= 3 && h.fails / h.plays >= 0.5) return mk('bad', LABEL.bad, `Fails more often than it plays. ${tip}`);
   if (h.lastResult === 'stall') return mk('warn', LABEL.warn, `Kept dropping out last time. ${tip}`);
+  if (isShaky(h)) return mk('warn', 'Shaky', `Drops out often: ${h.drops} dropouts in ${Math.max(1, Math.round(h.listenMs / 60000))} min of listening. ${tip}`);
   if (h.lastResult === 'slow') return mk('warn', LABEL.warn, `Took ${fmtS(h.lastStartMs)} to start. ${tip}`);
   return mk('good', LABEL.good, `Played: started in ${fmtS(h.lastStartMs)}. ${tip}`);
 }
@@ -47,9 +51,11 @@ function sourceStatus(src) {
   if (isMixed(src.url)) return mk('untested', LABEL.untested, 'Plain-HTTP stream: browsers may block it on this HTTPS page');
   return mk('untested', LABEL.untested, 'Not tested yet');
 }
+const isHlsLink = s => !!s.hls || /\.m3u8($|[?#])/i.test(s.url) || S.health.get(s.url)?.kind === 'hls';
 function orderedSources(st) {
   return st.sources
-    .map((s, i) => ({ s, r: RANK[sourceStatus(s).cls] + (isMixed(s.url) ? 0.5 : 0), i }))
+    // Among links that look equally good, HLS (delivered in chunks, rides out weak networks better) goes first.
+    .map((s, i) => ({ s, r: RANK[sourceStatus(s).cls] + (isMixed(s.url) ? 0.5 : 0) - (isHlsLink(s) ? 0.25 : 0), i }))
     .sort((a, b) => a.r - b.r || a.i - b.i)
     .map(x => x.s);
 }

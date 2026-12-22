@@ -17,8 +17,11 @@ const RECONNECT_CUSHION = 3;             // seconds buffered before playing agai
 const LOW_WATER = 2.5, SWITCH_GAP = 60000; // cushion this low and shrinking: switch links early (at most once a minute)
 // A buffer that grows when the stream stutters: each stall, dropped connection or shrinking cushion raises the goal
 // by BUFFER_STEP seconds, up to BUFFER_MAX. Live radio arrives at listening speed, so the buffer can only grow by
-// playing slightly slower (GROW_RATE, pitch kept) until the goal is reached; then normal speed again.
-const BUFFER_MAX = 20, BUFFER_STEP = 5, GROW_RATE = 0.97, GROW_GAP = 10000;
+// playing slightly slower (pitch kept) until the goal is reached; then normal speed again. Far below the goal it
+// plays at GROW_FAST (5 % slower), close to it at GROW_RATE (3 % slower).
+const BUFFER_MAX = 45, BUFFER_STEP = 5, GROW_RATE = 0.97, GROW_FAST = 0.95, FAST_GAP = 4, GROW_GAP = 10000;
+// Dropouts: this many within DROP_WINDOW make the player look for a lighter (lower-bitrate) link of the station.
+const LIGHTER_AFTER = 3, DROP_WINDOW = 10 * 60000;
 function bufferGoal() { return Math.max(Number(S.settings.bufferSec) || 0, S.bufferGoal || 0); }
 function growBuffer() {
   const base = Number(S.settings.bufferSec) || 0;
@@ -29,10 +32,60 @@ function growBuffer() {
   if (goal <= bufferGoal() && S.bufferGoal) return;
   S.grewAt = now;
   S.bufferGoal = goal;
+  PlayLog.ev('goal', { goal });
   if (session) session.fillStuck = false;
   scheduleRender();
 }
-function setRate(r) { if (audio.playbackRate !== r) { audio.preservesPitch = true; audio.playbackRate = r; } }
+function setRate(r) {
+  if (audio.playbackRate === r) return;
+  audio.preservesPitch = true;
+  audio.playbackRate = r;
+  if (session) PlayLog.ev('rate', { rate: r });
+}
+const growing = () => audio.playbackRate < 1;
+
+// A dropout while listening (a stall, a dropped connection, a failed stream): counted for this link's record
+// (Shaky in the picker when it happens often) and, when they come thick and fast, a lighter link is tried.
+function dropped(s, kind, canSwitch = true) {
+  const now = Date.now();
+  if (now - (s.lastDrop || 0) < 5000) return; // one dropout often fires several events
+  s.lastDrop = now;
+  s.drops = (s.drops || []).filter(t => now - t < DROP_WINDOW);
+  s.drops.push(now);
+  const h = H(s.url);
+  h.drops = (h.drops || 0) + 1;
+  saveH(h);
+  PlayLog.ev(kind, { n: s.drops.length });
+  if (canSwitch && s.drops.length >= LIGHTER_AFTER && engine !== 'hls' && Radio.state !== 'paused' && !s.switching && now - (s.switchedAt || 0) > SWITCH_GAP) {
+    const l = preferLighter(s);
+    if (l) {
+      toast(`Dropping out a lot: switching to a lighter ${linkKbps(l)} kbps link`);
+      switchEarly(s, 'lighter');
+    }
+  }
+}
+// A link's bitrate in kbps: the stream's own measure while it plays, the last test, or what the list says.
+function linkKbps(src) {
+  const h = S.health.get(src.url);
+  return h?.kbps || (h?.probe?.bps ? Math.round(h.probe.bps / 1000) : 0) || Number(src.br) || 0;
+}
+// Move the best lighter backup link (at most 80 % of the current bitrate, not known to be off air) next in line.
+function preferLighter(s) {
+  const cur = s.order[s.idx];
+  const kb = (engine === 'mse' && mse?.kbps) || linkKbps(cur);
+  if (!kb) return null;
+  let best = -1;
+  for (let j = s.idx + 1; j < s.order.length; j++) {
+    const k = linkKbps(s.order[j]);
+    if (!k || k > kb * 0.8 || isBadCls(sourceStatus(s.order[j]).cls)) continue;
+    if (best < 0 || k > linkKbps(s.order[best])) best = j;
+  }
+  if (best < 0) return null;
+  const [x] = s.order.splice(best, 1);
+  s.order.splice(s.idx + 1, 0, x);
+  PlayLog.ev('lighter', { from: kb, to: linkKbps(x), url: x.url });
+  return x;
+}
 
 function teardown() {
   NowPlaying.stop();
@@ -85,6 +138,7 @@ function playStation(st, startUrl) {
   let order = orderedSources(st);
   if (startUrl) order = [order.find(s => s.url === startUrl), ...order.filter(s => s.url !== startUrl)].filter(Boolean);
   session = { st, order, idx: -1, retries: 0 };
+  session.log = PlayLog.session({ station: st.name, key: st.key, links: order.length });
   scheduleRender();
   setMediaSession(st);
   nextSource();
@@ -108,6 +162,7 @@ function nextSource() {
   const h = S.health.get(src.url);
   // Through the relay when the test said the browser can't take this link directly, or the direct try just failed.
   const useRelay = !!RELAY && (s.relayNow || (!s.relayTried && !!h?.relay));
+  PlayLog.ev('link', { url: src.url, n: s.idx + 1, of: s.order.length, kbps: linkKbps(src) || undefined, relay: useRelay, reconnect: !!s.reconnecting, retry: s.retries || undefined });
   (async () => {
     let target = effectiveUrl(h?.probe?.resolved || src.url);
     let kind = h?.kind || (src.hls ? 'hls' : kindOf(target));
@@ -132,6 +187,7 @@ function startEngine(kind, url, token) {
   if (kind === 'hls' && !audio.canPlayType('application/vnd.apple.mpegurl')) {
     if (!(window.Hls && Hls.isSupported())) return fail('This browser can’t play HLS streams');
     engine = 'hls';
+    PlayLog.ev('engine', { engine: 'hls.js' });
     // A deeper buffer and more patient retries: a slow or failed segment is fetched again instead of cutting the sound.
     hls = new Hls({
       enableWorker: true, lowLatencyMode: false,
@@ -155,6 +211,7 @@ function startEngine(kind, url, token) {
   }
   if (kind === 'hls') { // Safari's own HLS player buffers by itself
     engine = 'hls';
+    PlayLog.ev('engine', { engine: 'hls' });
     nativeFail = fail;
     audio.src = url;
     audio.play().catch(e => { if (e.name === 'NotAllowedError') fail('The browser blocked autoplay. Press play.'); });
@@ -162,28 +219,47 @@ function startEngine(kind, url, token) {
   }
   nativeFail = fail;
   const s = session, h = S.health.get(s.url);
-  if (mseUsable(url, h)) {
-    // Our own buffer when the server lets the page read the stream; otherwise the browser's player.
-    engine = 'mse';
-    mse = mseStream(url, {
-      onFatal: msg => fail(msg),
-      onLost: () => { if (token === playToken) { s.netLost = Date.now(); growBuffer(); } },
-      onRecovered: () => { if (token === playToken) { s.netLost = 0; s.quietReconnects = (s.quietReconnects || 0) + 1; } },
-    });
-    mse.start().then(ok => {
-      if (token !== playToken) return;
-      const hh = H(s.url);
-      if (hh.mse !== ok) { hh.mse = ok; saveH(hh); } // remembered: next time go straight to the right player
-      if (ok) return cushion(token);
-      mse.destroy(); mse = null;
-      nativeStart(url, token);
-    });
-    return;
-  }
-  nativeStart(url, token);
+  // Our own buffer when the page can read the stream; otherwise the browser's player.
+  if (mseUsable(url, h)) return startMse(url, url, token, fail);
+  nativeStart(url, token, IOS ? 'iphone/ipad' : h?.mse === false ? 'buffer failed here before' : 'not mp3/aac or no MSE');
 }
-function nativeStart(url, token) {
+/* Buffered playback. When the server doesn't let the page read the stream, the relay can (it adds the
+   permission), so the same buffer works through it; if that fails too, the browser's own player plays the link. */
+function startMse(url, direct, token, fail) {
+  const s = session, viaRelay = url !== direct;
+  engine = 'mse';
+  mse = mseStream(url, {
+    onFatal: msg => fail(msg),
+    onLost: () => { if (token === playToken) { s.netLost = Date.now(); dropped(s, 'drop'); growBuffer(); } },
+    onRecovered: info => {
+      if (token !== playToken) return;
+      s.netLost = 0;
+      s.quietReconnects = (s.quietReconnects || 0) + 1;
+      PlayLog.ev('reconnected', info);
+    },
+  });
+  mse.start().then(res => {
+    if (token !== playToken) return;
+    const hh = H(s.url);
+    if (res === true) {
+      if (hh.mse !== true) { hh.mse = true; saveH(hh); } // remembered: next time go straight to the right player
+      if (viaRelay) { s.relay = true; s.target = url; }
+      PlayLog.ev('engine', { engine: 'buffered', relay: !!s.relay });
+      return cushion(token);
+    }
+    mse.destroy(); mse = null;
+    if (res === 'blocked' && !viaRelay && RELAY && !isRelayed(url) && s.kind !== 'hls') {
+      PlayLog.ev('mse-off', { why: res, next: 'relay' });
+      return startMse(relayUrl(url), direct, token, fail);
+    }
+    if (res !== 'gone') { hh.mse = false; hh.mseAt = Date.now(); saveH(hh); }
+    PlayLog.ev('mse-off', { why: res, relay: viaRelay || undefined });
+    nativeStart(direct, token, 'buffer: ' + res);
+  });
+}
+function nativeStart(url, token, why = '') {
   engine = 'native';
+  PlayLog.ev('engine', { engine: 'browser', relay: isRelayed(url) || undefined, why: why || undefined });
   audio.preload = 'auto'; // let the browser download ahead while we wait for the cushion
   audio.src = url;
   cushion(token);
@@ -196,6 +272,7 @@ function cushion(token) {
   const want = s.reconnecting || s.started ? Math.min(full, RECONNECT_CUSHION) : full;
   const go = () => {
     if (token !== playToken) return;
+    PlayLog.ev('cushion', { want });
     audio.play().catch(e => {
       if (token !== playToken || e.name !== 'NotAllowedError') return;
       // Some browsers only start sound right after a tap: keep the buffer filling and ask for one.
@@ -254,16 +331,24 @@ function onPlayFail(msg) {
   s.failed = true;
   clearTimeout(startTimer);
   clearTimeout(stallTimer);
+  PlayLog.ev('fail', { msg, started: !!s.started, reconnecting: !!s.reconnecting });
   // It was playing and dropped (or a reconnect attempt failed): reconnect the same link quietly a few times.
   if ((s.started || s.reconnecting) && s.retries < RETRY_DELAYS.length) {
-    if (s.started) { const h = H(s.url); h.stalls++; h.lastNote = msg; saveH(h); growBuffer(); }
+    let lighter = null;
+    if (s.started) {
+      const h = H(s.url); h.stalls++; h.lastNote = msg; saveH(h);
+      growBuffer();
+      dropped(s, 'cut', false);
+      if ((s.drops?.length || 0) >= LIGHTER_AFTER) lighter = preferLighter(s); // it keeps dropping: reconnect on a lighter link
+      if (lighter) { s.drops = []; toast(`Dropping out a lot: switching to a lighter ${linkKbps(lighter)} kbps link`); }
+    }
     teardown();
     s.reconnecting = true;
     s.retries++;
     Radio.setState('tuning');
     showNote(`<div class="spinner"></div>Signal lost — reconnecting (${s.retries}/${RETRY_DELAYS.length})…<div class="muted">${esc(msg)}</div>`);
     const tok = s.token;
-    setTimeout(() => { if (session === s && s.token === tok) { s.idx--; nextSource(); } }, RETRY_DELAYS[s.retries - 1]);
+    setTimeout(() => { if (session === s && s.token === tok) { if (!lighter) s.idx--; nextSource(); } }, RETRY_DELAYS[s.retries - 1]);
     return;
   }
   if (!s.started && !s.reconnecting && RELAY && !s.relay && !s.relayTried && s.kind !== 'hls') {
@@ -275,6 +360,7 @@ function onPlayFail(msg) {
     return;
   }
   recordFail(s, msg, !s.started);
+  if (s.reconnecting && (s.drops?.length || 0) >= 2) preferLighter(s); // it keeps dropping: a lighter link next
   s.reconnecting = false;
   teardown();
   Radio.setState('nosignal');
@@ -331,6 +417,8 @@ function leaveSession() {
   if (!s) return;
   clearTimeout(startTimer);
   const waited = performance.now() - s.t0;
+  addListened(s, true);
+  PlayLog.ev('end');
   if (s.url && !s.started && !s.recorded && !s.reconnecting && waited >= S.settings.slowStartSec * 1000) {
     recordFail(s, `didn’t start after ${Math.round(waited / 1000)}s`, true);
   }
@@ -340,6 +428,7 @@ function leaveSession() {
 /* Power / pause / live. Stop disconnects. Pause keeps the connection and resumes where you left off
    (a little behind the broadcast); after a long pause, or with ● LIVE, it reconnects at the live point. */
 function stopPlayback() {
+  if (session) PlayLog.ev('stop');
   leaveSession();
   playToken++;
   teardown();
@@ -355,6 +444,7 @@ function pausePlayback() {
   const s = session;
   if (!s) return;
   if (!s.started) return stopPlayback(); // still tuning: nothing to pause
+  PlayLog.ev('pause');
   audio.pause();
   s.pausedAt = Date.now();
   clearTimeout(stallTimer);
@@ -367,6 +457,7 @@ function resumePlayback() {
   if (!s) return togglePlay();
   const away = Date.now() - (s.pausedAt || Date.now());
   s.pausedAt = 0;
+  PlayLog.ev('resume', { away });
   if (away > 60000) return goLive(); // live servers don't hold that much: start fresh at the live point
   s.behindMs = (s.behindMs || 0) + away;
   audio.play().then(() => NowPlaying.start(s)).catch(() => goLive());
@@ -387,6 +478,7 @@ audio.addEventListener('playing', () => {
   if (!s || s.token !== playToken) return;
   clearTimeout(stallTimer);
   clearNote();
+  PlayLog.ev('playing', s.started ? {} : { startMs: Math.round((s.readyAt || performance.now()) - s.t0), reconnect: !!s.reconnecting || undefined });
   Radio.setState('live');
   if (s.started) return; // recovered from buffering, or resumed after a pause
   s.started = true;
@@ -425,6 +517,7 @@ audio.addEventListener('waiting', () => {
   if (!s?.started || s.token !== playToken || s.failed || Radio.state === 'paused') return;
   Radio.setState('buffering');
   s.stalls++;
+  dropped(s, 'stall');
   growBuffer();
   clearTimeout(stallTimer);
   const tok = s.token;
@@ -451,11 +544,12 @@ audio.addEventListener('error', () => {
   if (!audio.error || !nativeFail) return;
   const s = session;
   // Our buffer couldn't decode it: remember, and let the browser's own player try the same link.
+  PlayLog.ev('error', { code: audio.error.code, engine });
   if (engine === 'mse' && s && !s.started) {
-    const h = H(s.url); h.mse = false; saveH(h);
+    const h = H(s.url); h.mse = false; h.mseAt = Date.now(); saveH(h);
     const tok = playToken, url = s.target;
     if (mse) { mse.destroy(); mse = null; }
-    return nativeStart(url, tok);
+    return nativeStart(url, tok, 'buffer: decode error');
   }
   if (engine !== 'native' && engine !== 'mse') return;
   const why = ['', 'aborted', 'network error', 'decode error', 'offline, or a format this browser can’t play'][audio.error.code] || 'error';
@@ -515,41 +609,62 @@ setInterval(() => {
   const ahead = bufferedAhead();
   const shown = Math.floor(ahead);
   if (shown !== S.buffered) { S.buffered = shown; scheduleRender(); }
+  s.listened = (s.listened || 0) + 1;
+  if (s.listened >= 60) addListened(s);
   (s.trend ||= []).push(ahead);
   if (s.trend.length > 12) s.trend.shift();
   const shrinking = s.trend.length >= 10 && s.trend[0] - ahead > 2; // lost over 2 s of cushion in 10 s
   if (shrinking) growBuffer();
-  // Grow toward the goal by playing 3 % slower; give up for now if the buffer doesn't grow for 30 s
-  // (some players won't hold more), and try again at the next trouble spell.
+  // Grow toward the goal by playing 5 % slower (3 % when close); give up for now if the buffer doesn't grow
+  // for 30 s (some players won't hold more), and try again at the next trouble spell.
   const goal = bufferGoal();
   if (!s.fillStuck && goal > 0 && ahead < goal - 0.5) {
-    if (audio.playbackRate !== GROW_RATE) { s.fillBest = ahead; s.fillAt = Date.now(); }
+    if (!growing()) { s.fillBest = ahead; s.fillAt = Date.now(); }
     if (ahead > (s.fillBest || 0) + 0.5) { s.fillBest = ahead; s.fillAt = Date.now(); }
     if (Date.now() - (s.fillAt || 0) > 30000) { s.fillStuck = true; setRate(1); }
-    else setRate(GROW_RATE);
-  } else if (audio.playbackRate !== 1 && (ahead >= goal || s.fillStuck)) setRate(1);
-  S.filling = audio.playbackRate === GROW_RATE ? goal : 0;
+    else setRate(goal - ahead > FAST_GAP ? GROW_FAST : GROW_RATE);
+  } else if (growing() && (ahead >= goal || s.fillStuck)) setRate(1);
+  S.filling = growing() ? goal : 0;
+  if (engine === 'mse' && mse?.kbps && s.listened === 30) { const h = H(s.url); if (h.kbps !== mse.kbps) { h.kbps = mse.kbps; saveH(h); } }
   const down = engine === 'mse' && mse?.reconnecting && s.netLost && Date.now() - s.netLost > 2000;
   if (ahead < LOW_WATER && (shrinking || down) && hasBackup() && !s.switching && Date.now() - (s.switchedAt || 0) > SWITCH_GAP) switchEarly(s);
 }, 1000);
 
-async function switchEarly(s) {
+// Count listening time on this link (for how often it drops out), once a minute and when the session ends.
+function addListened(s, end = false) {
+  const sec = s.listened || 0;
+  if (!sec || (!end && sec < 60)) return;
+  s.listened = 0;
+  PlayLog.ev('listened', { sec });
+  const h = H(s.url);
+  h.listenMs = (h.listenMs || 0) + sec * 1000;
+  if (h.listenMs > 3 * 3600e3) { h.listenMs /= 2; h.drops = Math.floor((h.drops || 0) / 2); } // recent listening counts most
+  saveH(h);
+}
+
+async function switchEarly(s, why = 'low buffer') {
   s.switching = true;
   s.switchedAt = Date.now();
+  addListened(s, true);
   const h = H(s.url);
   h.stalls++;
-  h.lastNote = 'Couldn’t keep the buffer filled; switched to a backup link';
+  h.lastNote = why === 'lighter' ? 'Dropped out often; switched to a lighter link' : 'Couldn’t keep the buffer filled; switched to a backup link';
   saveH(h);
+  if (why !== 'lighter' && (s.drops?.length || 0) >= 2) preferLighter(s);
   const next = s.order[s.idx + 1], hn = S.health.get(next.url);
   let target = effectiveUrl(hn?.probe?.resolved || next.url);
   // Buffered playback can hand over without a gap: the backup's audio follows on from what's buffered.
   if (engine === 'mse' && mse && !next.hls && !['hls', 'playlist'].includes(kindOf(target))) {
     if (hn?.relay && RELAY) target = relayUrl(target);
-    toast('Weak signal: switching to a backup link');
-    if (await mse.handover(target)) {
+    if (why !== 'lighter') toast('Weak signal: switching to a backup link');
+    let ok = await mse.handover(target);
+    // A backup server that doesn't let the page read it can still hand over through the relay.
+    if (!ok && session === s && RELAY && !isRelayed(target)) { target = relayUrl(target); ok = await mse.handover(target); }
+    PlayLog.ev('switch', { why, to: next.url, handover: ok });
+    if (ok) {
       if (session !== s) return;
       s.idx++; s.url = next.url; s.target = target; s.relay = !!(RELAY && target.startsWith(RELAY));
-      s.trend = []; s.netLost = 0; s.switching = false;
+      s.trend = []; s.netLost = 0; s.switching = false; s.drops = [];
       NowPlaying.stop(); NowPlaying.start(s);
       scheduleRender();
       return;
@@ -557,6 +672,7 @@ async function switchEarly(s) {
     if (session !== s) return;
   }
   // Otherwise reconnect on the backup link now, rather than waiting for the sound to stop.
+  if (!(engine === 'mse' && mse)) PlayLog.ev('switch', { why, to: next.url, handover: false });
   s.switching = false;
   if (bufferedAhead() > 1.5 && engine === 'mse') return; // handover failed but audio is still flowing: keep listening
   s.reconnecting = true;

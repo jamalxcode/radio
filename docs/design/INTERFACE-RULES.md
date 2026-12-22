@@ -29,7 +29,7 @@ How the radio screen must look and behave on every device. Check a change agains
 
 ## Words and states
 16. **Plain words, no jargon or technical errors on screen.** Say what happened and what to do ("This station is off air, or uses a format this browser can't play. Trying the next station…"). Technical reasons go to the test history.
-17. Status shows the **real** player state (Ready, Connecting…, Connected · On air, Buffering, Paused, Can't play this station); never a decorative animation pretending to be signal. While the cushion fills it counts up ("Filling the buffer… 4 of 6 s"); while playing it shows the real cushion ("Playing · 10 s buffered against dropouts"), and while it grows, the goal ("Playing · 12 of 20 s buffered against dropouts").
+17. Status shows the **real** player state (Ready, Connecting…, Connected · On air, Buffering, Paused, Can't play this station); never a decorative animation pretending to be signal. While the cushion fills it counts up ("Filling the buffer… 4 of 6 s"); while playing it shows the real cushion ("Playing · 10 s buffered against dropouts"), and while it grows, the goal ("Playing · 12 of 20 s buffered against dropouts"). Switching to a lighter link says so in a toast ("Dropping out a lot: switching to a lighter 64 kbps link"). Settings → Your data has **Download playback log**; a Shaky link shows ! like Weak, with "Shaky" and the dropout count in its tip.
 18. Every failure offers a way forward: Stay / Retry, the next station, or a hint (check your connection).
 19. Toasts confirm actions that change saved things ("Saved X to preset 3", "Skipped X").
 

@@ -93,6 +93,20 @@ The owner was still hearing drops: "make it default to 10 seconds … and in cas
 - **Not added:** M3UPT (Portuguese radio, which IPRD already covers by country), OpenStations (small, overlapping), AirwaveDB (not M3U, new).
 - Station names that start with a separator (" - RP MELLOW") are now cleaned. Station keys already ignored punctuation, so presets are unaffected.
 
+## 3g. Ten fixes for skips and pauses (2026-12-22)
+The owner still heard skips and pauses and chose all ten suggestions, asking for the log to be "saved internally for post mortem review later" ([conversation record](conversations/2026-12-22-skips-and-pauses.md)).
+1. **Playback log** kept in the browser, downloadable from Settings, for reviewing gaps afterwards.
+2. **Relay for buffering**: servers that don't let pages read the stream go through the relay so they get our buffer, instead of the browser's player with ~2 s.
+3. **Retry buffering after 2 days** on links where it failed (it used to be remembered forever).
+4. **Faster growth**: 5 % slower while far below the goal, 3 % when close.
+5. **Higher ceiling**: up to 45 s; new 30 s "steady" setting.
+6. **Overlap estimate** when the exact bytes aren't in the new connection, and a longer search (4 s).
+7. **Lighter link** after three dropouts in ten minutes.
+8. **HLS first** among equally good links.
+9. **iPhone/iPad use the system player** (keeps playing locked).
+10. **Shaky** links marked from dropouts per listening time; steadier links go first.
+Trade-offs: more traffic through the relay (a free Cloudflare Worker; its 20-new-streams-per-minute limit is per listener); the radio can be up to 45 s behind live on bad connections; 5 % slower is more noticeable than 3 % on music, so it only applies far below the goal.
+
 ## 4. Implementation and deployment log
 | PR | Decision implemented |
 | --- | --- |
@@ -111,6 +125,7 @@ The owner was still hearing drops: "make it default to 10 seconds … and in cas
 | [#15](https://github.com/jamalxcode/radio/pull/15) | Merge 1–2-station countries/genres into groups of 6+ with abbreviated names (owner request: shorter lists) |
 | [#16](https://github.com/jamalxcode/radio/pull/16) | Classic interface removed entirely (no `?classic=1`); favorites folded into presets; picker tabs and chips removed; song + artist shown; Knight Rider scanner on the Stations button (owner requests) |
 | [#17](https://github.com/jamalxcode/radio/pull/17) | Picker shows a newly opened list's stations, dropping old filters (owner question about new lists) |
+| 2026-12-22 | Ten fixes for skips and pauses: playback log, buffering through the relay, retry after 2 days, faster growth, 45 s ceiling and a 30 s setting, overlap estimate, lighter links, HLS first, system player on iPhone/iPad, Shaky links ([conversation record](conversations/2026-12-22-skips-and-pauses.md)) |
 | 2026-12-18 | Curated lists: Radio Playlists by genre moved to the maintained copy (AlonDrilich); High-quality streams collection added (owner choice; [conversation record](conversations/2026-12-18-bigger-buffer-and-lists.md)) |
 | 2026-12-18 | Buffer 10 s by default, growing to 20 s on trouble by playing 3 % slower (owner request; [conversation record](conversations/2026-12-18-bigger-buffer-and-lists.md)) |
 | 2026-12-12 | Safari pop-out removed after it showed nothing in the owner's Safari; Opera (Chromium) works (owner decision) |

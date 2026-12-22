@@ -12,6 +12,7 @@ const MSE = window.MediaSource;
 const BUFFER_KEEP_BEHIND = 30;                       // seconds of already-played audio kept (for small rewinds); older data is freed
 const MSE_RETRY_DELAYS = [300, 1000, 2000, 3000, 4000, 5000]; // reopening a dropped connection while the cushion plays
 const TAIL_BYTES = 512;                                       // last bytes received, to find where a reopened stream overlaps
+const OVERLAP_MAX_BYTES = 524288, OVERLAP_MAX_MS = 4000;      // how far into a reopened stream to look for them
 
 // Seconds of audio ready after the playhead (works for every engine).
 function bufferedAhead() {
@@ -37,10 +38,14 @@ function mseMime(contentType, bytes) {
   return '';
 }
 
-// Whether to try buffered playback for this URL (the browser supports it, and this link hasn't refused before).
+// iPhone and iPad: Safari stops a page's scripts while the screen is locked, so buffered playback would starve;
+// the system's own player keeps going. These always use the browser's player.
+const IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const MSE_RETRY_AFTER = 2 * 86400e3; // a link where buffered playback failed gets another try after this long
+// Whether to try buffered playback for this URL (the browser supports it, and this link hasn't refused recently).
 function mseUsable(url, h) {
-  if (!MSE || typeof MSE.isTypeSupported !== 'function') return false;
-  if (h?.mse === false) return false;
+  if (!MSE || typeof MSE.isTypeSupported !== 'function' || IOS) return false;
+  if (h?.mse === false && Date.now() - (h.mseAt || 0) < MSE_RETRY_AFTER) return false;
   if (location.protocol === 'https:' && /^http:/i.test(url)) return false; // the page can't read plain-HTTP streams
   return MSE.isTypeSupported('audio/mpeg') || MSE.isTypeSupported('audio/aac');
 }
@@ -63,16 +68,20 @@ const concatBytes = parts => {
   return out;
 };
 
-/* One buffered stream on the shared <audio>. events: onFatal(msg), onLost(), onRecovered().
-   start() resolves true once the SourceBuffer is fed, or false when this stream can't be played this way. */
+/* One buffered stream on the shared <audio>. events: onFatal(msg), onLost(), onRecovered(info).
+   start() resolves true once the SourceBuffer is fed, or else why this stream can't be played this way:
+   'blocked' (the server doesn't let pages read it, or it can't be reached), 'http' (an error answer), 'format'. */
 function mseStream(url, events = {}) {
-  const st = { dead: false, url, ms: null, sb: null, objUrl: '', mime: '', queue: [], cur: null, gen: 0, reconnecting: false, reconnects: 0, bytes: 0, tail: null };
+  const st = { dead: false, url, ms: null, sb: null, objUrl: '', mime: '', queue: [], cur: null, gen: 0, reconnecting: false, reconnects: 0, bytes: 0, tail: null,
+    samples: [], lastByteAt: 0 };
   const once = (target, type) => new Promise(res => target.addEventListener(type, res, { once: true }));
 
   async function open(u) {
     const ctl = new AbortController();
-    const res = await fetch(u, { signal: ctl.signal, cache: 'no-store' });
-    if (!res.ok || !res.body) { ctl.abort(); throw new Error(`HTTP ${res.status}`); }
+    let res;
+    try { res = await fetch(u, { signal: ctl.signal, cache: 'no-store' }); } catch (e) { e.why = 'blocked'; throw e; }
+    if (!res.ok || !res.body) { ctl.abort(); throw Object.assign(new Error(`HTTP ${res.status}`), { why: 'http' }); }
+    const at = performance.now();
     const reader = res.body.getReader();
     const parts = [];
     let n = 0;
@@ -81,9 +90,9 @@ function mseStream(url, events = {}) {
       if (done) break;
       parts.push(value); n += value.length;
     }
-    if (!n) { ctl.abort(); throw new Error('Empty stream'); }
+    if (!n) { ctl.abort(); throw Object.assign(new Error('Empty stream'), { why: 'http' }); }
     const first = concatBytes(parts);
-    return { ctl, reader, first, mime: mseMime(res.headers.get('content-type'), first) };
+    return { ctl, reader, first, at, mime: mseMime(res.headers.get('content-type'), first) };
   }
 
   function flush() {
@@ -111,25 +120,60 @@ function mseStream(url, events = {}) {
   const push = chunk => {
     if (!chunk.length) return;
     st.bytes += chunk.length;
+    // Bytes over time, to know the stream's real rate (for estimating overlap when the exact bytes can't be found).
+    const now = performance.now();
+    st.lastByteAt = now;
+    const last = st.samples[st.samples.length - 1];
+    if (!last || now - last[0] >= 1000) { st.samples.push([now, st.bytes]); if (st.samples.length > 120) st.samples.shift(); }
     st.tail = chunk.length >= TAIL_BYTES ? chunk.slice(-TAIL_BYTES) : concatBytes([st.tail || new Uint8Array(0), chunk]).slice(-TAIL_BYTES);
     st.queue.push(chunk);
     flush();
   };
 
+  // Bytes per second over the last couple of minutes of steady listening (0 if not known yet).
+  function rate() {
+    const a = st.samples;
+    if (a.length < 20) return 0;
+    const [t0, b0] = a[Math.min(5, a.length - 15)], [t1, b1] = a[a.length - 1]; // skip the start-up burst
+    return t1 > t0 ? ((b1 - b0) * 1000) / (t1 - t0) : 0;
+  }
+
   /* A reopened connection starts with a burst of the server's recent audio, which overlaps what we already have.
-     Find the last bytes we received in it and keep only what follows, so nothing is heard twice. True if found. */
-  async function skipOverlap(c) {
-    if (!st.tail || st.tail.length < TAIL_BYTES) return false;
+     Find the last bytes we received in it and keep only what follows, so nothing is heard twice.
+     If they aren't there (another server in a cluster, or a burst that arrives slowly), estimate the overlap from
+     the burst's size and how long we were cut off, and skip that much. Returns 'found', 'estimated', 'gap' or 'none'. */
+  async function skipOverlap(c, estimate = true) {
+    if (!st.tail || st.tail.length < TAIL_BYTES) return 'none';
     let buf = c.first;
     const t0 = performance.now();
+    // Look for as long as the cushion allows (it keeps playing meanwhile), up to OVERLAP_MAX_MS.
+    const maxMs = Math.max(1500, Math.min(OVERLAP_MAX_MS, (bufferedAhead() - 2) * 1000));
     for (;;) {
       const i = findBytes(buf, st.tail);
-      if (i !== -1) { c.first = buf.subarray(i + st.tail.length); return true; }
-      if (buf.length > 262144 || performance.now() - t0 > 1500) { c.first = buf; return false; }
-      const { done, value } = await c.reader.read();
-      if (done) { c.first = buf; return false; }
-      buf = concatBytes([buf, value]);
+      if (i !== -1) { c.first = buf.subarray(i + st.tail.length); c.skipped = i + st.tail.length; return 'found'; }
+      if (buf.length > OVERLAP_MAX_BYTES || performance.now() - t0 > maxMs) break;
+      // A read can wait long on a quiet stream: don't let it run past the time limit.
+      let timer;
+      c.pending ||= c.reader.read();
+      const r = await Promise.race([c.pending, new Promise(res => { timer = setTimeout(() => res(null), Math.max(50, maxMs - (performance.now() - t0))); })]);
+      clearTimeout(timer);
+      if (!r) break; // timed out: the read stays pending and attach() picks it up
+      c.pending = null;
+      if (r.done) break;
+      buf = concatBytes([buf, r.value]);
     }
+    c.first = buf;
+    const bps = estimate ? rate() : 0;
+    if (!bps) return 'none';
+    const now = performance.now();
+    const burst = buf.length - (bps * (now - c.at)) / 1000;     // bytes beyond what arrives in real time: the server's history
+    const cutOff = (c.at - st.lastByteAt) / 1000;               // seconds between our last byte and the new connection
+    const overlap = burst / bps - cutOff;                       // seconds of that history we already have
+    if (overlap < 0.3) return 'gap';
+    const skip = Math.min(buf.length, Math.round(overlap * bps));
+    c.first = buf.subarray(skip);
+    c.skipped = skip;
+    return 'estimated';
   }
 
   // Wait until everything queued has gone in, then (for a new connection) switch type if needed and reset the parser,
@@ -155,7 +199,9 @@ function mseStream(url, events = {}) {
     (async () => {
       try {
         for (;;) {
-          const { done, value } = await c.reader.read();
+          const p = c.pending || c.reader.read();
+          c.pending = null;
+          const { done, value } = await p;
           if (st.dead || st.cur !== c) return;
           if (done) break;
           push(value);
@@ -170,7 +216,7 @@ function mseStream(url, events = {}) {
     if (st.reconnecting) return;
     st.reconnecting = true;
     st.cur = null;
-    const gen = st.gen;
+    const gen = st.gen, lostAt = performance.now();
     events.onLost?.();
     for (const wait of MSE_RETRY_DELAYS) {
       await new Promise(r => setTimeout(r, wait));
@@ -178,13 +224,13 @@ function mseStream(url, events = {}) {
       try {
         const c = await open(st.url);
         if (st.dead || gen !== st.gen) { c.ctl.abort(); return; }
-        const continues = c.mime === st.mime && (await skipOverlap(c));
+        const overlap = c.mime === st.mime ? await skipOverlap(c) : 'none';
         if (st.dead || gen !== st.gen) { c.ctl.abort(); return; }
-        if (!(await settle(c.mime, continues))) { c.ctl.abort(); break; }
+        if (!(await settle(c.mime, overlap === 'found'))) { c.ctl.abort(); break; }
         st.reconnecting = false;
         st.reconnects++;
         attach(c);
-        events.onRecovered?.();
+        events.onRecovered?.({ overlap, skipped: c.skipped || 0, ms: Math.round(performance.now() - lostAt), rate: Math.round(rate() * 8 / 1000) });
         return;
       } catch { /* still down: wait and try again */ }
     }
@@ -195,18 +241,18 @@ function mseStream(url, events = {}) {
   return {
     async start() {
       let c;
-      try { c = await open(url); } catch { return false; } // CORS refused, offline, HTTP error: use the browser's player
-      if (st.dead) { c.ctl.abort(); return false; }
-      if (!c.mime || !MSE.isTypeSupported(c.mime)) { c.ctl.abort(); return false; }
+      try { c = await open(url); } catch (e) { return e.why || 'blocked'; } // CORS refused, offline, HTTP error: use the browser's player
+      if (st.dead) { c.ctl.abort(); return 'gone'; }
+      if (!c.mime || !MSE.isTypeSupported(c.mime)) { c.ctl.abort(); return 'format'; }
       st.ms = new MSE();
       st.objUrl = URL.createObjectURL(st.ms);
       audio.src = st.objUrl;
       await once(st.ms, 'sourceopen');
-      if (st.dead) { c.ctl.abort(); return false; }
+      if (st.dead) { c.ctl.abort(); return 'gone'; }
       try {
         st.sb = st.ms.addSourceBuffer(c.mime);
         st.sb.mode = 'sequence'; // streams have no timestamps: frames simply follow each other
-      } catch { c.ctl.abort(); return false; }
+      } catch { c.ctl.abort(); return 'format'; }
       st.mime = c.mime;
       st.sb.addEventListener('updateend', flush);
       attach(c);
@@ -222,14 +268,16 @@ function mseStream(url, events = {}) {
       st.gen++; st.cur = null; st.reconnecting = false;
       old?.ctl.abort();
       // A backup link often carries the very same stream: skip what we already have, as on a reconnect.
-      const continues = c.mime === st.mime && (await skipOverlap(c));
+      // (No estimating here: another link may have another bitrate, so a link that doesn't match just follows on.)
+      const found = c.mime === st.mime && (await skipOverlap(c, false)) === 'found';
       if (st.dead) { c.ctl.abort(); return false; }
-      if (!(await settle(c.mime, continues))) { c.ctl.abort(); return false; }
+      if (!(await settle(c.mime, found))) { c.ctl.abort(); return false; }
       st.url = u;
       attach(c);
       return true;
     },
     get reconnecting() { return st.reconnecting; },
+    get kbps() { return Math.round(rate() * 8 / 1000); }, // the stream's real bitrate once it has played a while (0 before)
     get reconnects() { return st.reconnects; },
     destroy() {
       st.dead = true;

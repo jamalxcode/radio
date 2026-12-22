@@ -194,6 +194,7 @@ async function clearStats() {
 }
 async function eraseAll() {
   if (!confirm('Erase all lists, presets, ratings, songs and settings from this browser?')) return;
+  PlayLog.clear();
   await Promise.all(['kv', 'health', 'favs'].map(s => DB.clear(s)));
   location.reload();
 }
@@ -290,6 +291,7 @@ function wire() {
   onClick('#shareListBtn', Share.shareList);
   $('#importFile').addEventListener('change', e => { if (e.target.files[0]) importData(e.target.files[0]); e.target.value = ''; });
   onClick('#clearStatsBtn', clearStats);
+  onClick('#logBtn', PlayLog.download);
   onClick('#clearAllBtn', eraseAll);
 
   // Songs
