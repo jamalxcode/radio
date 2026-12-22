@@ -39,3 +39,5 @@
 - **Opt-out:** on by default; Settings → "Share anonymous playback stats" turns it off.
 - **Tested end to end:** page → relay (run locally) → ntfy.sh → collector.
 - **To start it:** the relay has to be redeployed on Cloudflare with the new `relay/relay.js`.
+
+**Owner** redeployed the relay in the Cloudflare dashboard (Edit code → paste → Deploy). The check (`curl` POST of `{"v":0}` to `/stats`) answered "Not a summary", so the new code is live and stats now flow.
