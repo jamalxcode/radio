@@ -110,7 +110,7 @@ Trade-offs: more traffic through the relay (a free Cloudflare Worker; its 20-new
 ## 3h. Anonymous playback stats on GitHub (2026-12-22)
 The owner: "have this diagnostic data saved on github with no personal info, just overall to help fix it in the future" ([conversation record](conversations/2026-12-22-skips-and-pauses.md)).
 - **What goes out:** one small summary per listening session, with counts and kinds only (browser and system family, network type, engine, minutes, silence, dropouts, reconnects, failures). No stations, links, time of day, addresses or identifiers; the collector keeps only known fields with known values.
-- **How:** page → relay `POST /stats` → ntfy.sh channel → GitHub workflow every 4 h → `diagnostics/` (monthly anonymous session files plus `summary.json` and a README with tables). No accounts or secrets. ntfy.sh refuses messages posted straight from web pages (any `Origin` or `Referer` gets 403 "blocked"), hence the relay; the relay has to be redeployed on Cloudflare for this to start.
+- **How:** page → relay `POST /stats` → ntfy.sh channel → GitHub workflow every 4 h → `diagnostics/` (monthly anonymous session files plus `summary.json` and a README with tables). No accounts or secrets. ntfy.sh refuses messages posted straight from web pages (any `Origin` or `Referer` gets 403 "blocked"), hence the relay. The owner redeployed the relay in the Cloudflare dashboard the same evening; a check POST to `/stats` answered "Not a summary", so stats are flowing.
 - **Consent:** on by default, with an opt-out in Settings.
 - **Not chosen:** GoatCounter events (counts only, and reading them back needs an API token as a secret); storing in Cloudflare KV (more setup).
 

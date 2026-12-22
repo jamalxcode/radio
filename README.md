@@ -25,7 +25,7 @@ That's it. Everything else is there to make sure the station you tapped actually
 | **Presets** | 18 slots with station logos. Tap to play. Save with the ☆ button or by tapping an empty slot; long-press (or Shift+Enter) to replace one. Only the slot you picked lights up, even if you saved the same station twice. |
 | **Recently played** | Your last 40 stations, in case "what was that one?" strikes. |
 | **Stations picker** | The four-column browser, with **Search** (inside the current view) and **Worldwide** (all of Radio Browser by name). A silver ✓ means a stream has *proven* it works, by a test or a real play. |
-| **Settings ⚙** | Skip stations that won't play (on by default), quiet checks, timings; refresh, share or remove a list; share presets; backup export and import; clear test history; erase everything. |
+| **Settings ⚙** | Skip stations that won't play (on by default), quiet checks, how much to buffer (off to 30 s), sharing anonymous playback stats (on by default), timings; refresh, share or remove a list; share presets; backup export and import; clear test history; download the playback log; erase everything. |
 | **Mini player** | Scroll down to your presets or open the station picker and a slim bar slides in at the bottom: what's on (and the song, when the station tells us), previous · play/pause · next · stop · mute, plus a volume slider if you have a mouse. Tap the name to get the big player back. On a computer, **⧉ Pop out** puts it in a little window that floats above all your other apps and follows you to other desktops. It works in Chrome, Edge and Opera (Chrome and Edge can even pop it out by themselves when you leave the tab); Safari and Firefox can't do it. |
 | **Keyboard** | Space pause · M mute · N / P next and previous · Esc closes the menu or picker. Media keys, headphone buttons and lock-screen controls work too. |
 
@@ -95,7 +95,7 @@ Some stations will still let you down. The radio's job is to make that painless:
 3. **Still nothing?** The screen says why in plain words ("This station is off air, or uses a format this browser can't play") and **moves on to the next working station after 3 seconds**. Changed your mind? Tap **Stay** during those 3 seconds.
 4. **Five dead stations in a row?** It stops and suggests checking your connection, because at that point it's probably the Wi-Fi, not the world's radio stations.
 
-And for streams a browser simply refuses to play (plain HTTP on this HTTPS page, or servers without the right headers), there's **`radio-relay`**, a tiny Cloudflare Worker (`relay/relay.js`) that passes the audio through untouched. Direct always goes first; the relay only works for this site, blocks private addresses and stores nothing. HLS streams aren't relayed.
+And for streams a browser simply refuses to play (plain HTTP on this HTTPS page, or servers without the right headers), there's **`radio-relay`**, a tiny Cloudflare Worker (`relay/relay.js`) that passes the audio through untouched. Direct always goes first; the relay only works for this site, blocks private addresses and stores nothing. HLS streams aren't relayed. It also has a second little job: `POST /stats` passes the anonymous playback summaries on to ntfy.sh (which won't take them straight from a web page), checking they come from this site and look like a summary. The relay isn't deployed by GitHub: after changing `relay/relay.js`, paste it into the `radio-relay` worker in the Cloudflare dashboard (Workers & Pages → radio-relay → Edit code → Deploy).
 
 ## Songs, sharing and other niceties
 
@@ -103,7 +103,7 @@ And for streams a browser simply refuses to play (plain HTTP on this HTTPS page,
 - **The song card** (tap the song) has title, artist, album, YouTube / Spotify / Apple Music links, Copy, and what played before it. **All songs heard** keeps the full history.
 - **Pause** keeps your place a little behind live; after a minute or more, Play jumps back to the live broadcast.
 - **Share links** carry your presets or a list after the `#` in the address, so nothing passes through a server. Big lists share their source instead of their contents.
-- **Your data is yours.** Lists, presets, tests, history, songs heard and settings live in your browser's storage and nowhere else. Backups are a file you export.
+- **Your data is yours.** Lists, presets, tests, history, songs heard, settings and the full playback log live in your browser's storage and nowhere else. Backups are a file you export. The only thing that leaves is the anonymous playback summary (no stations, links, times or anything about you), and Settings can switch that off.
 
 ## Recent adventures
 

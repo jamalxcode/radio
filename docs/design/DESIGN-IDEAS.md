@@ -33,13 +33,13 @@ Ideas for improving the experience that the owner hasn't chosen yet. Most come f
 - Swipe the mini bar left/right to change station; swipe up to open the big player.
 - A sleep-timer countdown in the mini bar while a timer runs.
 
-## Buffering ideas not built yet (from the 2026-12-10 suggestions)
-Built: head start, our own buffer, HLS buffer, early switch. Still open:
-- **Prefer a lower bitrate on slow connections:** try a station's 64 kbps link before its 320 kbps one on mobile data or weak Wi-Fi (the tester already measures speed against bitrate).
+## Buffering ideas not built yet (from the 2026-12-10 and 2026-12-22 suggestions)
+Built: head start, our own buffer, HLS buffer, early switch (2026-12-10); playback log, buffering through the relay, retry after 2 days, faster growth, 45 s ceiling, overlap estimate, lighter link after dropouts, HLS first, system player on iPhone/iPad, Shaky links, anonymous stats on GitHub (2026-12-22). Still open:
+- **Prefer a lower bitrate on slow connections from the start:** today a lighter link only takes over after three dropouts; on mobile data or weak Wi-Fi (`navigator.connection`) it could start on the 64 kbps link (the tester already measures speed against bitrate). Check the diagnostics tables by network first.
 - **Gapless reconnect for the browser's own player:** open the new connection in a second hidden player and crossfade (buffered playback already reconnects without a gap).
 - **Tune the stall rules:** sit out short stalls quietly; reconnect fast only on real drops.
-- **Rank links by steadiness:** try links with the fewest recorded stalls first; mark chronic stutterers Weak.
-- **A stream info panel:** buffered seconds, bitrate, stalls, which link, direct or relayed, buffered or native player, to tell network, server and browser problems apart.
+- **A stream info panel on screen:** buffered seconds, bitrate, stalls, which link, direct or relayed, buffered or native player. The playback log and the stats now record all of this; a panel would show it live.
+- **Use the diagnostics:** once `diagnostics/README.md` has a few weeks of sessions, compare silence per hour by engine, browser, network and bitrate, and pick the next fix from that.
 
 ## Earlier ideas still open
 - On-device checks not yet done: iPhone Duo folded/unfolded, long-press and focus on iOS Safari, screen readers, background playback, sleep expiry, offline updates (see IMPLEMENTATION-NOTES "Not independently verified").

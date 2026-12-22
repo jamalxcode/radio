@@ -41,3 +41,11 @@
 - **To start it:** the relay has to be redeployed on Cloudflare with the new `relay/relay.js`.
 
 **Owner** redeployed the relay in the Cloudflare dashboard (Edit code → paste → Deploy). The check (`curl` POST of `{"v":0}` to `/stats`) answered "Not a summary", so the new code is live and stats now flow.
+
+**Owner:** "update repo, readme, design doc, convo"
+
+**Done:**
+- **README:** the Settings row now lists the buffer choice, the stats switch and the log download. The relay section covers `/stats` and how to redeploy the relay. "Your data is yours" names the one thing that leaves (the anonymous summary).
+- **Business rules:** rule 2 (data stays in the browser, except the anonymous summary) and rule 17 (the relay also takes `/stats` and is deployed by hand).
+- **Decisions §3h:** records the redeploy.
+- **Design ideas:** the built items are marked done. The open ones are now "start on a lower bitrate on slow connections", "an on-screen stream info panel" and "use the diagnostics to pick the next fix".
