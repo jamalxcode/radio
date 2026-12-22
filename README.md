@@ -84,6 +84,7 @@ Live radio over the internet hiccups: a busy Wi-Fi, a train tunnel, a station se
 - **iPhone and iPad use the system's own player**, which keeps playing with the screen locked (Safari pauses a page's own buffer then).
 - **Links that drop out often are marked *Shaky*** in the picker (more than one dropout per 10 minutes of listening), and the steadier link of the station is tried first next time.
 - **A playback log** quietly records every stall, dropped connection, reconnect and link switch with how much was buffered at that moment. It stays in your browser; Settings → *Download playback log* saves it as a file, to find out afterwards what caused a gap.
+- **Anonymous playback stats on GitHub.** When you stop listening, a summary with no names in it (browser and system family, network type, buffered or not, minutes played, seconds of silence, dropouts, reconnects) goes through the relay to a public ntfy.sh channel. Every 4 hours a GitHub workflow collects them into [`diagnostics/`](diagnostics/) with overall tables, so gaps can be fixed from real numbers. It never includes stations, links, the time of day or anything about you, and Settings has a switch to turn it off.
 
 ## When a station won't play
 

@@ -29,3 +29,13 @@
 - **Shaky** badge, and steadier links first.
 
 **Tested** with a local stream server and a mock relay; all paths behaved, with no silence recorded. Not testable here: the real relay, a locked iPad, Android background behaviour.
+
+**Owner:** "Have this diagnostic data saved on GitHub with no personal info, just overall, to help fix it in the future."
+
+**Done** (implementation notes #31, decisions §3h):
+- **What's sent:** when a session ends, the page sends an anonymous summary. It includes browser and system family, network type, buffered or not, minutes, silence, dropouts, reconnects and failures. It never includes stations, links, the time of day or anything personal.
+- **The route:** ntfy.sh turned out to refuse messages straight from web pages, so the page sends the summary through the relay (`POST /stats`) to an ntfy.sh channel.
+- **Collection:** a GitHub workflow collects the summaries every 4 hours into `diagnostics/`, with overall tables in `diagnostics/README.md`.
+- **Opt-out:** on by default; Settings → "Share anonymous playback stats" turns it off.
+- **Tested end to end:** page → relay (run locally) → ntfy.sh → collector.
+- **To start it:** the relay has to be redeployed on Cloudflare with the new `relay/relay.js`.

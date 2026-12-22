@@ -107,6 +107,13 @@ The owner still heard skips and pauses and chose all ten suggestions, asking for
 10. **Shaky** links marked from dropouts per listening time; steadier links go first.
 Trade-offs: more traffic through the relay (a free Cloudflare Worker; its 20-new-streams-per-minute limit is per listener); the radio can be up to 45 s behind live on bad connections; 5 % slower is more noticeable than 3 % on music, so it only applies far below the goal.
 
+## 3h. Anonymous playback stats on GitHub (2026-12-22)
+The owner: "have this diagnostic data saved on github with no personal info, just overall to help fix it in the future" ([conversation record](conversations/2026-12-22-skips-and-pauses.md)).
+- **What goes out:** one small summary per listening session, with counts and kinds only (browser and system family, network type, engine, minutes, silence, dropouts, reconnects, failures). No stations, links, time of day, addresses or identifiers; the collector keeps only known fields with known values.
+- **How:** page → relay `POST /stats` → ntfy.sh channel → GitHub workflow every 4 h → `diagnostics/` (monthly anonymous session files plus `summary.json` and a README with tables). No accounts or secrets. ntfy.sh refuses messages posted straight from web pages (any `Origin` or `Referer` gets 403 "blocked"), hence the relay; the relay has to be redeployed on Cloudflare for this to start.
+- **Consent:** on by default, with an opt-out in Settings.
+- **Not chosen:** GoatCounter events (counts only, and reading them back needs an API token as a secret); storing in Cloudflare KV (more setup).
+
 ## 4. Implementation and deployment log
 | PR | Decision implemented |
 | --- | --- |
@@ -125,6 +132,7 @@ Trade-offs: more traffic through the relay (a free Cloudflare Worker; its 20-new
 | [#15](https://github.com/jamalxcode/radio/pull/15) | Merge 1–2-station countries/genres into groups of 6+ with abbreviated names (owner request: shorter lists) |
 | [#16](https://github.com/jamalxcode/radio/pull/16) | Classic interface removed entirely (no `?classic=1`); favorites folded into presets; picker tabs and chips removed; song + artist shown; Knight Rider scanner on the Stations button (owner requests) |
 | [#17](https://github.com/jamalxcode/radio/pull/17) | Picker shows a newly opened list's stations, dropping old filters (owner question about new lists) |
+| 2026-12-22 | Anonymous playback stats collected into `diagnostics/` on GitHub via the relay and ntfy.sh, with an opt-out ([conversation record](conversations/2026-12-22-skips-and-pauses.md)) |
 | 2026-12-22 | Ten fixes for skips and pauses: playback log, buffering through the relay, retry after 2 days, faster growth, 45 s ceiling and a 30 s setting, overlap estimate, lighter links, HLS first, system player on iPhone/iPad, Shaky links ([conversation record](conversations/2026-12-22-skips-and-pauses.md)) |
 | 2026-12-18 | Curated lists: Radio Playlists by genre moved to the maintained copy (AlonDrilich); High-quality streams collection added (owner choice; [conversation record](conversations/2026-12-18-bigger-buffer-and-lists.md)) |
 | 2026-12-18 | Buffer 10 s by default, growing to 20 s on trouble by playing 3 % slower (owner request; [conversation record](conversations/2026-12-18-bigger-buffer-and-lists.md)) |
