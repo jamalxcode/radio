@@ -41,5 +41,11 @@ Built: head start, our own buffer, HLS buffer, early switch (2026-12-10); playba
 - **A stream info panel on screen:** buffered seconds, bitrate, stalls, which link, direct or relayed, buffered or native player. The playback log and the stats now record all of this; a panel would show it live.
 - **Use the diagnostics:** once `diagnostics/README.md` has a few weeks of sessions, compare silence per hour by engine, browser, network and bitrate, and pick the next fix from that.
 
+## Station list ideas not built yet (2026-12-23)
+- **Test the new collections in a real browser:** play a sample from each (especially China, whose links go through radio.0472.org, and Nepal, mostly through the relay) and drop a collection whose stations mostly fail.
+- **Two sources that need a better reader:** podcatcher962/xiandial (about 900 tested Chinese stations inside one HTML file) and niftyopen/OpenStations (about 50, actively updated).
+- **RadioBee and Fala carry rich data** (frequencies, regions, codecs and bitrates, several links per station): a richer reader could show the bitrate before playing and pick the best link up front.
+- **Count new stations per collection in the dialog** ("about 720 not in your other lists"), so people know what a collection adds.
+
 ## Earlier ideas still open
 - On-device checks not yet done: iPhone Duo folded/unfolded, long-press and focus on iOS Safari, screen readers, background playback, sleep expiry, offline updates (see IMPLEMENTATION-NOTES "Not independently verified").

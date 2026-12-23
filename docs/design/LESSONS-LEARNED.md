@@ -38,6 +38,11 @@ Things that went wrong or were hard to find, and what to do differently. Add to 
 - **The sandbox can't reach Radio Browser or the live site.** Test with a local M3U served next to the app (`?m3u=http://localhost:PORT/list.m3u`, accept the `confirm()` in Playwright). Unplayable stream URLs (e.g. `http://127.0.0.1:9/…`) are a quick way to test failure paths.
 - **A minimal page isolates CSS behaviour fast.** A three-element test page proved the `overscroll-behavior` cause before touching the app.
 
+## Station lists
+- **Check a new list for overlap before adding it.** Most GitHub radio lists are Radio Browser copied again: AirwaveDB had 68,000 stations, 91 % already here. Comparing normalised links against every source in use takes minutes and shows the few lists that actually add stations (China FM, BBC HLS, Nepal, Quran).
+- **Don't assume a list is M3U.** Half of the 14 chosen sources were JSON or plain text with several links per station. Converting them in one script on the server, into one format, kept the app unchanged and kept the backup links.
+- **A collection served from this site has a relative address**; save it as an absolute one, or share links and lists reopened elsewhere break.
+
 ## Process
 - **The owner wants changes pushed straight to `main`.** Branches and pull requests were "branch nonsense"; every push deploys, so test first. A stop hook complained about "unpushed" commits only because the local branch had no upstream set (`git push -u` fixed it).
 - **Bump asset versions and the service-worker cache on every release**, or installed apps and phones keep the old files.

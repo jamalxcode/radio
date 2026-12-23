@@ -13,6 +13,7 @@ It's the radio sibling of M3U TV (video.sala.company): the same Finder-style pic
 - **Tap a station.** It plays, and the picker gets out of your way.
 - **Like it? Tap ☆ Save to presets.** It drops into the first empty slot of your 18 presets and the button turns into **★ Preset 3** (or wherever it landed). You can also just tap an empty slot.
 - **Got good headphones?** Add the **High-quality streams** collection (Add list → Curated collections) for about 170 lossless FLAC and 320 kbps stations.
+- **Homesick, or just curious?** The same menu now has fourteen regional collections: Portuguese public radio, the BBC, 770 Chinese FM stations, Nepal, Malaysia, Brazil, Poland, Germany, Russia, Indian AIR stations, Quran radio and Italian "visual radio". About 5,500 stations, most of which you won't find in the other lists.
 - **Going to bed?** Set the sleep timer (15 minutes to 3 hours). At zero the sound fades out gently instead of cutting off mid-sentence.
 
 That's it. Everything else is there to make sure the station you tapped actually plays.
@@ -144,7 +145,7 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000. That's the whole build process.
 
-**Deploy:** every push to `main` goes live through GitHub Pages Actions (`.github/workflows/pages.yml`), and a daily run refreshes the mirrored and curated lists. In **Settings → Pages** the source must be **GitHub Actions**; the custom domain comes from `CNAME`.
+**Deploy:** every push to `main` goes live through GitHub Pages Actions (`.github/workflows/pages.yml`), and a daily run refreshes the mirrored lists, the fourteen regional collections and the curated catalogue (if a source is down, yesterday's committed copy is used). In **Settings → Pages** the source must be **GitHub Actions**; the custom domain comes from `CNAME`.
 
 ## Design records
 

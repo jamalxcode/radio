@@ -34,4 +34,10 @@
 
 **Owner:** "do all"
 
-**Done:** numbers 1–14, each its own collection under Add list → Curated collections, about 5,500 stations. 15–19 were left out, as recommended. The lists are converted by `scripts/collections.mjs`, served from the site and refreshed daily, with committed copies as the fallback (implementation notes #32, decisions §3i). The owner's mid-task request about shrinking long channel names on video.sala.company was withdrawn ("ignore it"), so nothing changed there.
+**Done:** numbers 1–14, each its own collection under Add list → Curated collections, about 5,500 stations. 15–19 were left out, as recommended. The lists are converted by `scripts/collections.mjs`, served from the site and refreshed daily, with committed copies as the fallback (implementation notes #32, decisions §3i). Shipped in `1ef1e10`; deploy #139 succeeded.
+
+**Mid-task:** the owner's request about shrinking long channel names on video.sala.company was withdrawn ("ignore it"), so nothing changed there.
+
+**Owner:** "update readme, design doc and convo"
+
+**Done:** the README gained a "Homesick, or just curious?" line in the quick start and a note that the daily deploy refreshes the regional collections. The design ideas list next steps (test the new collections in a real browser, the two sources that need a better reader, use RadioBee's and Fala's richer data, show how many stations a collection adds), and the lessons learned gained a "Station lists" section.
