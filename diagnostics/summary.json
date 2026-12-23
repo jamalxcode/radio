@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T19:09:20.173Z",
- "first": null,
+ "updated": "2026-12-23T19:15:46.574Z",
+ "first": "2026-12-23",
  "overall": {
-  "sessions": 0,
-  "played": 0,
+  "sessions": 2,
+  "played": 2,
   "failedToStart": 0,
-  "listenHours": 0,
-  "avgStartSec": 0,
+  "listenHours": 0.8,
+  "avgStartSec": 2.8,
   "silenceSecPerHour": 0,
   "stallsPerHour": 0,
   "dropsPerHour": 0,
@@ -21,11 +21,11 @@
   "lighterLinks": 0
  },
  "last30Days": {
-  "sessions": 0,
-  "played": 0,
+  "sessions": 2,
+  "played": 2,
   "failedToStart": 0,
-  "listenHours": 0,
-  "avgStartSec": 0,
+  "listenHours": 0.8,
+  "avgStartSec": 2.8,
   "silenceSecPerHour": 0,
   "stallsPerHour": 0,
   "dropsPerHour": 0,
@@ -39,26 +39,384 @@
   "switches": 0,
   "lighterLinks": 0,
   "by": {
-   "engine": {},
-   "browser": {},
-   "os": {},
-   "network": {},
-   "bufferSetting": {},
-   "bitrate": {},
-   "whyNotBuffered": {},
+   "engine": {
+    "browser": {
+     "sessions": 2,
+     "played": 2,
+     "failedToStart": 0,
+     "listenHours": 0.8,
+     "avgStartSec": 2.8,
+     "silenceSecPerHour": 0,
+     "stallsPerHour": 0,
+     "dropsPerHour": 0,
+     "reconnects": 0,
+     "overlap": {
+      "found": 0,
+      "estimated": 0,
+      "gap": 0,
+      "none": 0
+     },
+     "switches": 0,
+     "lighterLinks": 0
+    }
+   },
+   "browser": {
+    "Safari": {
+     "sessions": 2,
+     "played": 2,
+     "failedToStart": 0,
+     "listenHours": 0.8,
+     "avgStartSec": 2.8,
+     "silenceSecPerHour": 0,
+     "stallsPerHour": 0,
+     "dropsPerHour": 0,
+     "reconnects": 0,
+     "overlap": {
+      "found": 0,
+      "estimated": 0,
+      "gap": 0,
+      "none": 0
+     },
+     "switches": 0,
+     "lighterLinks": 0
+    }
+   },
+   "os": {
+    "iOS (phone)": {
+     "sessions": 2,
+     "played": 2,
+     "failedToStart": 0,
+     "listenHours": 0.8,
+     "avgStartSec": 2.8,
+     "silenceSecPerHour": 0,
+     "stallsPerHour": 0,
+     "dropsPerHour": 0,
+     "reconnects": 0,
+     "overlap": {
+      "found": 0,
+      "estimated": 0,
+      "gap": 0,
+      "none": 0
+     },
+     "switches": 0,
+     "lighterLinks": 0
+    }
+   },
+   "network": {
+    "(unknown)": {
+     "sessions": 2,
+     "played": 2,
+     "failedToStart": 0,
+     "listenHours": 0.8,
+     "avgStartSec": 2.8,
+     "silenceSecPerHour": 0,
+     "stallsPerHour": 0,
+     "dropsPerHour": 0,
+     "reconnects": 0,
+     "overlap": {
+      "found": 0,
+      "estimated": 0,
+      "gap": 0,
+      "none": 0
+     },
+     "switches": 0,
+     "lighterLinks": 0
+    }
+   },
+   "bufferSetting": {
+    "20 s": {
+     "sessions": 2,
+     "played": 2,
+     "failedToStart": 0,
+     "listenHours": 0.8,
+     "avgStartSec": 2.8,
+     "silenceSecPerHour": 0,
+     "stallsPerHour": 0,
+     "dropsPerHour": 0,
+     "reconnects": 0,
+     "overlap": {
+      "found": 0,
+      "estimated": 0,
+      "gap": 0,
+      "none": 0
+     },
+     "switches": 0,
+     "lighterLinks": 0
+    }
+   },
+   "bitrate": {
+    "128 kbps": {
+     "sessions": 1,
+     "played": 1,
+     "failedToStart": 0,
+     "listenHours": 0,
+     "avgStartSec": 3,
+     "silenceSecPerHour": 0,
+     "stallsPerHour": 0,
+     "dropsPerHour": 0,
+     "reconnects": 0,
+     "overlap": {
+      "found": 0,
+      "estimated": 0,
+      "gap": 0,
+      "none": 0
+     },
+     "switches": 0,
+     "lighterLinks": 0
+    },
+    "192 kbps": {
+     "sessions": 1,
+     "played": 1,
+     "failedToStart": 0,
+     "listenHours": 0.8,
+     "avgStartSec": 2.6,
+     "silenceSecPerHour": 0,
+     "stallsPerHour": 0,
+     "dropsPerHour": 0,
+     "reconnects": 0,
+     "overlap": {
+      "found": 0,
+      "estimated": 0,
+      "gap": 0,
+      "none": 0
+     },
+     "switches": 0,
+     "lighterLinks": 0
+    }
+   },
+   "whyNotBuffered": {
+    "iphone/ipad": {
+     "sessions": 2,
+     "played": 2,
+     "failedToStart": 0,
+     "listenHours": 0.8,
+     "avgStartSec": 2.8,
+     "silenceSecPerHour": 0,
+     "stallsPerHour": 0,
+     "dropsPerHour": 0,
+     "reconnects": 0,
+     "overlap": {
+      "found": 0,
+      "estimated": 0,
+      "gap": 0,
+      "none": 0
+     },
+     "switches": 0,
+     "lighterLinks": 0
+    }
+   },
    "failure": {},
-   "version": {}
+   "version": {
+    "player v35": {
+     "sessions": 2,
+     "played": 2,
+     "failedToStart": 0,
+     "listenHours": 0.8,
+     "avgStartSec": 2.8,
+     "silenceSecPerHour": 0,
+     "stallsPerHour": 0,
+     "dropsPerHour": 0,
+     "reconnects": 0,
+     "overlap": {
+      "found": 0,
+      "estimated": 0,
+      "gap": 0,
+      "none": 0
+     },
+     "switches": 0,
+     "lighterLinks": 0
+    }
+   }
   }
  },
  "allTime": {
-  "engine": {},
-  "browser": {},
-  "os": {},
-  "network": {},
-  "bufferSetting": {},
-  "bitrate": {},
-  "whyNotBuffered": {},
+  "engine": {
+   "browser": {
+    "sessions": 2,
+    "played": 2,
+    "failedToStart": 0,
+    "listenHours": 0.8,
+    "avgStartSec": 2.8,
+    "silenceSecPerHour": 0,
+    "stallsPerHour": 0,
+    "dropsPerHour": 0,
+    "reconnects": 0,
+    "overlap": {
+     "found": 0,
+     "estimated": 0,
+     "gap": 0,
+     "none": 0
+    },
+    "switches": 0,
+    "lighterLinks": 0
+   }
+  },
+  "browser": {
+   "Safari": {
+    "sessions": 2,
+    "played": 2,
+    "failedToStart": 0,
+    "listenHours": 0.8,
+    "avgStartSec": 2.8,
+    "silenceSecPerHour": 0,
+    "stallsPerHour": 0,
+    "dropsPerHour": 0,
+    "reconnects": 0,
+    "overlap": {
+     "found": 0,
+     "estimated": 0,
+     "gap": 0,
+     "none": 0
+    },
+    "switches": 0,
+    "lighterLinks": 0
+   }
+  },
+  "os": {
+   "iOS (phone)": {
+    "sessions": 2,
+    "played": 2,
+    "failedToStart": 0,
+    "listenHours": 0.8,
+    "avgStartSec": 2.8,
+    "silenceSecPerHour": 0,
+    "stallsPerHour": 0,
+    "dropsPerHour": 0,
+    "reconnects": 0,
+    "overlap": {
+     "found": 0,
+     "estimated": 0,
+     "gap": 0,
+     "none": 0
+    },
+    "switches": 0,
+    "lighterLinks": 0
+   }
+  },
+  "network": {
+   "(unknown)": {
+    "sessions": 2,
+    "played": 2,
+    "failedToStart": 0,
+    "listenHours": 0.8,
+    "avgStartSec": 2.8,
+    "silenceSecPerHour": 0,
+    "stallsPerHour": 0,
+    "dropsPerHour": 0,
+    "reconnects": 0,
+    "overlap": {
+     "found": 0,
+     "estimated": 0,
+     "gap": 0,
+     "none": 0
+    },
+    "switches": 0,
+    "lighterLinks": 0
+   }
+  },
+  "bufferSetting": {
+   "20 s": {
+    "sessions": 2,
+    "played": 2,
+    "failedToStart": 0,
+    "listenHours": 0.8,
+    "avgStartSec": 2.8,
+    "silenceSecPerHour": 0,
+    "stallsPerHour": 0,
+    "dropsPerHour": 0,
+    "reconnects": 0,
+    "overlap": {
+     "found": 0,
+     "estimated": 0,
+     "gap": 0,
+     "none": 0
+    },
+    "switches": 0,
+    "lighterLinks": 0
+   }
+  },
+  "bitrate": {
+   "128 kbps": {
+    "sessions": 1,
+    "played": 1,
+    "failedToStart": 0,
+    "listenHours": 0,
+    "avgStartSec": 3,
+    "silenceSecPerHour": 0,
+    "stallsPerHour": 0,
+    "dropsPerHour": 0,
+    "reconnects": 0,
+    "overlap": {
+     "found": 0,
+     "estimated": 0,
+     "gap": 0,
+     "none": 0
+    },
+    "switches": 0,
+    "lighterLinks": 0
+   },
+   "192 kbps": {
+    "sessions": 1,
+    "played": 1,
+    "failedToStart": 0,
+    "listenHours": 0.8,
+    "avgStartSec": 2.6,
+    "silenceSecPerHour": 0,
+    "stallsPerHour": 0,
+    "dropsPerHour": 0,
+    "reconnects": 0,
+    "overlap": {
+     "found": 0,
+     "estimated": 0,
+     "gap": 0,
+     "none": 0
+    },
+    "switches": 0,
+    "lighterLinks": 0
+   }
+  },
+  "whyNotBuffered": {
+   "iphone/ipad": {
+    "sessions": 2,
+    "played": 2,
+    "failedToStart": 0,
+    "listenHours": 0.8,
+    "avgStartSec": 2.8,
+    "silenceSecPerHour": 0,
+    "stallsPerHour": 0,
+    "dropsPerHour": 0,
+    "reconnects": 0,
+    "overlap": {
+     "found": 0,
+     "estimated": 0,
+     "gap": 0,
+     "none": 0
+    },
+    "switches": 0,
+    "lighterLinks": 0
+   }
+  },
   "failure": {},
-  "version": {}
+  "version": {
+   "player v35": {
+    "sessions": 2,
+    "played": 2,
+    "failedToStart": 0,
+    "listenHours": 0.8,
+    "avgStartSec": 2.8,
+    "silenceSecPerHour": 0,
+    "stallsPerHour": 0,
+    "dropsPerHour": 0,
+    "reconnects": 0,
+    "overlap": {
+     "found": 0,
+     "estimated": 0,
+     "gap": 0,
+     "none": 0
+    },
+    "switches": 0,
+    "lighterLinks": 0
+   }
+  }
  }
 }
