@@ -363,7 +363,9 @@ async function dialogChoice() {
     const item = g.items.find(i => i.url === url);
     const label = g.byCountry && item ? countryName(item.country) : $('#curItem').selectedOptions[0].textContent;
     const short = g.name.split(' · ')[0];
-    return { meta: { kind: 'm3u', name: name || `${short} · ${label}`, url, country: g.byCountry && item ? item.country : '' } };
+    const full = !g.byCountry && g.items.length === 1 && !g.all; // a one-list collection keeps its own name
+    // Collections served from this site have relative addresses: save the full one, so share links work too.
+    return { meta: { kind: 'm3u', name: name || (full ? g.name : `${short} · ${label}`), url: new URL(url, location.href).href, country: g.byCountry && item ? item.country : '' } };
   }
   if (k === 'mirror') {
     const f = $('#mirrorFile').value;

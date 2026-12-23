@@ -1,0 +1,241 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/ERA_%282018%29.svg/960px-ERA_%282018%29.svg.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Era FM
+https://stream.rcs.revma.com/crec9cmbv4uvv/hls.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/ERA_%282018%29.svg/960px-ERA_%282018%29.svg.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Era FM
+https://stream.rcs.revma.com/crec9cmbv4uvv
+#EXTINF:-1 tvg-logo="https://media.suria.my/wp-content/uploads/2020/06/01105021/cropped-android-chrome-512x512-1.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Suria FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FMAAC.aac
+#EXTINF:-1 tvg-logo="https://media.suria.my/wp-content/uploads/2020/06/01105021/cropped-android-chrome-512x512-1.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Suria FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FM.mp3
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="English",Jazz Lounge
+http://eu8.fastcast4u.com:5068/;
+#EXTINF:-1 tvg-logo="https://stream-tools.zenomedia.com/content/stations/8738c404-3382-4810-8aa7-10f17216ddcd/image/?updated=1702631356000" tvg-country="MY" tvg-language="Malay" group-title="Malay",Slow Rock 90'
+https://stream.zeno.fm/hiut6cwfoneuv
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Sinar_%282018%29.svg/960px-Sinar_%282018%29.svg.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Sinar FM
+https://stream.rcs.revma.com/azatk0tbv4uvv/hls.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Sinar_%282018%29.svg/960px-Sinar_%282018%29.svg.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Sinar FM
+https://stream.rcs.revma.com/azatk0tbv4uvv
+#EXTINF:-1 tvg-logo="https://3.bp.blogspot.com/-lnJT1kMFO34/XMbKVtofavI/AAAAAAAAAHY/CarM8YkIw2E9o7QNXD2QF5YG27KfDkxFQCLcBGAs/s1600/received_1034045073452429.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Gegar Muzik FM
+http://167.114.131.90:5316/stream/1/
+#EXTINF:-1 tvg-logo="https://3.bp.blogspot.com/-lnJT1kMFO34/XMbKVtofavI/AAAAAAAAAHY/CarM8YkIw2E9o7QNXD2QF5YG27KfDkxFQCLcBGAs/s1600/received_1034045073452429.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Gegar Muzik FM
+https://usa3.fastcast4u.com/proxy/gegarmuzikfm?mp=/1
+#EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/XZGnRuLMS4.jpg" tvg-country="MY" tvg-language="Malay" group-title="Malay",Kelantan FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/KELANTAN_FMAAC.aac
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Nasional FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FM.mp3
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Nasional FM
+http://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FM.mp3
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Radio Rosak
+https://radiorosak.radioca.st/stream
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Impian FM
+http://167.114.131.90:6156/stream/1/
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz7fWHlrzQLf54yfgOeC8pdgj63XSwcXZCFQ&usqp=CAU" tvg-country="MY" tvg-language="Malay" group-title="Malay",Gemersik FM
+https://gemersikfm.iradio.work:8000/;
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz7fWHlrzQLf54yfgOeC8pdgj63XSwcXZCFQ&usqp=CAU" tvg-country="MY" tvg-language="Malay" group-title="Malay",Gemersik FM
+http://gemersikfm.iradio.work:8000/;
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/uxM8yNfSSSXXmrI2Jft9Md3V-SrlyBl8XYk1YrnEXykn71l3AK8g8_kjQsFk1lLi-hM=w600-h300-pc0xffffff-pd" tvg-country="MY" tvg-language="Malay" group-title="Malay",WAI FM IBAN
+https://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBAN.mp3
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/uxM8yNfSSSXXmrI2Jft9Md3V-SrlyBl8XYk1YrnEXykn71l3AK8g8_kjQsFk1lLi-hM=w600-h300-pc0xffffff-pd" tvg-country="MY" tvg-language="Malay" group-title="Malay",WAI FM IBAN
+http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBAN.mp3
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",SkyChatzFM
+http://java.skychatz.org:8080/;stream/1
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Dunia Muzik FM
+http://185.109.169.80:8009/stream
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",KCFM Radio
+https://www.kcfm.org:8000/stream
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",KCFM Radio
+http://www.kcfm.org:8000/stream
+#EXTINF:-1 tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2Fv0G0z5HIjhNybkdJzkLl4uSR_Fr72eWbKEvZ7eqiM6c%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzQ3YTM4MWQ0LWM2NjgtNGFiNC04NGFmLWU1MTgzZmM0ZTA2NC9pbWFnZS8_dXBkYXRlZD0xNzA0OTgzODcxMDAw.webp&w=750&q=100" tvg-country="MY" tvg-language="Malay" group-title="Malay",DJ DUGEM
+https://stream.zeno.fm/ooaqxeogpfdvv
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Sabah FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_FMAAC.aac
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",LTFM Radio
+http://live.ltfmonline.com:8000/stream
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Rentak Pelangi Muzik FM
+http://stream.tujuh.my:8006/stream
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Rentak Pelangi Muzik FM
+https://stream.tujuh.my/proxy/rpmfm/stream
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Rentak Pelangi Muzik FM
+http://stream.tujuh.my/proxy/rpmfm/stream
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b3/Asyik_FM_Logo.PNG" tvg-country="MY" tvg-language="Malay" group-title="Malay",Asyik FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/ASYIK_FM.mp3
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b3/Asyik_FM_Logo.PNG" tvg-country="MY" tvg-language="Malay" group-title="Malay",Asyik FM
+http://playerservices.streamtheworld.com/api/livestream-redirect/ASYIK_FM.mp3
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMtFms2E4wIYv9qfuFtZQzUBd5RinlGvaN5A&usqp=CAU" tvg-country="MY" tvg-language="Malay" group-title="Malay",Nasheed FM
+https://stereo.nasyidfm.com:8000/
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMtFms2E4wIYv9qfuFtZQzUBd5RinlGvaN5A&usqp=CAU" tvg-country="MY" tvg-language="Malay" group-title="Malay",Nasheed FM
+http://stereo.nasyidfm.com:8000/
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/8Nd8meMq2CHdCKYvTf1-P-noukb-7oMFtEAdpwu7mNvrVJHVqDsweS80pwJ2gjxvlA=w240-h480-rw" tvg-country="MY" tvg-language="Malay" group-title="Malay",Terengganu FM
+https://22243.live.streamtheworld.com/TERENGGANU_FMAAC_SC
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDwIFRZHu0NNH_WMStgQ4YqD6jSgnwQnMbP65ZbEMU8RSF6A1hsBTNbmc&s=10" tvg-country="MY" tvg-language="Malay" group-title="Malay",FFM
+http://167.114.131.90:5968/ffm
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYp5ZUeDgfD_LLH2844ShGReYUMvKdwdkGYUAl-hkg_Tckvh-z3NETWG4&s=10" tvg-country="MY" tvg-language="Malay" group-title="Malay",Radio Klate Kito
+http://s6.voscast.com:9748/
+#EXTINF:-1 tvg-logo="https://delimafm.blogspot.com/favicon.ico" tvg-country="MY" tvg-language="Malay" group-title="Malay",Delima FM
+http://167.114.131.90:5610/;
+#EXTINF:-1 tvg-logo="https://media2.fishtank.my/stations/lite/2025/lite_square_updated.png" tvg-country="MY" tvg-language="Malay" group-title="English",Lite
+https://stream.rcs.revma.com/bn4ex8sbv4uvv
+#EXTINF:-1 tvg-logo="https://media2.fishtank.my/stations/lite/2025/lite_square_updated.png" tvg-country="MY" tvg-language="Malay" group-title="English",Lite
+https://stream.rcs.revma.com/bn4ex8sbv4uvv/hls.m3u8
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Langkawi FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/LANGKAWI_FM.mp3
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Langkawi FM
+http://playerservices.streamtheworld.com/api/livestream-redirect/LANGKAWI_FM.mp3
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8pbcoyYJNxHDp-knMnAy2Nolw0_8MjY5DRQ&usqp=CAU" tvg-country="MY" tvg-language="Malay" group-title="Malay",WAI FM Bidayuh
+https://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_BK.mp3
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8pbcoyYJNxHDp-knMnAy2Nolw0_8MjY5DRQ&usqp=CAU" tvg-country="MY" tvg-language="Malay" group-title="Malay",WAI FM Bidayuh
+http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_BK.mp3
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Keningau FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/KENINGAU_FM.mp3
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Keningau FM
+http://playerservices.streamtheworld.com/api/livestream-redirect/KENINGAU_FM.mp3
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw2Ur73-svkvRxuUP9Ob3WQhspOkLSFHJ8Fg&usqp=CAU" tvg-country="MY" tvg-language="Malay" group-title="Malay",Radio KPKT
+http://listen.kpkt.gov.my:8000/stream
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7mr6C53XYWJoBsWLkU873LZx6GjruZ4111A&usqp=CAU" tvg-country="MY" tvg-language="Malay" group-title="Malay",Ceritera FM
+https://live.ceriterafm.my:8000/
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7mr6C53XYWJoBsWLkU873LZx6GjruZ4111A&usqp=CAU" tvg-country="MY" tvg-language="Malay" group-title="Malay",Ceritera FM
+http://live.ceriterafm.my:8000/
+#EXTINF:-1 tvg-logo="https://1.bp.blogspot.com/-HXYprU2Y6L0/YYuqPQufTkI/AAAAAAAAbDs/PGH5B1paV3QGhoGrC4Q-3Ju4fahuGJnUACLcBGAsYHQ/s400/aseni2021.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Alam Seni FM
+http://s1.cmesolution.my:6178/stream.mp3
+#EXTINF:-1 tvg-logo="https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FQPWwAYST1PLLnVKiDmft7aU5zIvvnpmWHliin96PyrI%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzA3ZDU5OTIyLTI1NWUtNGJlOS1hNjA3LWY0NzVkOTU5NDMxOS9pbWFnZS8_dXBkYXRlZD0xNzExOTYxNzY3MDAw.webp&w=1920&q=100" tvg-country="MY" tvg-language="Malay" group-title="English",ALL FM
+https://stream.zeno.fm/srrbpsu3tbdvv
+#EXTINF:-1 tvg-logo="https://www.liveonlineradio.net/wp-content/uploads/2018/02/Alam-MayaFM.jpg" tvg-country="MY" tvg-language="Malay" group-title="Malay",Alam MayaFM
+http://192.99.8.192:3142/;
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/593oaY3vi9R50zM2fnUvyIPEdaljbnuGbB_95NM1VCCB_09roetib1ont2AvHSSY1A=w600-h300-pc0xffffff-pd" tvg-country="MY" tvg-language="Malay" group-title="Malay",Wheelerz Net Radio
+http://167.114.131.90:5448/stream/
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Wadah FM
+https://19183.live.streamtheworld.com/WARNA942FMAAC.aac
+#EXTINF:-1 tvg-logo="https://cdn-radiotime-logos.tunein.com/s84847d.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Vision.FM
+http://cloud.tujuh.my:8018/stream?type=.mp3/
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",PBN Radio Nurani
+https://stream.zeno.fm/2uyfsr25sm0uv
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="English",Radio Maya Online
+http://s1.cmesolution.my:5266/
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Repair Segala
+https://stream.zeno.fm/0245ew03ekhvv
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",TMM2 FM
+https://stream.zeno.fm/mq0pxfsf0chvv
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",ANAstation
+https://stream.zeno.fm/tf79rp6qg48uv
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",MIB radio
+https://stream.zeno.fm/bm557kzmr18uv
+#EXTINF:-1 tvg-logo="https://zeno.fm/favicon.ico" tvg-country="MY" tvg-language="Malay" group-title="Malay",LTR FM Radio Music
+https://stream.zeno.fm/p1ddt1trwchvv
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQusYGyHO1SmhC2EZnxiKmaJOrBz0WaYzn04PhKXgJChNkDYFlu5RNxxk3p&s=10" tvg-country="MY" tvg-language="Malay" group-title="English",Stay.FM
+https://stayfm.com:8443/archive
+#EXTINF:-1 tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/dHDXas3CTU52dDLwT-Qd44DcwYQlGUEafEtZNhWc0xs/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvMmZkNzg4YWEtNDlhYi00Zjc3LTllZmYtMDU1OTMyNGQyZDhlL2ltYWdlLz91PTE3NDUyMzUxMDUwMDA.webp" tvg-country="MY" tvg-language="Malay" group-title="British English,english,malay",Music Vault FM
+https://stream.zeno.fm/zqxbxkviipcvv
+#EXTINF:-1 tvg-logo="https://assets.astroaudio.com.my/brands_syok/media/uploads/logo/2026-01/hitz_square_station.png" tvg-country="MY" tvg-language="Malay" group-title="English",Hitz
+https://stream.rcs.revma.com/488kt4sbv4uvv
+#EXTINF:-1 tvg-logo="https://assets.astroaudio.com.my/brands_syok/media/uploads/logo/2026-01/hitz_square_station.png" tvg-country="MY" tvg-language="Malay" group-title="English",Hitz
+https://stream.rcs.revma.com/488kt4sbv4uvv/hls.m3u8
+#EXTINF:-1 tvg-logo="https://zeno.fm/favicon.ico" tvg-country="MY" tvg-language="Malay" group-title="Malay",FAKHRULNOIR FM
+https://stream.zeno.fm/z53ycf1iwhnvv
+#EXTINF:-1 tvg-logo="https://assets-mpa.flyfm.audio/media/Logo/profile_photo_1000x1000-04.jpg" tvg-country="MY" tvg-language="Malay" group-title="English",Fly FM
+https://stream.rcs.revma.com/q17aka9mtd3vv/hls.m3u8
+#EXTINF:-1 tvg-logo="https://assets-mpa.flyfm.audio/media/Logo/profile_photo_1000x1000-04.jpg" tvg-country="MY" tvg-language="Malay" group-title="English",Fly FM
+https://stream.rcs.revma.com/q17aka9mtd3vv
+#EXTINF:-1 tvg-logo="https://radio.rtm.gov.my/storage/stations/1777447046-gemini-generated-image-chd08qchd08qchd0.png" tvg-country="MY" tvg-language="Malay" group-title="Malay,english",Red FM
+https://22273.live.streamtheworld.com/RED_FMAAC.aac
+#EXTINF:-1 tvg-logo="https://radio.rtm.gov.my/storage/stations/1777447046-gemini-generated-image-chd08qchd08qchd0.png" tvg-country="MY" tvg-language="Malay" group-title="Malay,english",Red FM
+https://22253.live.streamtheworld.com/RED_FMAAC.aac
+#EXTINF:-1 tvg-logo="https://assets-mpa.hotfm.audio/media/Logo/profile_photo_1000x1000-01_v2.jpg" tvg-country="MY" tvg-language="Malay" group-title="Malay",Hot FM
+https://stream.rcs.revma.com/drakdf8mtd3vv/hls.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/9/95/Zayan_%28Malaysian_radio_station%29_logo.svg/960px-Zayan_%28Malaysian_radio_station%29_logo.svg.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Zayan
+https://stream.rcs.revma.com/7ww2a4tbv4uvv/hls.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/9/95/Zayan_%28Malaysian_radio_station%29_logo.svg/960px-Zayan_%28Malaysian_radio_station%29_logo.svg.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Zayan
+https://stream.rcs.revma.com/7ww2a4tbv4uvv
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEib54xrfaC80eyBw6RaeV3k4RJeZWMuBgkSl6yEuBftL4OMEFAoWzNVdxzoFmT7Gifvi_k4O9Gm8oBnqDSdG66ENvUSOIlZxl_SXS8LuTocBjClSuIO5ATe66ecVLYdBUky6RPFc7rfISc/s1600/Logo3+edited.jpg" tvg-country="MY" tvg-language="Malay" group-title="Malay",Amboi FM
+https://amboifm.iradio.work:8000/stream
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEib54xrfaC80eyBw6RaeV3k4RJeZWMuBgkSl6yEuBftL4OMEFAoWzNVdxzoFmT7Gifvi_k4O9Gm8oBnqDSdG66ENvUSOIlZxl_SXS8LuTocBjClSuIO5ATe66ecVLYdBUky6RPFc7rfISc/s1600/Logo3+edited.jpg" tvg-country="MY" tvg-language="Malay" group-title="Malay",Amboi FM
+http://amboifm.iradio.work:8000/stream
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="English",Cats FM
+https://stream.rcs.revma.com/51qe53rv0y3vv.m4a
+#EXTINF:-1 tvg-logo="https://manyfm.com/images/i137564.png" tvg-country="MY" tvg-language="Malay" group-title="English",AFO Radio English
+https://stream.rcs.revma.com/8150ezy4bshvv
+#EXTINF:-1 tvg-logo="https://manyfm.com/images/i137564.png" tvg-country="MY" tvg-language="Malay" group-title="English",AFO Radio English
+https://stream.rcs.revma.com/8150ezy4bshvv/hls.m3u8
+#EXTINF:-1 tvg-logo="https://assets.astroaudio.com.my/brands_syok/media/uploads/logo/2026-01/mix_square_updated_v2.png" tvg-country="MY" tvg-language="Malay" group-title="English",Mix
+https://stream.rcs.revma.com/v5pq3htbv4uvv/hls.m3u8
+#EXTINF:-1 tvg-logo="https://radio.rtm.gov.my/storage/stations/1777510178-gemini-generated-image-q37oskq37oskq37o.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Radio Klasik
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIKAAC_SC
+#EXTINF:-1 tvg-logo="https://radio.rtm.gov.my/storage/stations/1777510178-gemini-generated-image-q37oskq37oskq37o.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Radio Klasik
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3
+#EXTINF:-1 tvg-logo="https://radio.rtm.gov.my/storage/stations/1777510178-gemini-generated-image-q37oskq37oskq37o.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Radio Klasik
+http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/e/e7/TraXX_FM.png/250px-TraXX_FM.png" tvg-country="MY" tvg-language="Malay" group-title="English",Traxx FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/TRAXX_FMAAC_SC
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/BFM_89.9_logo.svg/960px-BFM_89.9_logo.svg.png" tvg-country="MY" tvg-language="Malay" group-title="English",BFM 89.9
+https://22253.live.streamtheworld.com/BFM_SC
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a9/IKIMfm_logo.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",IKIMfm
+https://stream.rcs.revma.com/kz3pdu9wz2nwv/hls.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Kool_FM_%28NEW_2025%29.svg/960px-Kool_FM_%28NEW_2025%29.svg.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Kool FM
+https://stream.rcs.revma.com/3930238mtd3vv/hls.m3u8
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Sabah V FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SABAH_VFMAAC.aac
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Sandakan FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SANDAKAN_FMAAC.aac
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Tawau FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/TAWAU_FM.mp3
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Labuan FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/LABUAN_FMAAC_SC
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Kupi-Kupi FM
+https://stream.rcs.revma.com/axht8yawe1bwv
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Kupi-Kupi FM
+https://stream.rcs.revma.com/axht8yawe1bwv/hls.m3u8
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Sarawak FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SARAWAK_FMAAC.aac
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Sibu FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SIBU_FM_SC
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Sibu FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SIBU_FMAAC_SC
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Miri FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIRI_FMAAC_SC
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Bintulu FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/BINTULU_FMAAC.m3u8
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Sri Aman FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SRIAMAN_FMAAC_SC
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",KL FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/KL_FMAAC_SC
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Selangor FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SELANGOR_FMAAC_SC
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Perak FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/PERAK_FMAAC.aac
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Kedah FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/KEDAH_FMAAC_SC
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Perlis FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/PERLIS_FMAAC_SC
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Mutiara FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/MUTIARA_FMAAC.aac
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Melaka FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/MELAKA_FMAAC_SC
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Negeri FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/NEGERI_FM.mp3
+#EXTINF:-1 tvg-logo="https://radio.rtm.gov.my/storage/stations/1777446994-gemini-generated-image-432m3j432m3j432m.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Johor FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/JOHOR_FMAAC.aac
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Pahang FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/PAHANG_FMAAC.aac
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Molek FM
+https://stream.rcs.revma.com/z56xa78mtd3vv/hls.m3u8
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Manis FM
+https://stream.rcs.revma.com/nzgauqq1v7zuv
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Manis FM
+https://stream.rcs.revma.com/nzgauqq1v7zuv/hls.m3u8
+#EXTINF:-1 tvg-logo="https://bestfm.com.my/wp-content/uploads/2026/01/BESTFM-Logo-Final-01.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Best FM
+https://stream.rcs.revma.com/h34x4kgg9hhvv
+#EXTINF:-1 tvg-logo="https://bestfm.com.my/wp-content/uploads/2026/01/BESTFM-Logo-Final-01.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",Best FM
+https://stream.rcs.revma.com/h34x4kgg9hhvv/hls.m3u8
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="English",Gold FM
+https://stream.rcs.revma.com/fxq2n9tbv4uvv
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="English",Gold FM
+https://stream.rcs.revma.com/fxq2n9tbv4uvv/hls.m3u8
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="English",SYOK Classic Rock
+https://stream.rcs.revma.com/fk3507vbv4uvv/hls.m3u8
+#EXTINF:-1 tvg-logo="https://assets.astroaudio.com.my/brands_syok/media/uploads/logo/2026-03/THR-GEGAR%20%281%29.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",THR Gegar
+https://stream.rcs.revma.com/cn0zcqsbv4uvv
+#EXTINF:-1 tvg-logo="https://assets.astroaudio.com.my/brands_syok/media/uploads/logo/2026-03/THR-GEGAR%20%281%29.png" tvg-country="MY" tvg-language="Malay" group-title="Malay",THR Gegar
+https://stream.rcs.revma.com/cn0zcqsbv4uvv/hls.m3u8
+#EXTINF:-1 tvg-logo="https://rakita.my/wp-content/uploads/2026/07/cropped-favicon-l.webp" tvg-country="MY" tvg-language="Malay" group-title="Malay",Rakita
+https://playerservices.streamtheworld.com/api/livestream-redirect/RAKITA.mp3
+#EXTINF:-1 tvg-country="MY" tvg-language="Malay" group-title="Malay",Radio Muzik
+https://live.radiomuzik.com/muzikfm-audio-hls.m3u8

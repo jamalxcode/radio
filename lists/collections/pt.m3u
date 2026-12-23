@@ -1,0 +1,171 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RTP Antena 1
+https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena2.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RTP Antena 2
+https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena3.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RTP Antena 3
+https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Antena1-Açores.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",RTP Antena 1 Açores
+https://streaming-live.rtp.pt/liveradio/antena1acores80a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Antena1-Madeira.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",RTP Antena 1 Madeira
+https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Antena3-Madeira.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",RTP Antena 3 Madeira
+https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP-Mundo.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RTP Mundo
+https://streaming-live.rtp.pt/liveradio/rdpint80a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP-África.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RTP África
+https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1vida.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RTP Vida
+https://streaming-live.rtp.pt/liveradio/vida80a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/radiolusitania.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RTP Lusitânia
+https://streaming-live.rtp.pt/liveradio/lusitania80a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1fado.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RTP Fado
+https://streaming-live.rtp.pt/liveradio/antena1fado80a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena2jazzin.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RTP Jazzin'
+https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena2opera.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RTP Ópera
+https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/radioamalialogo.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Amália
+http://link.radios.pt/amalia?1487014253471.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_Radio_Cidade_FM_256x256.avif" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Cidade FM
+https://stream-hls.bauermedia.pt/cidade.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_Radio_Cidade_Hip_Hop_256x256.avif" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Cidade Hip Hop
+https://stream-hls.bauermedia.pt/cidhiphop.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_Radio_Cidade_Latina_256x256.avif" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Cidade Latina
+https://stream-hls.bauermedia.pt/cidlatina.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_big.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Comercial
+https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/q6clfyhqvcg5.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Comercial Rock
+https://stream-hls.rayo.pt/rcrock.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ybykwjqku6rh.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Comercial Dance
+https://stream-hls.bauermedia.pt/rcdance.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/noCover.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Comercial By Night
+https://stream-hls.bauermedia.pt/rcsoft.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/noCover.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Comercial One Hit Wonders
+https://stream-hls.bauermedia.pt/rchit.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Comercial-Kids.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Comercial Kids
+https://stream-hls.bauermedia.pt/rckids.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/wr-portugal.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Comercial Portugal
+https://stream-hls.bauermedia.pt/rctuga.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/wr-brasil.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Comercial Brasil
+https://stream-hls.bauermedia.pt/rcbrasil.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/wr-90.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Comercial 90s
+https://stream-hls.bauermedia.pt/rcbest90.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/wr-2000s.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Comercial 2000s
+https://stream-hls.bauermedia.pt/rcbest2000.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logod.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio M80
+https://stream-hls.bauermedia.pt/m80.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_megafm_new.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Mega Hits
+https://29023.live.streamtheworld.com/MEGA_HITS_SC
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logod.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio MEO Music
+http://centova.radios.pt:8495/;listen.pls
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/nostalgia-fm-es.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Nostalgia FM 🇪🇸
+https://azura.abcorp.es:8040/live
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Nova Era
+http://centova.radios.pt:9478
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/cropped-favicon-180x180.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Nova 98.9 FM - Porto
+http://centova.radio.com.pt:9528
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/apple-touch-icon.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Observador
+https://playerservices.streamtheworld.com/api/livestream-redirect/OBSERVADOR_ADP.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logod.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Orbital
+https://ec2.yesstreaming.net:3025/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/s83943q.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Oxigénio
+https://proic1.evspt.com/oxigenio_aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logod.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Radar
+https://proic1.evspt.com/radar_aac
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/s25179d.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Renascença
+https://25643.live.streamtheworld.com/RADIO_RENASCENCAAAC
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/s18720d.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RFM
+https://21313.live.streamtheworld.com/RFMAAC
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/oitentas.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RFM Oitentas
+https://22533.live.streamtheworld.com/GR80SRFMAAC
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/radio-fm-on-the-rock.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RFM On The Rock
+https://20863.live.streamtheworld.com/RFMONTHEROCKAAC
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ggsggrtqba2b.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RFM Dancefloor
+https://21273.live.streamtheworld.com/DANCEONTHEFLOORAAC
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/c4XS6cBFdq.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RFM Oceano Pacífico
+https://25533.live.streamtheworld.com/OCEANPACIFICAAC
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logod.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio SBSR
+https://centova.radios.pt/proxy/435?mp=/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo-smooth-fm_0.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Smooth FM
+https://stream-hls.bauermedia.pt/smooth.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/superfmlogo.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Super FM
+https://play.radioregional.pt:8210/stream/2/;/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo-tsf.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio TSF
+http://tsfdirecto.tsf.pt/tsfdirecto.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo-BATIDAFM-white.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",batida.fm
+https://stream-hls.bauermedia.pt/batidafm.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo2.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Miúdos
+https://s5.radio.co/s9c516a065/listen
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_RadioZigZag.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio RTP Zig Zag
+https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/radio-quinta-do-conde.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Quinta do Conde
+https://sp0.redeaudio.com/8100/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/5f68f7d3962619.43822648.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Clube de Lamego
+https://stream.zeno.fm/9prct7k8h0hvv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Radio-Cascais.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Cascais
+https://play.radioregional.pt:8220/stream/2/;/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Castelo Branco
+http://centova.radio.com.pt:9462
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_radioclubepenafiel.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Clube Penafiel
+http://centova.radios.pt:9476
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/JM_logo-01.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",JM Madeira
+http://194.38.136.130:8000/?type=http
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/hiper_logo_red.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Hiper FM
+http://85.25.73.243:10460/;stream/1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Radio_Hertz.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Hertz
+http://213.136.92.8:8030/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Linear
+https://nl.digitalrm.pt:8184/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Marcoense FM
+http://137.74.160.250:8000/;stream/1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/1727175050_53334890f450a92b45ef.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Monsanto
+https://s9.yesstreaming.net:9029/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/radio-montemuro.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Montemuro
+https://shoutcast.htt.pt:8060/radio.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Radio-NoAr_156.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio NoAr
+https://radios3.justweb.pt:8026/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Nove3Cinco-Menu-Logo.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Nove3Cinco
+http://centova.radios.pt:9522
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/radioportalegre.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Portalegre
+http://centova.radios.pt:9492/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/oie_dUXe4SR8xHI0.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Portuense
+https://sp0.redeaudio.com:10905/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/0vmzhdz.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Regional
+http://streaming.radioregional.pt:8002
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/0vmzhdz.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Regional [Alternativa]
+http://streaming.radioregional.pt:8000
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/tKrKYOR.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Regional Rock
+http://streaming.radioregional.pt:8046
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/hUrEKgu.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Regional Dance & DJS
+http://streaming.radioregional.pt:8064
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/aPZ5joL.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Regional Love Songs
+http://streaming.radioregional.pt:8058
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/1zntJ9S.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Regional Oldies
+http://streaming.radioregional.pt:8052
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/x48qEMX.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Regional Portuguesa
+http://streaming.radioregional.pt:8040
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo-radio1.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Regional Arouca
+http://centova.radio.com.pt:8485/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Sines
+https://sp0.redeaudio.com/9580/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/fama.radio.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Fama Rádio
+https://eu10.fastcast4u.com/famaradio
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logotipoterranova.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Terra Nova
+http://centova.radios.pt:9404/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Logo-RUC-2020_assinaturas_Prancheta-1-copia.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Universitária de Coimbra
+https://stream.ruc.pt/high
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/s3095d.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Universitária do Minho
+https://centova.radio.com.pt/proxy/558
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_rvm-01.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Vale do Minho
+http://centova.radio.com.pt:9434
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/img_6a48101830d423.07827183.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",RFPtv - Rádio só Folclore de Portugal tv
+https://sonic.servsonic.com:8012/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/radio-quantica.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Rádio Quântica
+https://libretime.radioquantica.com/main.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/avfm-logo-horizontal.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",AVFM
+https://uk2.streamingpulse.com/ssl/radioavfm
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logod.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Venice Classic Radio - Auditorium
+https://uk2.streamingpulse.com/ssl/vcr1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logod.png" tvg-country="PT" tvg-language="Portuguese" group-title="Rádios",Venice Classic Radio - Live
+https://uk2.streamingpulse.com/ssl/vcr2

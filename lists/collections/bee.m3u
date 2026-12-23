@@ -1,0 +1,821 @@
+#EXTM3U
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Nagercoil
+https://radio.wavespb.com/live/10c64309264eb009/10c64309264eb009.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Nagercoil
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio129/chunklist.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Coimbatore
+https://radio.wavespb.com/live/a6eec8ec7d6ee49d/a6eec8ec7d6ee49d.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Madurai
+https://radio.wavespb.com/live/5c28fdbb318c1f13/5c28fdbb318c1f13.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Tiruchirappalli
+https://radio.wavespb.com/live/bd8f073da8cde368/bd8f073da8cde368.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Tirunelveli
+https://radio.wavespb.com/live/ee7f2a29ab3b6bf9/ee7f2a29ab3b6bf9.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Kodaikanal
+https://radio.wavespb.com/live/eef8fc0421c2cc48/eef8fc0421c2cc48.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Ooty
+https://radio.wavespb.com/live/e2ac3971fdada7d1/e2ac3971fdada7d1.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Puducherry
+https://radio.wavespb.com/live/6b93ba50696fddcd/6b93ba50696fddcd.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Karaikal
+https://radio.wavespb.com/live/51065e9e2f00e83e/51065e9e2f00e83e.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Kochi
+https://radio.wavespb.com/live/70400e7510e87cdf/70400e7510e87cdf.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Kozhikode
+https://radio.wavespb.com/live/8321393de70015fc/8321393de70015fc.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Thrissur
+https://radio.wavespb.com/live/f70fdeca437dc326/f70fdeca437dc326.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Kannur
+https://radio.wavespb.com/live/b82c91a395fc4a7d/b82c91a395fc4a7d.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Devikulam
+https://radio.wavespb.com/live/e97acc829da9bf2a/e97acc829da9bf2a.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Tamil Nadu
+https://radio.wavespb.com/live/d533f2af4f49bd6f/d533f2af4f49bd6f.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Music",Vividh Bharati
+https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Classical",Akashvani Raagam
+https://d3r9rhourdc02u.cloudfront.net/assets/radio/airbang04/air036_Auto.m3u8
+#EXTINF:-1 tvg-country="LK" group-title="Music",Sooriyan FM Sri Lanka
+https://radio.lotustechnologieslk.net:8006/
+#EXTINF:-1 tvg-country="LK" group-title="Music",Sooriyan FM Sri Lanka
+https://radio.lotustechnologieslk.net:2020/stream/sooriyanfmgarden
+#EXTINF:-1 tvg-country="LK" group-title="Music",Vasantham FM Sri Lanka
+https://cp12.serverse.com/proxy/vasanthamfm?mp=/stream
+#EXTINF:-1 tvg-country="LK" group-title="Music",Shakthi FM Sri Lanka
+https://mbc.thestreamtech.com:8086/stream
+#EXTINF:-1 tvg-country="LK" group-title="Music",Shakthi FM Sri Lanka
+https://mbc.thestreamtech.com:8086/index.html
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani FM Rainbow Chennai
+https://radio.wavespb.com/live/b20ff2fc0bb34b3d/b20ff2fc0bb34b3d.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Luminous Radio Tamil
+https://patmos.cdnstream.com/proxy/luminousradiotamil/?mp=/stream
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani FM Gold Chennai
+https://radio.wavespb.com/live/84ad819b3f45dc08/84ad819b3f45dc08.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Vividh Bharati Tamil Chennai
+https://radio.wavespb.com/live/f893db91dedcb4ab/f893db91dedcb4ab.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",ISKCON Nagercoil / Vaani Seva
+https://iskconnagercoil.com/webdio
+#EXTINF:-1 tvg-country="GB" group-title="Music",IBC Tamil Radio
+https://hls.cloudrad.io/32dced12/stream.m3u8
+#EXTINF:-1 tvg-country="US" group-title="Music",Beats Radio Tamil
+https://www.beats-radio.com/stream/beats-radio-tamil
+#EXTINF:-1 tvg-country="US" group-title="Music",American Tamil Radio
+https://cp11.serverse.com/proxy/hgsmgluv/stream
+#EXTINF:-1 tvg-country="SG" group-title="Music",OLI 968
+https://playerservices.streamtheworld.com/api/livestream-redirect/OLI968FMAAC.aac
+#EXTINF:-1 tvg-country="AE" group-title="Music",89.4 Tamil FM
+https://centova.aarenworld.com/proxy/894tamilfm/stream
+#EXTINF:-1 tvg-country="MY" group-title="Music",MINNALfm
+https://playerservices.streamtheworld.com/api/livestream-redirect/MINNAL_FMAAC.m3u8
+#EXTINF:-1 tvg-country="CH" group-title="Music",Thaalam Radio Switzerland
+https://thaalamradio.out.airtime.pro/thaalamradio_b
+#EXTINF:-1 tvg-country="CH" group-title="Music",Akkini FM
+https://akkinifm-unicast2u.radioca.st/stream
+#EXTINF:-1 tvg-country="DE" group-title="Music",European Tamil Radio
+https://live.etr.audio/listen/stream/s1
+#EXTINF:-1 tvg-country="NO" group-title="News",Tamil Murasam Norway
+https://tamilmurasam.radioca.st/stream
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Shiva Tattvam
+https://radio.shaivam.org/listen/shiva-tattvam/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Thiruneriya Thamizhosai
+https://radio.shaivam.org/listen/thiruneriya-thamizhosai/radio.mp3
+#EXTINF:-1 tvg-country="LK" group-title="Music",Star FM Sri Lanka
+https://stream.starfm.lk:12025/stream
+#EXTINF:-1 tvg-country="CA" group-title="Music",Boom Tamil
+https://streaming.boomtamil.com/toronto
+#EXTINF:-1 tvg-country="IN" group-title="Music",Tamil Panpalai
+https://tamilpanpalai.radioca.st/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Aural Radio Kerala
+https://live.auralradiokerala.in/auralradio/mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",AR Radio Kerala
+https://eu8.fastcast4u.com/proxy/arradio/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Hello FM Chennai
+https://listen.openstream.co/4428/audio
+#EXTINF:-1 tvg-country="IN" group-title="Music",Hello FM Chennai
+https://radios.crabdance.com:8002/3
+#EXTINF:-1 tvg-country="CA" group-title="Music",EAST FM 102.7
+https://centova.radioservers.biz/proxy/eastfmc1/stream
+#EXTINF:-1 tvg-country="CH" group-title="Music",Swiss Tamil Radio
+https://usa20.fastcast4u.com/swiss
+#EXTINF:-1 tvg-country="ZA" group-title="Music",Lotus FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOTUSFMAAC.aac
+#EXTINF:-1 tvg-country="DE" group-title="Music",Vaagai Tamil FM
+https://vtfm2020-vtfm.radioca.st/stream
+#EXTINF:-1 tvg-country="CA" group-title="Music",A9 Radio
+https://a9radio1-a9media.radioca.st/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Amudham FM
+https://listen.openstream.co/6789/audio
+#EXTINF:-1 tvg-country="MU" group-title="Music",mauRadio
+https://radio.mauradio.com/listen/mauradio_/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Theophony Tamil Christian Radio
+https://stream.theophony.com/hls/theophony_tamil_radio/live.m3u8
+#EXTINF:-1 tvg-country="MY" group-title="Music",JEIFM
+https://usa3.fastcast4u.com/proxy/jeifm?mp=/1
+#EXTINF:-1 tvg-country="CA" group-title="Devotional",Amen FM
+https://ice7.securenetsystems.net/AMENFM
+#EXTINF:-1 tvg-country="BH" group-title="Music",Live FM 107.2
+https://stream.aiir.com/dbv0rxpwp6ytv
+#EXTINF:-1 tvg-country="KW" group-title="Devotional",Quran in Tamil
+https://serverkw.quran-uni.com:8008/;*.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Sweety FM Tamil
+https://centova71.instainternet.com/proxy/sweetyfm/stream
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Hand of Jesus Tamil
+https://cast4.my-control-panel.com/proxy/hojtamil/stream
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Vaanmalar FM
+https://cast4.my-control-panel.com/proxy/vaanmalar2/stream
+#EXTINF:-1 tvg-country="QA" group-title="Music",Radio Suno Tamil
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_SUNO_TAMIL_S01AAC.aac
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Tamil Christian Radio
+https://centova71.instainternet.com/proxy/tamilchristianradio?mp=/stream
+#EXTINF:-1 tvg-country="CA" group-title="Devotional",Good News FM Tamil
+https://radio.christvisionmedia.com/proxy/tamil/stream
+#EXTINF:-1 tvg-country="AU" group-title="Community",3ZZZ 92.3FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/3ZZZAAC.aac?dist=3zzzwebsite
+#EXTINF:-1 tvg-country="AU" group-title="Community",Radio 4EB 98.1 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/4EB.mp3?dist=4ebwebsite
+#EXTINF:-1 tvg-country="AU" group-title="Community",Radio 4EB Global
+https://playerservices.streamtheworld.com/api/livestream-redirect/4EB_GLOBAL.mp3
+#EXTINF:-1 tvg-country="AU" group-title="Community",5EBI 103.1 FM
+https://icecast1.myradio.click/cast2_64k.aacp
+#EXTINF:-1 tvg-country="FR" group-title="Music",Namathu FM France
+https://s3.voscast.com:10527/stream
+#EXTINF:-1 tvg-country="IE" group-title="Music",Otran Vaanoli
+https://cast.iplayradio.net/listen/otranvaanoli/stream
+#EXTINF:-1 tvg-country="NO" group-title="Devotional",Thuthi FM
+https://streams.radio.co/s790fe269d/listen
+#EXTINF:-1 tvg-country="MU" group-title="Music",Radio Plus Indiz
+https://streamer.radio.co/sed5c5a375/listen
+#EXTINF:-1 tvg-country="CA" group-title="Music",Time FM Toronto
+https://neramfm.com:8000/stream
+#EXTINF:-1 tvg-country="AU" group-title="Music",Inbathamil Oli
+https://usa7.fastcast4u.com/proxy/ozmediae?mp=/1
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Mirchi Chennai
+https://radios.crabdance.com:8002/1
+#EXTINF:-1 tvg-country="IN" group-title="Music",Suryan FM Chennai
+https://tamil.crabdance.com:8002/2
+#EXTINF:-1 tvg-country="IN" group-title="Music",Suryan FM Chennai
+https://radios.crabdance.com:8002/2
+#EXTINF:-1 tvg-country="IN" group-title="Music",BIG FM Chennai
+https://radios.crabdance.com:8002/4
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio City Chennai
+https://radios.crabdance.com:8002/5
+#EXTINF:-1 tvg-country="IN" group-title="Music",Pollachi FM
+https://themelo.in/stream/502
+#EXTINF:-1 tvg-country="IN" group-title="Music",Inbam FM
+https://stream.radio.co/sf55ced545/listen
+#EXTINF:-1 tvg-country="IN" group-title="Music",Kodai City FM
+https://listen.openstream.co/6812/audio
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Beat Love
+https://listen.openstream.co/5770/audio
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Beat Extra
+https://listen.openstream.co/4172/audio
+#EXTINF:-1 tvg-country="IN" group-title="Music",Akashvani Dharmapuri
+https://radio.wavespb.com/live/36378083c1be092b/36378083c1be092b.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Music",Vaanam FM HD
+https://fra-ranger01.dedicateware.com:8008/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",80s Tamil Hits
+https://stream.zeno.fm/48w230kx8vzuv.aac
+#EXTINF:-1 tvg-country="CA" group-title="Music",AMR Radio
+https://radio.amrlive.ca/listen/tamilfm/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",Thaalam FM India
+https://themelo.in/stream/471
+#EXTINF:-1 tvg-country="LK" group-title="Music",SLBC Tamil National Service FM
+https://node-13.zeno.fm/xekhrn4zetzuv
+#EXTINF:-1 tvg-country="LK" group-title="Music",Ilangai Vaanoli
+https://ilangaivaanoli1.out.airtime.pro/ilangaivaanoli1_a
+#EXTINF:-1 tvg-country="IN" group-title="Music",Ilaiyaraaja Radio
+https://stream.zenolive.com/pwm9y3eud5zuv.aac
+#EXTINF:-1 tvg-country="IN" group-title="Music",Kumbakonam City FM
+https://stream.zeno.fm/hrao59mmrtiuv
+#EXTINF:-1 tvg-country="LK" group-title="Music",ADA Ceylon FM
+https://stream.zeno.fm/c32gn1eas2zuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Vellore City FM
+https://stream.zeno.fm/g2ehl29dhriuv
+#EXTINF:-1 tvg-country="MY" group-title="Music",RAAGA Malaysia
+https://listen.openstream.co/7044/audio
+#EXTINF:-1 tvg-country="IN" group-title="Talk",Divyavani Sanskrit Radio
+https://divyavani.radioca.st/stream
+#EXTINF:-1 tvg-country="IN" group-title="Talk",Radio Sanskrit Bharati
+https://stream.zeno.fm/c0adewsyw8quv
+#EXTINF:-1 tvg-country="DE" group-title="Music",Radio Paloma
+https://pool.radiopaloma.de/RADIOPALOMA.mp3
+#EXTINF:-1 tvg-country="NO" group-title="Music",Radio Norge
+https://live-bauerno.sharp-stream.com/radionorge_no_mp3
+#EXTINF:-1 tvg-country="IE" group-title="Music",RealRadio Ireland
+https://stream.zeno.fm/6g19fr9psnhvv
+#EXTINF:-1 tvg-country="FI" group-title="Music",Nostalgia Finland
+https://stream.bauermedia.fi/nostalgia/nostalgia_128.mp3
+#EXTINF:-1 tvg-country="FI" group-title="Music",SuomiPop
+https://digitacdn.akamaized.net/hls/live/629243/radiosuomipop/master.m3u8
+#EXTINF:-1 tvg-country="LT" group-title="Music",Radio-R Lithuania
+https://stream1.rusradio.lt/rrb128.mp3
+#EXTINF:-1 tvg-country="LT" group-title="General",Znad Wilii
+https://plays.zw.lt/zw128
+#EXTINF:-1 tvg-country="DK" group-title="Music",Pop FM Denmark
+https://live-bauerdk.sharp-stream.com/popfm128.mp3
+#EXTINF:-1 tvg-country="DK" group-title="Music",MyRock Denmark
+https://live-bauerdk.sharp-stream.com/myrock.mp3
+#EXTINF:-1 tvg-country="NL" group-title="Music",Radio Stad Den Haag
+https://stream.radiostaddenhaag.com/stream/1/
+#EXTINF:-1 tvg-country="NL" group-title="Music",SLAM! Netherlands
+https://25233.live.streamtheworld.com/SLAM_MP3_SC
+#EXTINF:-1 tvg-country="IT" group-title="Music",Radio Kiss Kiss Italia
+https://ice06.fluidstream.net/KKItalia.aac
+#EXTINF:-1 tvg-country="MX" group-title="Music",Exa FM Mexico
+https://27033.live.streamtheworld.com/XHEXA_SC
+#EXTINF:-1 tvg-country="SE" group-title="Talk",Sveriges Radio P1
+https://http-live.sr.se/p1-mp3-192
+#EXTINF:-1 tvg-country="SE" group-title="Music",Pirate Rock Sweden
+https://stream.piraterock.se:8100/webradio
+#EXTINF:-1 tvg-country="PL" group-title="Music",Radio dla Dorosłych
+https://s3.slotex.pl:7586/stream
+#EXTINF:-1 tvg-country="HR" group-title="Music",Radio Max Croatia
+https://azuracast.novi-net.net/radio/8010/radiomax.aac
+#EXTINF:-1 tvg-country="EG" group-title="Music",Nagham FM Egypt
+https://ahmsamir.radioca.st/stream
+#EXTINF:-1 tvg-country="UA" group-title="Music",Radio ROKS Ukraine
+https://online.radioroks.ua/RadioROKS
+#EXTINF:-1 tvg-country="UA" group-title="Music",Radio NRJ Ukraine
+https://cast.radiogroup.com.ua/nrj
+#EXTINF:-1 tvg-country="JM" group-title="General",Radio Jamaica
+https://stream.zeno.fm/ebqnzkvyv9duv
+#EXTINF:-1 tvg-country="PA" group-title="General",Telemetro Radio Panama
+https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/5eed1f402a71ff071938abc2
+#EXTINF:-1 tvg-country="BR" group-title="Music",77H FM Guarujá SP
+https://stream.zeno.fm/wc7imbfxq9cvv
+#EXTINF:-1 tvg-country="FR" group-title="Music",Jazz Radio Blues France
+https://jazzblues.ice.infomaniak.ch/jazzblues-high.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Mahakatha Radio
+https://mahakatharadio.com/api/station/live.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Shaiva Lahari
+https://radio.shaivam.org/listen/shaiva-lahari/radio.mp3
+#EXTINF:-1 tvg-country="US" group-title="Music",KEXP 90.3 FM
+https://kexp.streamguys1.com/kexp160.aac
+#EXTINF:-1 tvg-country="US" group-title="News",WNYC 93.9 FM
+https://fm939.wnyc.org/wnycfm
+#EXTINF:-1 tvg-country="US" group-title="Classical",WQXR 105.9 FM
+https://stream.wqxr.org/wqxr
+#EXTINF:-1 tvg-country="AE" group-title="Artist-Hits",Exclusively Backstreet Boys
+https://streaming.exclusive.radio/er-app/backstreetboys/icecast.audio
+#EXTINF:-1 tvg-country="AE" group-title="Artist-Hits",Exclusively Taylor Swift
+https://streaming.exclusive.radio/er-app/taylorswift/icecast.audio
+#EXTINF:-1 tvg-country="IN" group-title="Music",Hello Telugu
+https://listen.radioking.com/radio/503281/stream/560701
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Malayalam
+https://radiomalayalamfm.com/radio/8000/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",Bol Punjabi Radio
+https://bolpunjabi-ekamsoftware.radioca.st//stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Mast Marathi
+https://stream.zeno.fm/8fqvoovoiwtuv
+#EXTINF:-1 tvg-country="AE" group-title="Music",Free FM — UAE Sinhala Radio
+https://stream.zeno.fm/n7u7aog5og6vv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio AMR Kannada
+https://stream.zenolive.com/7g8axtgtsg0uv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Kannada Hits
+https://stream.zeno.fm/68snnbug8rhvv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Hindi Gold Radio
+https://azuracast.vibesounds.in:8010/radio.mp3
+#EXTINF:-1 tvg-country="AE" group-title="Music",Radio Mirchi Dubai (directory listing)
+https://eu8.fastcast4u.com/proxy/clyedupq/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Quarantine Kolkata
+https://stream.zeno.fm/krk4kw830tzuv
+#EXTINF:-1 tvg-country="DE" group-title="Artist-Hits",80s80s Michael Jackson
+https://streams.80s80s.de/mj/mp3-128/streams.80s80s.de/
+#EXTINF:-1 tvg-country="AE" group-title="Artist-Hits",Exclusively Michael Jackson
+https://streaming.exclusive.radio/er-app/michaeljackson/icecast.audio
+#EXTINF:-1 tvg-country="AE" group-title="Artist-Hits",Exclusively Justin Bieber
+https://streaming.exclusive.radio/er-app/justinbieber/icecast.audio
+#EXTINF:-1 tvg-country="AE" group-title="Artist-Hits",Exclusively Shakira
+https://streaming.exclusive.radio/er-app/shakira/icecast.audio
+#EXTINF:-1 tvg-country="AE" group-title="Artist-Hits",Exclusively One Direction
+https://streaming.exclusive.radio/er-app/onedirection/icecast.audio
+#EXTINF:-1 tvg-country="AE" group-title="Artist-Hits",Exclusively Adele
+https://streaming.exclusive.radio/er-app/adele/icecast.audio
+#EXTINF:-1 tvg-country="AE" group-title="Artist-Hits",Exclusively Ed Sheeran
+https://streaming.exclusive.radio/er-app/edsheeran/icecast.audio
+#EXTINF:-1 tvg-country="AE" group-title="Artist-Hits",Exclusively Queen
+https://streaming.exclusive.radio/er-app/queen/icecast.audio
+#EXTINF:-1 tvg-country="AE" group-title="Artist-Hits",Exclusively Westlife
+https://streaming.exclusive.radio/er-app/westlife/icecast.audio
+#EXTINF:-1 tvg-country="DE" group-title="Music",Thenral World Radio
+https://thenralw.radioca.st/LiveStream
+#EXTINF:-1 tvg-country="CA" group-title="Music",Agaram Tamil Radio
+https://stream.zeno.fm/ynuoddjfosluv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Clubhouse Tamil 90s & 2K Vibes
+https://liveradio.swaggerbeat.com:8100/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Jipmer Radio
+https://d1d1ao70vmf9ux.cloudfront.net/jipmer.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Music",Kodai Aruvi FM
+https://cast6.asurahosting.com/proxy/kodaiaruvifm/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Saamanthi FM
+https://cast6.asurahosting.com/proxy/saamanthifm/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Tamil Mellisai FM
+https://stream.zeno.fm/e9hsbbbey4zuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Madhuram Radio
+https://cast6.asurahosting.com/proxy/madhuramradio/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Tuticorin Radio
+https://cast6.asurahosting.com/proxy/tuticorinradio/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Dindigul Radio
+https://cast6.asurahosting.com/proxy/dglradio/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Vaalai FM
+https://cast6.asurahosting.com/proxy/vaalaifm/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Jayam FM 7.1
+https://jayamfm-prabak78.radioca.st/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Retro Tamil FM
+https://cast6.asurahosting.com/proxy/retrotamil/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Oli Saaral FM
+https://cast6.asurahosting.com/proxy/olisaaral/stream
+#EXTINF:-1 tvg-country="FR" group-title="Music",TRT Tamil Oli
+https://radio13.pro-fhi.net:19236/stream.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",Pasumai FM 90.4
+https://cast6.asurahosting.com/proxy/pasumaifm/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Tiruvannamalai City FM
+https://cast6.asurahosting.com/proxy/tirucityfm/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Rockfort Radio
+https://cast6.asurahosting.com/proxy/rockfortradio/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",I Tamil Media FM
+https://streams.radio.co/s937ac5492/listen
+#EXTINF:-1 tvg-country="IN" group-title="Music",Covai City FM
+https://cast6.asurahosting.com/proxy/ccfm/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",SS Tamil Radio
+https://cast6.asurahosting.com/proxy/sstamilradio/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Rj Tamil FM
+https://cast6.asurahosting.com/proxy/rjtamil/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",100% Love Radio
+https://stream.zeno.fm/48kgynhuutzuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",100% New Songs
+https://stream.zeno.fm/8hx0ftvm0wzuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",100% Sad Songs
+https://stream.zeno.fm/ven997gqvtzuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Tamil Ragam
+https://cast4.asurahosting.com/proxy/neville/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",AirTamil 90s
+https://stream.zeno.fm/06ar0cnafwzuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Captain FM
+https://stream.zeno.fm/ae0r72huttzuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Kaadhal FM
+https://stream.zeno.fm/sc3uzmkd0xhvv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Love Songs Tamil
+https://stream.zeno.fm/027dtnhuutzuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Love bites Mohan songs
+https://stream.zeno.fm/uhgvxy3yr2nuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",LoveDa FM
+https://stream.zeno.fm/nmdrk7ah7yzuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Sad Songs FM
+https://stream.zeno.fm/xbmq57gqvtzuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Rocker Radio Tamil Gold 70s 90s
+https://stream.zenolive.com/sr40tbbq2nhvv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",MGR & Sivaji Radio
+https://stream.zeno.fm/pq4yq4qri9yvv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",SPB Online Radio
+https://stream-159.zeno.fm/9adkzdcqi4jvv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",Harris Jayaraj Radio
+https://stream-158.zeno.fm/0bhsthssutzuv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",KS Chitra Radio
+https://stream.zeno.fm/aad4e51qz7zuv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",Deva Radio
+https://stream.zeno.fm/ijpae65onobuv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",K. J. Yesudas Radio
+https://stream.zeno.fm/trtwuyqdmrgtv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",TMS Radio
+https://stream.zeno.fm/qvonezatdxytv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",S. Janaki Radio
+https://stream.zeno.fm/nnhhfe4bv1uuv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",Mano Radio
+https://stream.zeno.fm/maokuvdskhnuv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",SPB Old Hits
+https://stream.zeno.fm/lgukkevrihmvv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",IlayaRaja Voice
+https://stream.zeno.fm/qfd4vokvu3dvv
+#EXTINF:-1 tvg-country="IN" group-title="News",Top News Thamizh FM
+https://stream.zeno.fm/0z336oe9ivauv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",Santhosh Narayanan Radio
+https://stream.zeno.fm/wkqvzsg1238uv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",ARRahman Classic
+https://stream.zeno.fm/ttisib8fr6kuv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",Makkal Thilagam MGR
+https://stream.zeno.fm/qqeac1w55qzuv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",MS Viswanathan Hits
+https://stream.zeno.fm/mxihfpmksk8uv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",Simbu Hits
+https://stream.zeno.fm/01p3nvuq538uv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",Maestro Hits
+https://stream.zenolive.com/zngnvwy9bm8uv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",Yuvan Shankar Raja YSR
+https://stream.zeno.fm/bni50mpqxjeuv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",ARRahman Classic Hits
+https://stream.zeno.fm/j3cntml3iulvv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",Rajini Radio
+https://stream.zeno.fm/g20bs7hu0uhvv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",Na Muthukumar Hits
+https://stream-172.zeno.fm/v7d1g1hvfy8uv?
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",Imman Radio
+https://stream.zeno.fm/6apkrxlnxudtv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",Thaman Hits
+https://stream.zenolive.com/tqhegaztqfhvv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",JP Chandrababu Hits
+https://stream.zeno.fm/knuruqv62d0uv
+#EXTINF:-1 tvg-country="IN" group-title="Artist-Hits",Vijay FM Radio
+https://vijayfm-prabak78.radioca.st/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Isai Manam
+https://stream.zeno.fm/iqpqyzwsinxtv
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Tamil Kadavul Murugan
+https://cast6.asurahosting.com/proxy/tkmradio/stream
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Shaivam Radio
+https://samcloud.spacial.com/api/listen?sid=107848
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Ayngaran Radio
+https://cast6.asurahosting.com/proxy/ayngaranradio/stream
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Aadhi Sivan FM
+https://cast6.asurahosting.com/proxy/aadhisivam/stream
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Om Sakthi FM
+https://cast6.asurahosting.com/proxy/omsakthifm/stream
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",SS Devotional Radio
+https://cast6.asurahosting.com/proxy/ssdevotional/stream
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Guru Raghavendra Radio
+https://cast5.asurahosting.com/proxy/gururayar/stream
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Vishnu FM
+https://cast6.asurahosting.com/proxy/vishnufm/stream
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Saranam Ayyappa FM
+https://cast6.asurahosting.com/proxy/saranamayyappa/stream
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Sai Radio
+https://cast6.asurahosting.com/proxy/sairadio/stream
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Aanmeega Sudar
+https://stream.zeno.fm/ymkr7th4f2zuv
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Sivasubramaniyam Ayyappan FM
+https://stream.zeno.fm/zesshz81ry8uv
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Sree Kurumba FM
+https://stream.zeno.fm/b35ge5nuv7guv
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Dharisanam FM
+https://stream.zeno.fm/b741tfumhm8uv
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Singampunari FM
+https://stream.zeno.fm/imeknggtwattv
+#EXTINF:-1 tvg-country="LK" group-title="News",Yazh News
+https://stream.zeno.fm/zek2rcdrua0uv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Kalai FM
+https://stream.zeno.fm/2vghnwshsqzuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Kanal Music
+https://stream.zeno.fm/yy5bpv2vk2zuv
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Kandhakapookkal Radio
+https://stream.zenolive.com/050irbonp6auv
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Krishna FM
+https://stream.zeno.fm/gdpufetpuy8uv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Vividh Bharati Bengaluru
+https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio026/hlspbaudio026_Auto.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Bhakti Sangeet
+https://stream.zeno.fm/ut3kgm1vsa0uv
+#EXTINF:-1 tvg-country="IN" group-title="Music",AP9 FM
+https://stream.ap9fm.in/radio/8000/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",Air Telugu (Mintone)
+https://stream-151.zeno.fm/7kbt507d3qzuv
+#EXTINF:-1 tvg-country="IN" group-title="General",FM Rainbow Vijayawada
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio174/chunklist.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Retro Bollywood 90s
+https://stream-143.zeno.fm/fdgs82xkzhhvv
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Live Gurbani — Sri Darbar Sahib (SGPC)
+https://live.sgpc.net:8443/;stream.mp3
+#EXTINF:-1 tvg-country="LK" group-title="Music",Ran FM
+https://a3.asurahosting.com/listen/ranfm/radio.mp3
+#EXTINF:-1 tvg-country="LK" group-title="General",NETH FM
+https://cp11.serverse.com/proxy/nethfm/stream
+#EXTINF:-1 tvg-country="LK" group-title="Music",Siyatha FM
+https://srv01.onlineradio.voaplus.com/siyathafm
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Malayalam Bhakthi Radio
+https://stream.zeno.fm/08e1vkshcc9uv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Digital Malayali
+https://radio.digitalmalayali.in/listen/stream/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Choklate 104 FM
+https://stream.zeno.fm/cuxmkpgdceruv
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Dnyaneshwari Radio
+https://stream.zeno.fm/qvssvt2r8druv
+#EXTINF:-1 tvg-country="CA" group-title="Music",RED FM Calgary 106.7
+https://ice10.securenetsystems.net/CKYR
+#EXTINF:-1 tvg-country="QA" group-title="News",Al Jazeera English Audio
+https://live-hls-audio-web-aje.getaj.net/VOICE-AJE/index.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Agra
+https://d1cvqgmbcpg5yn.cloudfront.net/94e6de05aa9b04b0/94e6de05aa9b04b0.m3u8
+#EXTINF:-1 tvg-country="AE" group-title="Music",Kadak FM UAE
+https://admn-radio-cdn-lb.starzplayarabia.com/out/v1/admn_radio_enc/kadak/kadak_hls_nd/index_kadakfm_audio_enc_ara.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Jeypore
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio112/playlist.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Community",Radio Sugar 90.8 FM
+https://streamasiahlscdn.atc-labs.com/radiosugar.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Community",MGM Radio 90.8 FM
+https://dz1aqwz3bmbil.cloudfront.net/mgmradio.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Community",Radio Uday 89.6 FM
+https://streamasiahlscdn.atc-labs.com/radiouday.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Alappuzha FM
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio230/playlist.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Music",Akashvani Ananthapuri FM
+https://air.pc.cdn.bitgravity.com/air/live/pbaudio229/playlist.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Music",Akashvani Kozhikode Real FM
+https://d3hrxqn1tritdh.cloudfront.net/b69c296065db7627/b69c296065db7627.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Music",Akashvani FM Gold Kolkata
+https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio057/hlspbaudio057_Auto.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Community",Gitanjali Radio 90.4 FM
+https://streamasiahlscdn.atc-labs.com/gitanjaliradio.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="News",Akashvani World Service Bangla
+https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio137/hlspbaudio137_Auto.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Siliguri
+https://d3hrxqn1tritdh.cloudfront.net/165856ba98ca031a/165856ba98ca031a.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Community",Nityananda Janavani
+https://d1osc21vqenkv0.cloudfront.net/radiomant.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Bhuj
+https://d3hrxqn1tritdh.cloudfront.net/39f1810f00b8172a/39f1810f00b8172a.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="General",Akashvani Surat
+https://d1tmej9eu7kw5c.cloudfront.net/fc6ce69c53a3d739/fc6ce69c53a3d739.m3u8
+#EXTINF:-1 tvg-country="QA" group-title="Music",Suno Kannada
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_SUNO_MELODY_S06_SC
+#EXTINF:-1 tvg-country="IN" group-title="Music",Sakkath Radio Kannada
+https://stream.zeno.fm/3e6k4ryerd0uv.aac
+#EXTINF:-1 tvg-country="IN" group-title="Music",Namm Radio India
+https://stream.zeno.fm/6quh1pfnt1duv
+#EXTINF:-1 tvg-country="GB" group-title="Music",Namm Radio Europe
+https://stream.zeno.fm/zhfktkwb0ueuv
+#EXTINF:-1 tvg-country="QA" group-title="Music",Namm Radio Gulf
+https://stream.zeno.fm/s9vrrmuwm8quv
+#EXTINF:-1 tvg-country="US" group-title="Music",Namm Radio USA
+https://stream.zeno.fm/kc4wg3ent1duv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Vismaya Kerala Malayalam Radio
+https://stream.zeno.fm/euqwg5mdd8zuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Vilathikulam Thendral
+https://stream.zeno.fm/ubw5g9v6hrruv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Palakkad
+https://stream.zeno.fm/qgqrxfte41zuv
+#EXTINF:-1 tvg-country="GB" group-title="Music",Athavan Radio UK
+https://stream.zeno.fm/fnkd9mu6g18uv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Lata Mangeshkar Radio
+https://stream.zeno.fm/87xam8pf7tzuv
+#EXTINF:-1 tvg-country="US" group-title="Music",Tamil Top 40
+https://stream.zeno.fm/1hwkbanbz3stv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Paadu Nilavae Tamil Radio
+https://stream.zeno.fm/ra475wg8ma0uv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Harrish Jayaraj FM
+https://stream.zeno.fm/c6wdtuh1yyivv
+#EXTINF:-1 tvg-country="US" group-title="Music",Tamil Radio
+https://stream.zeno.fm/xrsym56130yvv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Voxa
+https://stream.zeno.fm/zrfx7zy2wwzuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Mazhai FM
+https://stream.zeno.fm/mecddtq0rzzuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",JNFM Tamil Classic
+https://stream.zeno.fm/fswmh6d7kfhvv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Air Tamil Live Music Radio
+https://stream.zeno.fm/g5m1en1u9vzuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Thiruvarur Radio (Timepass FM)
+https://stream.zeno.fm/t4c8kx2r54zuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Vilakku
+https://stream.zeno.fm/0wuv9kbazc9uv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Attur FM
+https://stream.zeno.fm/xcvftad5vsbvv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Vellur FM
+https://stream.zeno.fm/z394fckpzwzu
+#EXTINF:-1 tvg-country="IN" group-title="Music",Tamil A1 Radio
+https://stream.zeno.fm/dsvagw8dc8zuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Appuchi Radio
+https://stream.zeno.fm/rs12w2pdt7zuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",MALLU VIBES
+https://stream.zeno.fm/7z05xdu0etzuv
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Mugugan Songs FM
+https://stream.zeno.fm/6seaxxbyxmrvv
+#EXTINF:-1 tvg-country="IN" group-title="Music",DD RADIO
+https://stream.zeno.fm/ztkubnu4f41tv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Tamil Amudhu
+https://stream.zeno.fm/19arez84vwzuv
+#EXTINF:-1 tvg-country="LK" group-title="Music",Raja FM
+https://stream.zeno.fm/ute2b5hbrfvtv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Air Tamil 90S Songs
+https://stream.zeno.fm/mw96g2eafwzuv
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Aaruthal FM
+https://centova71.instainternet.com/proxy/aaruthalfm?mp=/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Gilli
+https://stream1.rcast.net/73058
+#EXTINF:-1 tvg-country="IN" group-title="Music",Tamil Sun FM
+https://usa2.fastcast4u.com/proxy/tamilsun?mp=/;
+#EXTINF:-1 tvg-country="IN" group-title="Music",Sahara FM
+https://server.unicast2u.com/radio/8030/stream
+#EXTINF:-1 tvg-country="US" group-title="Music",Muthamil FM 88.9 HD3
+https://ice66.securenetsystems.net/MUTHAMIL
+#EXTINF:-1 tvg-country="IN" group-title="Music",Vaigai FM
+https://vaigaifm.radioca.st/stream
+#EXTINF:-1 tvg-country="LK" group-title="Music",Capital FM
+https://api.tamilfmradios.com/?id=capitalfmlive
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Paramakurichi
+https://vpmurugun.radioca.st/autodj
+#EXTINF:-1 tvg-country="IN" group-title="Music",Old Hits Tamil Radio
+https://a9oldhits-a9media.radioca.st/stream
+#EXTINF:-1 tvg-country="CA" group-title="Music",Canadian Tamil Radio (CTR)
+https://ctr24-backend.vercel.app/api/stream/live
+#EXTINF:-1 tvg-country="IN" group-title="Music",Arni City FM
+https://usa9.fastcast4u.com/proxy/arnifm?mp=/1
+#EXTINF:-1 tvg-country="IN" group-title="Music",Covai FM
+https://stream.zeno.fm/kzd2e3tx24zuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Thenkasi FM Radio
+https://centova1.dribbcast.com/proxy/tenkasithendralfm/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Erode City FM
+https://stream.zeno.fm/9fp1383f0d0uv
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Iyalisai Bhakti Radio
+https://mhariraa.radioca.st/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Lakshmi FM
+https://centova1.dribbcast.com/proxy/lakshmifm?mp=/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Gingee FM (செஞ்சி)
+https://gingeefm-prabak78.radioca.st/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Ajith FM
+https://stream.zeno.fm/ntkhu40k17zuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Tamil Amuthu Madurai Radio
+https://stream.zeno.fm/utmhndkgtp8uv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Kodaisaral FM
+https://centova1.dribbcast.com/proxy/kodaisaralfm/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Alaikal FM
+https://centova71.instainternet.com/proxy/alaikalmedia?mp=/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Saaral FM
+https://saaralfm-adithyamedia.radioca.st/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Chillax FM
+https://stream.zeno.fm/ohhsihm2byluv
+#EXTINF:-1 tvg-country="GB" group-title="Music",British Indian Tamil Radio
+https://hello.citrus3.com:2020/stream/britishindiantamilradio
+#EXTINF:-1 tvg-country="IN" group-title="Music",Isai Oli FM
+https://centova71.instainternet.com/proxy/isaiolifmadmin?mp=/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Erode Jai FM
+https://erodejaifm-prabak78.radioca.st/stream
+#EXTINF:-1 tvg-country="GB" group-title="Music",LBC Tamil
+https://stream.zeno.fm/chtp0cche12vv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Sharmitha FM
+https://cast6.asurahosting.com/proxy/sharmithafm/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Imai FM
+https://centova71.instainternet.com/proxy/imaifmradio?mp=/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Ilamai FM
+https://stream.zeno.fm/0e1hpuh2t9duv
+#EXTINF:-1 tvg-country="IN" group-title="Music",SS Radio Madurai
+https://stream.zeno.fm/3dact43wqg0uv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Pattampoochi FM
+https://c26.radioboss.fm:8630/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Madurai Voice FM
+https://maduraivoicefm-prabak78.radioca.st/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Hello Tamizha FM
+https://stream.tamilfmradios.com/?url=http://perseverance.shoutca.st:8127/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Thimiru FM
+https://stream.zeno.fm/90tz6xmnsuhvv
+#EXTINF:-1 tvg-country="IN" group-title="Music",FTC FM
+https://usa3.fastcast4u.com/proxy/dhayanib?mp=/1
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Tamil Amuthu Bakthi Radio
+https://stream.zeno.fm/bpc3ucypmm0uv
+#EXTINF:-1 tvg-country="LK" group-title="Music",Sun FM Sri Lanka
+https://radio.lotustechnologieslk.net:2020/stream/sunfmgarden
+#EXTINF:-1 tvg-country="GB" group-title="News",BBC World Service
+https://stream.live.vc.bbcmedia.co.uk/bbc_world_service
+#EXTINF:-1 tvg-country="LK" group-title="Music",Radio Sri Lanka
+https://stream.tamilfmradios.com/?url=http://220.247.227.20:8000/RSLstream
+#EXTINF:-1 tvg-country="LK" group-title="Music",Fox FM Sri Lanka
+https://cp11.serverse.com/proxy/foxfm/stream/;stream.mp3
+#EXTINF:-1 tvg-country="GB" group-title="Music",Radio X UK
+https://media-ssl.musicradio.com/RadioXLondon
+#EXTINF:-1 tvg-country="LK" group-title="Music",E FM Sri Lanka
+https://a3.asurahosting.com/listen/efm/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Sadhguru Radio
+https://streaming.radio.co/s445d7b4c0/listen
+#EXTINF:-1 tvg-country="IN" group-title="Music",Mirchi 90s Radio
+https://stream.zeno.fm/fdgs82xkzhhvv
+#EXTINF:-1 tvg-country="QA" group-title="Music",Radio Olive Retro
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_OLIVE_RETRO_S03_SC
+#EXTINF:-1 tvg-country="GB" group-title="Music",Lyca Radio 1458 AM
+https://ads-direct.sharp-stream.com/1458.mp3
+#EXTINF:-1 tvg-country="QA" group-title="Music",Radio Olive
+https://playerservices.streamtheworld.com/api/livestream-redirect/OLIVE1063.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Antara
+https://stream.zeno.fm/fdgk7y2hr0hvv
+#EXTINF:-1 tvg-country="AE" group-title="Music",Big FM 106.2 Dubai
+https://funasia.streamguys1.com/live4
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Nashaa FM
+https://stream.zeno.fm/rqqps6cbe3quv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Namkin
+https://stream.zeno.fm/yg1qhsbaqv5tv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Badal
+https://listen.openstream.co/6654/audio
+#EXTINF:-1 tvg-country="IN" group-title="Music",Filmy Mirchi
+https://streaming.webhostnepal.com/8020/stream
+#EXTINF:-1 tvg-country="IN" group-title="News",Radio Sports Flashes
+https://s3.voscast.com:11173/1
+#EXTINF:-1 tvg-country="IN" group-title="Music",Best of Ghazals
+https://stream.zeno.fm/yo0kzyzedittv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Non Stop Hindi Radio
+https://s5.voscast.com:8217/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Oho Radio
+https://stream.tamilfmradios.com/?url=http://mehramedia.com:9300/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Rang FM
+https://stream.zeno.fm/0qvzkvpgewzuv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Yo Punjabi Mirchi
+https://s2.radio.co/sbb640c97c/listen
+#EXTINF:-1 tvg-country="IN" group-title="Music",Hot Now Punjabi Radio
+https://das-edge11-live365-dal03.cdnstream.com/a53279
+#EXTINF:-1 tvg-country="CA" group-title="Music",Spice Radio 1200 AM
+https://stream.tamilfmradios.com/?url=http://134.209.0.236:8000/CJRJ
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Gurbani Kirtan
+https://gurbanikirtan.radioca.st/start.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",Dhol Radio
+https://radio.dholradio.in/radio
+#EXTINF:-1 tvg-country="US" group-title="Music",Punjabi Radio USA
+https://s5.voscast.com:9281/stream
+#EXTINF:-1 tvg-country="CA" group-title="Music",Indi Radio
+https://canada.startradio.in:8010/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",My Punjabi Radio
+https://radio.mypunjabiradio.com/listen/my_punjabi_radio/radio.mp3
+#EXTINF:-1 tvg-country="CA" group-title="Music",Radio Humsafar 1350 AM
+https://ice66.securenetsystems.net/CIRF
+#EXTINF:-1 tvg-country="IN" group-title="Music",Just Odisha Radio
+https://cast3.my-control-panel.com/proxy/justodis/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Jajabara
+https://castradio.nrglifetech.in/listen/radiojajabara/radiohd.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",Phule Krishi Vahini
+https://digitalradio.co.in:8020/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Shripad Radio
+https://custom-azura1.asurahosting.com/listen/shripadradio/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",Smile FM 90.8
+https://stream.tamilfmradios.com/?url=http://198.245.61.103:8113/stream?type=http&nocache=2
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Bhaktisudha
+https://n0a.radiojar.com/cfqyfcspcv8uv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Mirchi Kochi
+https://playerservices.streamtheworld.com/api/livestream-redirect/KOC_MAL_GSTAAC.m3u8
+#EXTINF:-1 tvg-country="QA" group-title="Music",Radio Suno Melody
+https://stream.zeno.fm/pbqv4u9k0k0uv
+#EXTINF:-1 tvg-country="QA" group-title="Music",Radio Suno 91.7 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SUNO917_SC
+#EXTINF:-1 tvg-country="IN" group-title="Music",Club FM
+https://sp14.instainternet.com/8050/stream
+#EXTINF:-1 tvg-country="QA" group-title="Music",Radio Malayalam 98.6 FM
+https://stream.qfmradio.qa/986fm
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Talky
+https://media.streambrothers.com/stream/8066
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio City Malayalam
+https://eu10.fastcast4u.com:14910/;
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Kerala
+https://streaming.radiokerala.in/listen/radio_kerala/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Beats
+https://listen.openstream.co/6761/audio
+#EXTINF:-1 tvg-country="IN" group-title="Music",Gramaphone FM
+https://stream.zeno.fm/gm3g9amzm0hvv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Mango
+https://bcovlive-a.akamaihd.net/19b535b7499a4719a5c19e043063f5d9/ap-southeast-1/6034685947001/playlist.m3u8
+#EXTINF:-1 tvg-country="IN" group-title="Music",Ahalia FM 90.4
+https://cast1.my-control-panel.com/proxy/ahaliafm/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Neythal
+https://s2.myradiostream.com/5538/listen.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Benziger
+https://icecast.octosignals.com/benziger
+#EXTINF:-1 tvg-country="US" group-title="Music",Radio Malayalam USA
+https://usa3.fastcast4u.com/proxy/lkuriako?mp=/1
+#EXTINF:-1 tvg-country="IN" group-title="Music",Ashraya FM 90
+https://fm.ashrayafm90.com/ashrayafm
+#EXTINF:-1 tvg-country="IN" group-title="Music",Paattu Petti
+https://streamer.radio.co/s8d5f06a3d/listen
+#EXTINF:-1 tvg-country="AE" group-title="Music",Dubai 1 FM
+https://stream.zeno.fm/apakpmfxcccvv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Hello Radio 90.8
+https://radio.helloradio.in/radio
+#EXTINF:-1 tvg-country="BD" group-title="Music",ABC Radio FM 89.2
+https://stream.zeno.fm/0zha3rfq02quv
+#EXTINF:-1 tvg-country="BD" group-title="Music",Radio Bhumi
+https://stream.zeno.fm/ybf1umk1k18uv
+#EXTINF:-1 tvg-country="BD" group-title="Music",Geet Radio Bengali
+https://server.geetradio.com/listen/bangla/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",Goldy Sarvaani
+https://stream.zeno.fm/8ze2dk37bm8uv
+#EXTINF:-1 tvg-country="IN" group-title="Devotional",Goldy Aaradhna
+https://stream.zeno.fm/4kywc9r2cm8uv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Goldy Cool
+https://stream.zeno.fm/hhfmh86tfm8uv
+#EXTINF:-1 tvg-country="IN" group-title="Music",Goldy Garba
+https://stream.zeno.fm/by0808wa6p8uv
+#EXTINF:-1 tvg-country="GB" group-title="Music",Radio Utsav
+https://icecast.maxxwave.co.uk/utsav
+#EXTINF:-1 tvg-country="IN" group-title="Music",Sheetal Sangeet
+https://az13.yesstreaming.net:8200/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Kasoot (Haryanvi)
+https://azuracast.radiokasoot.com/radio/8000/listen
+#EXTINF:-1 tvg-country="IN" group-title="Music",Golden Goa Radio
+https://radio.rixcast.com/radio/8000/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",K Radio Konkani
+https://radio.rixcast.com/radio/8010/radio.mp3
+#EXTINF:-1 tvg-country="GB" group-title="Music",Konkani Forever UK
+https://radio.rixcast.com/radio/8020/radio.mp3
+#EXTINF:-1 tvg-country="IN" group-title="Music",HD Radio Bhojpuri
+https://stream.tamilfmradios.com/?url=http://85.25.185.202:8004/autodj
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Sindhi
+https://stream.tamilfmradios.com/?url=http://178.128.82.71:8006/stream
+#EXTINF:-1 tvg-country="IN" group-title="Music",Radio Mirchi 98.3 FM (online listing)
+https://stream.zeno.fm/wgaznsmt92quv
+#EXTINF:-1 tvg-country="IN" group-title="Music",93.5 RED FM Delhi (online listing)
+https://stream.zeno.fm/9phrkb1e3v8uv
+#EXTINF:-1 tvg-country="LK" group-title="Music",Hiru FM
+https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden
+#EXTINF:-1 tvg-country="LK" group-title="Music",Gold FM Sri Lanka
+https://radio.lotustechnologieslk.net:8000/;
+#EXTINF:-1 tvg-country="LK" group-title="Music",Shaa FM
+https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden
+#EXTINF:-1 tvg-country="GB" group-title="Music",Asal Tamil FM
+https://stream.zeno.fm/swa83te314zuv
+#EXTINF:-1 tvg-country="LK" group-title="Music",Yarl FM
+https://stg.lay.breezybamboo.com/session/2sc/0hl/icj/zoa/e.mytuner-radio.com/tyo/qwhvi331tyxywywt3cyrzv0yrmgnnr0mvjmssyrqsjyw7ncs3fv3nywl6ywlfy7nsynafy73iyck6oyeinfci3yceeyfyeqsy7nqycvlqyevtyin43gvycyzyky2yz99qs7xfcy37y7n4yz99yzkymwyzykyl
+#EXTINF:-1 tvg-country="LK" group-title="Music",Bee FM
+https://stream.zeno.fm/xwueh52exy8uv
+#EXTINF:-1 tvg-country="NZ" group-title="Music",Num Tamil Radio
+https://usa15.fastcast4u.com/proxy/tammus00?mp=/;

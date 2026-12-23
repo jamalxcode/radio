@@ -1,0 +1,469 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/a-one-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",A One FM
+http://streaming.hamropatro.com:8619/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/bfm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",BFM
+http://216.55.141.189:8124/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/ganatantra-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Ganatantra FM
+https://live.itech.host:9167/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/itahari-fm-92-5-mhz.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Itahari FM 92.5 MHZ
+http://live.itech.host:2870/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/khandbari-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Khandbari fm
+http://live.itechnepal.com:8286/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/khulaasa-news.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Khulaasa News
+http://streaming.softnep.net:8341/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/kirat-awaj.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Kirat Awaj
+http://stream.zeno.fm/cvmbonh20ymtv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/makalu-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Makalu FM
+https://onlineradio.websoftitnepal.com/8032/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/nagarik-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Nagarik FM
+https://live.itech.host:4675/stream?type=.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/pakhribas-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Pakhribas FM
+https://live.itech.host:7051/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/pathibhara-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Pathibhara FM
+https://live.itech.host:8749/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/pathivara-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Pathivara FM
+http://live.itech.host:8744/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/popular-fm-99-5.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Popular FM 99.5
+https://onlineradio.websoftitnepal.com/8024/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-amurta.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Amurta
+http://95.217.153.73:8004/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-arun.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Arun
+https://live.itech.host:3090/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-chaudandigadhi-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Chaudandigadhi FM
+http://chaudandigadhi.online.org.np:8098/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-everest.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Everest
+https://centova1.toofancom.com/proxy/radioeverest?mp=/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-himshikhar.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Himshikhar
+http://streaming.hamropatro.com:5507/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-jhapa.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Jhapa
+https://onlineradio.websoftitnepal.com/8034/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-menchhyayem.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Menchhyayem
+http://streaming.hamropatro.com:8411/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-miteree.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Miteree
+https://live.itech.host:2705/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-nagarik.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Nagarik
+https://onlineradio.websoftitnepal.com/8100/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-nagarik-chaso.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Nagarik Chaso
+http://streaming.softnep.net:8357/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-okhaldhunga-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Okhaldhunga FM
+https://sp14.instainternet.com/8138/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-pariwartan.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Pariwartan
+http://centova1.toofancom.com:4770/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-sankhuwasava.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Sankhuwasava
+http://live.itech.host:7016/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-sathi.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Sathi
+https://streaming.softnep.net:10863/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-suseli.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Suseli
+http://streaming.hamropatro.com:8443/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-tamor.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Tamor
+https://live.itech.host:8945/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-taplejung.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Taplejung
+http://live.itech.host:9012/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-vision-jhapa.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Radio Vision (Jhapa)
+https://live.itech.host:3765/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/rajbanshi-online-radio.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Rajbanshi Online Radio
+https://onlineradio.websoftitnepal.com/8092/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/red-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Red FM
+https://onlineradio.websoftitnepal.com/8074/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/samabeshi-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Samabeshi FM
+http://streaming.hamropatro.com:5511/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/saptakoshi-fm-90-0-mhz.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",SaptaKoshi FM 90.0 MHz
+https://live.itech.host:4535/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/solu-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Solu FM
+https://live.itech.host:9550/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/uk-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",UK FM
+http://streaming.hamropatro.com:8843/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/upahar-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Upahar FM
+https://live.itech.host:4775/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/vijayapur-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Vijayapur Fm
+https://live.itech.host:9479/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/vision-fm-okhaldhunga.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Koshi",Vision FM (Okhaldhunga)
+http://streaming.hamropatro.com:8645/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/bhojpuriya-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Bhojpuriya FM
+http://streaming.softnep.net:8143/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/bhorukawa-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Bhorukawa FM
+https://live.itech.host:8379/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/c-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",C FM
+https://live.itech.host:8391/live
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/colors-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Colors FM
+http://stream.orangictech.com.np:8050/colorsfm.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/dudhmati-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Dudhmati FM
+http://streaming.hamropatro.com:8038/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/gujaramai-fm-99-7.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Gujaramai Fm 99.7
+http://216.55.141.189:8082/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/gunjan-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Gunjan FM
+https://live.itech.host:9442/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/madhesh-jana-aawaj-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Madhesh Jana Aawaj FM
+https://stream.zeno.fm/8jom9icy7aduv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/maulapur-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Maulapur FM
+http://streaming.hamropatro.com:8220/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/narayani-fm-103-8-mhz.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Narayani FM 103.8 MHz
+http://streaming.hamropatro.com:8272/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-bandhan.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Bandhan
+https://onlineradio.websoftitnepal.com/8082/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-barsha.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Barsha
+http://streaming.hamropatro.com:8557/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-bhiswa-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Bhiswa FM
+http://streaming.hamropatro.com:5527/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-bindas.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Bindas
+http://streaming.hamropatro.com:8615/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-birgunj.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Birgunj
+http://216.55.141.189:8294/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-darpan.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Darpan
+http://streaming.hamropatro.com:8797/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-jaleshwarnath.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Jaleshwarnath
+http://streaming.hamropatro.com:8647/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-janakpur.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Janakpur
+http://216.55.141.189:9380/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-madhesh.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Madhesh
+http://streaming.hamropatro.com:8417/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-malangwa.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Malangwa
+http://streaming.hamropatro.com:8711/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-mithila.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Mithila
+http://streaming.hamropatro.com:8244/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-nigarani.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Nigarani
+http://streaming.hamropatro.com:5501/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-rudraksha.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Rudraksha
+https://streaming.softnep.net:10874/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-salhesh.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Salhesh
+http://streaming.hamropatro.com:8809/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-sungabha-104-6.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Sungabha 104.6
+http://streaming.hamropatro.com:8795/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-swagatam.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Swagatam
+http://streaming.hamropatro.com:8118/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-tufan.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Madhesh",Radio Tufan
+http://streaming.hamropatro.com:8761/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/acorab.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",ACORAB
+http://streaming.softnep.net:8009/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/bbc-nepali.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",BBC Nepali
+https://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_nepali_radio.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/bhaktapur-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Bhaktapur FM
+http://streaming.softnep.net:8309/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/capital-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Capital FM
+http://streaming.softnep.net:8037/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/dudhauli-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Dudhauli Fm
+http://streaming.hamropatro.com:8461/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/fm-adhyatma-jyoti.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",FM Adhyatma Jyoti
+http://streaming.hamropatro.com:8074/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/grace-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Grace FM
+https://live.itech.host:9418/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/hajurko-radio.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Hajurko Radio
+http://streaming.hamropatro.com:8258/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/hamro-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Hamro FM
+http://216.55.141.189:8114/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/hamro-radio.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Hamro Radio
+https://live.itech.host:9556/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/helambu-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Helambu FM
+https://live.itech.host:8015/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/hits-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Hits FM
+https://usa15.fastcast4u.com/proxy/hitsfm912?mp=/1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/image-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Image FM
+https://radio-stream-relay-us.hamropatro.com/radio/8020/radio.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/image-news.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Image News
+https://radio-stream-relay-np.hamropatro.com/radio/8050/radio.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/janata-radio.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Janata Radio
+http://live.itech.host:1970/;?type=http%26nocache=1571378684
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/kalika-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Kalika FM
+https://streaming.softnep.net:10828/;stream.nsv&type=mp3&volume=70
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/kalika-fm-musical.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Kalika FM Musical
+http://streaming.softnep.net:8740/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/kalinchowk-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Kalinchowk FM
+http://streaming.softnep.net:8109/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/keeps-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",KEEPS FM
+http://streaming.hamropatro.com:8385/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/khozee-radio.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Khozee Radio
+http://streaming.hamropatro.com:8060/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/kingdom-voice-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Kingdom Voice FM
+https://live.itech.host:1380/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/krishi-radio.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Krishi Radio
+https://streaming.softnep.net:10850/;stream.nsv&type=mp3&volume=70
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/metro-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Metro Fm
+http://216.55.141.189:8134/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/metro-traffic-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Metro Traffic FM
+https://centova1.toofancom.com/proxy/trafficradio?mp=/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/music-city-nonstop-music.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Music City - Nonstop Music
+http://streaming.hamropatro.com:8739/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/nepali-radio-network.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Nepali Radio Network
+https://astream.nepalipatro.com.np:8239/index.html
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/nepaliko-radio.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Nepaliko Radio
+http://95.217.153.73:9888/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/nuwakot-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Nuwakot FM
+http://216.55.141.189:8669/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/prime-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Prime Fm
+http://streaming.softnep.net:8175/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-aaha.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Aaha
+https://live.itech.host:4060/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-abc.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio ABC
+https://live.itech.host:2300/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-anmol.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Anmol
+http://streaming.hamropatro.com:8751/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-arpan.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Arpan
+http://streaming.hamropatro.com:8138/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-artha-sarokar.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Artha Sarokar
+http://live.itech.host:2430/stream?mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-audio.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Audio
+https://stream-161.zeno.fm/2w81t82wx3duv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-baiteshwor.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Baiteshwor
+http://streaming.hamropatro.com:8531/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-bhimeshwar.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Bhimeshwar
+https://live.itech.host:4495/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-bihani.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Bihani
+https://live.itech.host:9113/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-bijayakilla.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Bijayakilla
+http://streaming.hamropatro.com:8719/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-bulletin.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Bulletin
+http://live.itech.host:2650/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-candid.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Candid
+https://radio-stream-relay-np.hamropatro.com/radio/8030/radio.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-city.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio City
+https://onlineradio.websoftitnepal.com/8036/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-deshantar.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Deshantar
+http://streaming.hamropatro.com:8136/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-dhading.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Dhading
+https://live.itech.host:9454/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-harpal.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Harpal
+https://online.net.np/8040/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-himalaya.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Himalaya
+https://live.itech.host/himalayaradio
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-indrasarowar.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Indrasarowar
+https://live.itech.host:3100/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-jugal.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Jugal
+http://live.itechnepal.com:2160/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-kairan.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Kairan
+http://streaming.hamropatro.com:8793/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-kantipur.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Kantipur
+https://radio-broadcast.ekantipur.com/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-langtang.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Langtang
+http://streaming.hamropatro.com:8032/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-lokpriya-netrajyoti.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Lokpriya Netrajyoti
+https://streaming.softnep.net:10884/;stream.nsv&type=mp3&volume=50
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-madi.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Madi
+http://streaming.hamropatro.com:8457/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-makawanpur.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Makawanpur
+http://streaming.softnep.net:8057/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-melamchi.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Melamchi
+http://streaming.softnep.net:8051/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-mero-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Mero Fm
+http://streaming.hamropatro.com:8078/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-mirmire.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Mirmire
+http://streaming.hamropatro.com:8232/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-mission.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Mission
+http://centova1.toofancom.com:4163/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-netrajyot.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Netrajyot
+http://streaming.softnep.net:8227/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-rajmarga.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Rajmarga
+http://streaming.softnep.net:8299/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-sagarmatha.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Sagarmatha
+http://216.55.141.189:8004/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-sailung.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Sailung
+http://live.itechnepal.com:9174/stream?type=.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-sauraha.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Sauraha
+https://streaming.softnep.net:10827/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-shweta-shardul.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Shweta Shardul
+https://live.itech.host:1210/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-sindhu.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Sindhu
+http://streaming.softnep.net:8041/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-sindhuli-gadhi.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Sindhuli Gadhi
+https://live.itech.host:1525/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-swabhiman.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Swabhiman
+https://ec1.everestcast.host:1225/stream?type=.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-thaha-sanchar-fm-hetauda.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Thaha Sanchar FM (Hetauda)
+http://streaming.softnep.net:8001/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-thaha-sanchar-fm-kathmandu.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Radio Thaha Sanchar FM (Kathmandu)
+http://streaming.softnep.net:8025/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/sanatan-radio-network.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Sanatan Radio Network
+http://216.55.141.189:8857/;stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/shikhar-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Shikhar FM
+http://streaming.hamropatro.com:5525/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/swadesh-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Swadesh FM
+https://stream-43.zeno.fm/xm2babvnephvv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/synergy-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Synergy FM
+https://live.itech.host:3880/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/tamakoshi-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Tamakoshi FM
+https://stream.hamropatro.com/4141
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/times-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Times FM
+http://streaming.hamropatro.com:8663/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/ujyaalo-radio-network.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Bagmati",Ujyaalo Radio Network
+https://stream-151.zeno.fm/h527zwd11uquv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/24-asal-sathi-radio.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",24 Asal Sathi Radio
+http://streaming.hamropatro.com:4156/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/3-angels-community-radio.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",3 Angels Community Radio
+http://streaming.hamropatro.com:8234/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/ark-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",ARK FM
+http://stream.zeno.fm/sxr8kkycjseuv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/damauli-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Damauli FM
+http://streaming.hamropatro.com:8529/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/dhaulagiri-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Dhaulagiri Fm
+http://streaming.hamropatro.com:8535/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/everest-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Everest FM
+https://live.itech.host:5005/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/galyang-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Galyang FM
+https://live.itech.host:9107/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/mero-sathi-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Mero Sathi FM
+http://streaming.hamropatro.com:8571/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/myagdikali-fm-88-2-mhz.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Myagdikali FM 88.2 Mhz
+http://streaming.hamropatro.com:8539/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/panchase-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Panchase FM
+http://streaming.hamropatro.com:8825/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/power-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Power FM
+http://streaming.hamropatro.com:8587/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-akala.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Akala
+http://streaming.hamropatro.com:8821/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-annapurna.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Annapurna
+https://live.itech.host:8969/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-bandipur-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Bandipur FM
+http://streaming.hamropatro.com:8473/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-bhotewodar.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Bhotewodar
+http://streaming.hamropatro.com:8381/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-burtibang.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Burtibang
+http://streaming.hamropatro.com:8016/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-chautari.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Chautari
+https://live.itech.host:9388/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-chhimkeshwori.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Chhimkeshwori
+http://streaming.hamropatro.com:8487/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-devghat.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Devghat
+http://streaming.hamropatro.com:8855/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-dhorbarahi.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Dhorbarahi
+https://live.itech.host:9496/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-didibahini.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Didibahini
+http://live.itech.host:8326/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-gurkhali.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Gurkhali
+https://live.itech.host:9502/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-marsyangdi.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Marsyangdi
+https://live.itech.host:9125/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-paschim-pokhara.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Paschim Pokhara
+http://streaming.hamropatro.com:8012/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-safalta.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Safalta
+https://live.itech.host:9149/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-syangja.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Radio Syangja
+https://live.itech.host:8891/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/shuklagandaki-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Gandaki",Shuklagandaki FM
+https://live.itech.host:7137/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/butwal-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Butwal FM
+http://streaming.softnep.net:8003/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/community-radio-sky-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Community Radio Sky FM
+http://streaming.hamropatro.com:8421/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/darpan-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Darpan FM
+https://live.itech.host:1730/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/heart-beat-f-m.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Heart Beat F.M.
+http://216.55.141.189:8737/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/kaligandaki-fm-gulmi.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Kaligandaki FM (Gulmi)
+http://streaming.hamropatro.com:8353/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/krishnasar-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Krishnasar FM
+https://live.itech.host:8429/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/online-radio-darpan.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Online Radio Darpan
+http://onlineradio.websoftitnepal.com:8006/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/online-radio-tribeni-rolpa.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Online Radio Tribeni (Rolpa)
+http://streaming.hamropatro.com:8827/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-bangalachuli.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Bangalachuli
+https://streaming.softnep.net:10826/;stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-buddha-awaaz.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Buddha Awaaz
+http://streaming.hamropatro.com:8349/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-chaurjahari.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Chaurjahari
+http://streaming.hamropatro.com:8483/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-deurali.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Deurali
+http://streaming.hamropatro.com:8569/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-dhurkot.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Dhurkot
+http://streaming.hamropatro.com:8459/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-gurbaba-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Gurbaba FM
+https://live.itech.host:8663/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-holeri-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Holeri FM
+http://streaming.hamropatro.com:8659/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-jaljala.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Jaljala
+https://live.itech.host:8149/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-janmabhumi.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Janmabhumi
+http://streaming.hamropatro.com:8170/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-jugar-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Jugar FM
+http://streaming.hamropatro.com:8003/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-kawasoti.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Kawasoti
+http://streaming.hamropatro.com:8435/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-lumbini.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Lumbini
+https://live.itech.host:4515/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-madanpokhara-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Madanpokhara FM
+http://streaming.hamropatro.com:8236/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-madhyapaschim.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Madhyapaschim
+http://live.itech.host:9006/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-madi-aawaj.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Madi Aawaj
+http://streaming.hamropatro.com:8629/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-mandavi-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Mandavi FM
+http://streaming.hamropatro.com:8477/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-mayadevi.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Mayadevi
+http://streaming.hamropatro.com:8379/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-mission-lumbini.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Mission
+http://streaming.hamropatro.com:8769/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-mukti.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Mukti
+http://216.55.141.189:8593/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-muktinath.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Muktinath
+http://live.itechnepal.com:9180/live
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-nayan.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Nayan
+http://streaming.softnep.net:8331/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-palpa.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Palpa
+http://streaming.hamropatro.com:8467/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-parasi.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Parasi
+http://streaming.softnep.net:8129/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-prakriti.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Prakriti
+http://streaming.hamropatro.com:8276/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-purbirukum.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Purbirukum
+https://live.itech.host:1570/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-rampur.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Rampur
+http://live.itech.host:2030/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-resunga.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Resunga
+https://live.itech.host:3260/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-sajha-online.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Sajha Online
+http://streaming.hamropatro.com:8837/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-samabeshi-aawaj.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Samabeshi Aawaj
+https://online.net.np/8004/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-sangeet.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Sangeet
+http://streaming.softnep.net:8047/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-sanobheri-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Sanobheri FM
+https://live.itech.host:9425/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-satellite.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Satellite
+http://streaming.hamropatro.com:8250/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-sunwal.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Sunwal
+https://live.itech.host:8815/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-tiger.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Tiger
+http://streaming.hamropatro.com:8637/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-times.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Radio Times
+http://216.55.141.189:8387/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/rupandehi-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Rupandehi FM
+http://streaming.softnep.net:8201/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/sandhikharka-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Sandhikharka FM
+http://streaming.hamropatro.com:8373/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/tilottama-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Tilottama FM
+https://live.itech.host:4585/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/tinau-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Tinau FM
+http://streaming.softnep.net:8293/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/vijaya-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Lumbini",Vijaya FM
+https://live.itech.host:3320/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/online-radio-rangin.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Karnali",Online Radio Rangin
+http://stream.zeno.fm/6fdza6c95zhvv
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-bheri-fm-98-6-102-7-mhz.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Karnali",Radio Bheri FM 98.6 & 102.7 MHz
+http://streaming.hamropatro.com:8313/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-jwala-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Karnali",Radio Jwala Fm
+http://streaming.hamropatro.com:8801/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/dinesh-fm-93-8-mhz.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Sudurpashchim",Dinesh FM 93.8 Mhz
+https://live.itech.host:3985/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/jayaprithvi-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Sudurpashchim",Jayaprithvi FM
+https://streaming.softnep.net:10824/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/nb-radio-network.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Sudurpashchim",NB Radio Network
+https://streaming.softnep.net:10877/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/nepalbodh.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Sudurpashchim",NepalBodh
+http://streaming.softnep.net:8241/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-badimalika.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Sudurpashchim",Radio Badimalika
+https://live.itech.host:4755/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-belauri.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Sudurpashchim",Radio Belauri
+https://live.itech.host:9035/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-kanchanpur.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Sudurpashchim",Radio Kanchanpur
+http://live.itechnepal.com:8294/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-melauli.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Sudurpashchim",Radio Melauli
+https://streaming.webhostnepal.com/8014/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-ninglashaini-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Sudurpashchim",Radio Ninglashaini FM
+http://streaming.softnep.net:8179/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/radio-rastriya.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Sudurpashchim",Radio Rastriya
+http://centova1.toofancom.com:4753/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/saipal-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Sudurpashchim",Saipal FM
+http://streaming.softnep.net:8165/;
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/tikapur-fm.jpg" tvg-country="NP" tvg-language="Nepali" group-title="Sudurpashchim",Tikapur FM
+https://live.itech.host:9519/live
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sandeshpanta/nepali-radio-list/main/logos/bbc-world-service-english.jpg" tvg-country="NP" tvg-language="Nepali" group-title="World",BBC World Service English
+https://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_vlow/ak/bbc_world_service_news_internet.m3u8

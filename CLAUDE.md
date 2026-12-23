@@ -18,6 +18,7 @@ Data scripts (Node 22, run by the deploy workflow; no dependencies):
 
 ```
 node scripts/mirror-lists.mjs   # copies no-CORS lists from lists/sources.json into lists/<id>.m3u + lists/index.json
+node scripts/collections.mjs    # converts 14 regional/themed GitHub lists into lists/collections/*.m3u + groups.json
 node scripts/curated.mjs        # rebuilds lists/curated.json (curated collections catalogue)
 ```
 
@@ -40,20 +41,20 @@ The scripts in `js/` are classic scripts sharing one global scope, loaded in ord
 - `modern.css`: all screen and dialog styles.
 - `sw.js`: offline shell. Page network-first (4 s timeout), same-origin app files stale-while-revalidate, hls.js/flag polyfill cache-first; streams, Radio Browser and the relay are never cached.
 - `relay/relay.js`: Cloudflare Worker `radio-relay` (also `POST /stats`, forwarding the anonymous summaries to ntfy.sh, which refuses posts straight from web pages) that passes through audio for plain-HTTP/no-CORS streams (origin-restricted to radio.sala.company and localhost, private hosts blocked, no caching). Deployed separately to Cloudflare, not by Pages. The player always tries direct first; HLS is not relayed.
-- `lists/sources.json`: lists to mirror; `lists/curated.json`: committed curated catalogue (fallback when sources are down), built by `scripts/curated.mjs` from five collections (IPRD, AlonDrilich/radio-playlists, deroverda, mikepierce, Pulham HQ); it's only replaced when all five answer, so update the committed copy by hand when a source changes (the sandbox can't reach api.github.com for other repos or github.io). `lists/*.m3u` and `lists/index.json` are generated and gitignored.
+- `lists/sources.json`: lists to mirror; `lists/curated.json`: committed curated catalogue (fallback when sources are down), built by `scripts/curated.mjs` from five collections (IPRD, AlonDrilich/radio-playlists, deroverda, mikepierce, Pulham HQ) plus the 14 regional/themed ones in `lists/collections/` (converted to M3U by `scripts/collections.mjs`, committed as a fallback, rebuilt daily; add a source there); it's only replaced when all five answer, so update the committed copy by hand when a source changes (the sandbox can't reach api.github.com for other repos or github.io). `lists/*.m3u` and `lists/index.json` are generated and gitignored.
 - `docs/design/`: decision log, implementation notes (read before larger changes), `BUSINESS-RULES.md` and `INTERFACE-RULES.md` (keep in sync with the code; check UI changes against the interface rules), `LESSONS-LEARNED.md` (add to it when a bug teaches something), `DESIGN-IDEAS.md` (not-yet-built backlog; move items to the decision log when built), architecture diagram, `conversations/` (dated summaries of owner conversations behind changes).
 
 All user data (lists, presets, test results, history, songs heard, settings) stays in the browser's IndexedDB.
 
 ## Deployment
 
-- `.github/workflows/pages.yml` ("Deploy site") runs on push to `main`, daily at 04:17 UTC, and on dispatch. It runs both data scripts (`continue-on-error`), then uploads the repo root and deploys with GitHub Pages Actions (Pages source must be GitHub Actions). Generated lists only exist in the published site, never in git. Pushing to `main` deploys live.
+- `.github/workflows/pages.yml` ("Deploy site") runs on push to `main`, daily at 04:17 UTC, and on dispatch. It runs the data scripts (`continue-on-error`), then uploads the repo root and deploys with GitHub Pages Actions (Pages source must be GitHub Actions). Mirrored lists only exist in the published site, never in git; `lists/collections/` and `lists/curated.json` are committed fallbacks that the deploy refreshes. Pushing to `main` deploys live.
 - Custom domain `radio.sala.company` via `CNAME`; `.nojekyll` present.
 - **Owner preference: always commit and push straight to `main`** (no feature branches or pull requests). Pushing deploys live, so test first. The diagnostics workflow also commits to `main` (`diagnostics/`), so fetch and merge before pushing.
 
 ## Conventions and gotchas
 
-- On each release bump the `?v=` query on changed assets in `index.html` (currently `modern.css?v=36`, `js/core.js?v=35`, `js/base.js?v=37`, `js/player.js?v=35`, `js/lists.js?v=31`, `js/health.js?v=31`, `js/playlog.js?v=2`, `js/buffer.js?v=2`, other `js/*.js?v=30`, `js/modern.js?v=43`) and `CACHE` in `sw.js` (currently `radio-shell-v27`). New app files must also be added to `SHELL` in `sw.js` and to the script list in load order.
+- On each release bump the `?v=` query on changed assets in `index.html` (currently `modern.css?v=36`, `js/core.js?v=35`, `js/base.js?v=37`, `js/player.js?v=35`, `js/lists.js?v=32`, `js/health.js?v=31`, `js/playlog.js?v=2`, `js/buffer.js?v=2`, other `js/*.js?v=30`, `js/modern.js?v=43`) and `CACHE` in `sw.js` (currently `radio-shell-v28`). New app files must also be added to `SHELL` in `sw.js` and to the script list in load order.
 - Keep the GoatCounter snippet at the end of `index.html` intact (endpoint `https://salacompany.goatcounter.com/count`, skipped on localhost, path prefixed with `location.host`).
 - Don't erase stations, presets, test results, imported lists, history or other user data during UI work; migrations should be one-time and additive (favorites -> presets is the precedent).
 - No framework, no build step; keep the global-script architecture.

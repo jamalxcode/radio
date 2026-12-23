@@ -1,0 +1,555 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio__bermudafunk.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",bermuda.funk [BW-MA]
+http://streaming.fueralle.org:8000/bermudafunk_high
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_campus-city-radio-st-poelten.at.png" tvg-country="AT" tvg-language="de" group-title="Freies Radio",Campus & City Radio St. Pölten [AT-NÖ-P]
+https://stream.cr944.at/cr944-high
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_coloradio.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",coloRadio [SN-DD]
+https://streaming.fueralle.org/coloradio_160.mp3?_=1
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-b138.at.png" tvg-country="AT" tvg-language="de" group-title="Freies Radio",Freies Radio B138 [AT-OÖ-KI]
+http://73713.streamerr.co:8000/main
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-frf.at.png" tvg-country="AT" tvg-language="de" group-title="Freies Radio",Freies Radio Freistadt [AT-OÖ-FR]
+http://212.89.182.114:8008/frf
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio__freies-radio-freudenstadt.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Freies Radio Freudenstadt [BW-FDS]
+https://stream.radio-fds.de:9148/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_freies-radio-fuer-stuttgart.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Freies Radio für Stuttgart [BW-S]
+https://streaming.fueralle.org/frs-hi.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_freies-radio-innsbruck02.at.png" tvg-country="AT" tvg-language="de" group-title="Freies Radio",Freies Radio Innsbruck FREIRAD [AT-T-I]
+https://stream.freirad.at/live.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_freies-radio-kassel.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Freies Radio Kassel [HE-KS]
+https://stream-freies-radio-kassel.de/live.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_frn.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Freies Radio Neumünster [SH-NMS]
+http://streaming.fueralle.org:8000/frn
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_freies-radio-salzkammergut.at.png" tvg-country="AT" tvg-language="de" group-title="Freies Radio",Freies Radio Salzkammergut [AT-OÖ-GM]
+http://freiesradio.at:8000/frs.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_freies-radio-wiesental.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Freies Radio Wiesental [BW-LÖ]
+http://88.99.63.244:8000/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_frbb.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Freie Radios – Berlin Brandenburg [B]
+https://streaming.fueralle.org/fr-bb
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_freies-sender-kombinat.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Freies Sender Kombinat [HH]
+https://streaming.fueralle.org/fsk.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_jam-on-radio.ch.png" tvg-country="CH" tvg-language="de" group-title="Freies Radio",Jam On Radio [CH-ZG]
+https://jam-on.ice.infomaniak.ch/jam-on-128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_lora-muenchen.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",LORA München [BY-M]
+http://stream.lora924.de:8000/lora-mp3-256.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_lohro.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",LOHRO [MV-HRO]
+http://stream.lohro.de:8000/lohro.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_orange-94-0.at.png" tvg-country="AT" tvg-language="de" group-title="Freies Radio",Orange 94.0 [AT-W]
+https://securestream.o94.at/live.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_querfunk.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Querfunk [BW-KA]
+https://stream.querfunk.de/qfhi
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-3fach.ch.png" tvg-country="CH" tvg-language="de" group-title="Freies Radio",Radio 3FACH [CH-LU]
+https://stream01.3fach.ch/live
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_agora.at.png" tvg-country="AT" tvg-language="de; sl" group-title="Freies Radio",Radio AGORA [AT-K-K]
+https://stream.agora.at/stream/agora/agora
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-blau.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio Blau [SN-L]
+http://stream.radioblau.de/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-dreyeckland.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio Dreyeckland [BW-FR]
+http://www.rdl.de:8000/rdl
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-corax.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio CORAX [ST-HAL]
+https://streaming.fueralle.org/corax_192.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-darmstadt.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio Darmstadt [HE-DA]
+https://stream.radiodarmstadt.de/radar.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radiofabrik.at.png" tvg-country="AT" tvg-language="de" group-title="Freies Radio",5 [AT-S-S]
+https://stream.radiofabrik.at/rf_low.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio__radio-fips.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio fips [BW-GP]
+https://streams.radiofips.de/fipsmp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-flora02.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",radio flora [NI-H]
+https://radioflora.de:8443/studiostream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-fratz.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio Fratz [SH-FL]
+https://stream.radio-fratz.de/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-free-fm.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio free FM [BW-UL]
+https://stream.freefm.de/Studio
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-frei.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio F.R.E.I. [TH-EF]
+https://streaming.fueralle.org/Radio-F.R.E.I
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_freequenns.at.png" tvg-country="AT" tvg-language="de" group-title="Freies Radio",Radio FREEQUENNS [AT-ST-LI]
+https://www.freequenns.at/live
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_fro.at.png" tvg-country="AT" tvg-language="de" group-title="Freies Radio",Radio FRO [AT-OÖ-L]
+https://stream.fro.at/fro320.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-ginseng.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio Ginseng [BB-LOS]
+https://stream1.datenkollektiv.net/ginseng.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio__radio-helsinki.at.png" tvg-country="AT" tvg-language="de" group-title="Freies Radio",Radio Helsinki [AT-ST-G]
+https://live.helsinki.at:8088/live160.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-lora.ch.png" tvg-country="CH" tvg-language="de" group-title="Freies Radio",Radio LoRa [CH-ZH]
+https://lora.ice.infomaniak.ch/lora.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radiio_radio-lotte.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio LOTTE [TH-WE]
+https://stream.radio-bf.de/listen/lotte/ssl.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-mora.at.png" tvg-country="AT" tvg-language="de" group-title="Freies Radio",Radio MORA [AT-B-OP]
+https://server4.streamserver24.com:26250/stream?1655820557881
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-ostfriesland.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio Ostfriesland [NI-EMD]
+https://live.radio-aktiv.de/ostfriesland.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-proton.at.png" tvg-country="AT" tvg-language="de" group-title="Freies Radio",Radio Proton [AT-V-DO]
+https://radioproton.at:8443/proton
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-rabe.ch.png" tvg-country="CH" tvg-language="de" group-title="Freies Radio",Radio RaBe [CH-BE]
+http://stream.rabe.ch:8000/livestream/rabe-hd.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-rasa.ch.png" tvg-country="CH" tvg-language="de" group-title="Freies Radio",Radio RaSA [CH-SH]
+https://radio.upstream-cloud.ch/radiorasa-128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_rfm.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio RFM [HE-ESW]
+https://server4.streamserver24.com:43524/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-rheinwelle.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",5 [HE-WI]
+https://server7.streamserver24.com:31428/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-ruesselsheim.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio Rüsselsheim [HE-GG]
+https://streaming.radio-r.net/radio-r
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-slubfurt.de.png" tvg-country="DE" tvg-language="de; pl" group-title="Freies Radio",Radio Słubfurt [BB-FF]
+http://streaming.fueralle.org:8000/slubfurt
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-stadtfilter.ch.png" tvg-country="CH" tvg-language="de" group-title="Freies Radio",Radio Stadtfilter [CH-ZH-WIN]
+https://streamer.stadtfilter.net/stadtfilter.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-sthoerfunk.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio StHörfunk [BW-SHA]
+https://stream.sthoerfunk.de:7443/sthoerfunk.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-t.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio T [SN-C]
+http://streaming.fueralle.org:8000/radiot.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-tonkuhle.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio Tonkuhle [NI-HI]
+https://stream.tonkuhle.de/tonkuhle.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-unerhoert-marburg.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio Unerhört Marburg [HE-MR]
+http://stream.radio-rum.de:8000/rum.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-x.ch.png" tvg-country="CH" tvg-language="de" group-title="Freies Radio",Radio X [CH-BS-BSL]
+https://mp3.radiox.ch/standard.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-x.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio X [HE-F]
+http://stream.radiox.de:8000/live
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radioypsilon.at.png" tvg-country="AT" tvg-language="de" group-title="Freies Radio",radioYpsilon [AT-HL-HL]
+http://mp3.radioypsilon.at:8000/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-z.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio Z [BY-N]
+https://stream.radio-z.net/live
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-zett.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Radio Zett [SN-ZI]
+https://zett-stream.de/listen/radio_zett/radio192.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_toxic-fm.ch.png" tvg-country="CH" tvg-language="de" group-title="Freies Radio",toxic.fm [CH-SG]
+https://toxicfm.ice.infomaniak.ch/toxicfm-128.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_wueste-welle.de.png" tvg-country="DE" tvg-language="de" group-title="Freies Radio",Wüste Welle [BW-TÜ]
+http://livestream.wueste-welle.de:8000/mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_deutschlandfunk.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",Deutschlandfunk
+https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_deutschlandfunk-kultur.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",Deutschlandfunk Kultur
+https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3?aggregator=web
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_deutschlandfunk-nova.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",Deutschlandfunk Nova
+https://st03.sslstream.dlf.de/dlf/03/128/mp3/stream.mp3?aggregator=web
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_deutschlandradio.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",Dokumente und Debatten
+https://st04.sslstream.dlf.de/dlf/04/128/mp3/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_ndr-1-welle-nord.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",NDR 1 Welle Nord
+http://icecast.ndr.de/ndr/ndr1wellenord/kiel/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_ndr-1-niedersachsen.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",NDR 1 Niedersachsen
+http://icecast.ndr.de/ndr/ndr1niedersachsen/hannover/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_ndr-1-radio-mv.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",NDR 1 Radio MV
+http://icecast.ndr.de/ndr/ndr1radiomv/schwerin/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_ndr-2.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",NDR 2
+http://icecast.ndr.de/ndr/ndr2/hamburg/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_ndr-90-3.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",3
+http://icecast.ndr.de/ndr/ndr903/hamburg/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_ndr-kultur.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",NDR Kultur
+http://icecast.ndr.de/ndr/ndrkultur/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_ndr-info.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",NDR Info
+http://icecast.ndr.de/ndr/ndrinfo/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_ndr-info-spezial.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",NDR Info Spezial
+http://icecast.ndr.de/ndr/ndrinfospezial/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_n-joy.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",N-JOY
+http://icecast.ndr.de/ndr/njoy/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_ndr-blue.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",NDR Blue
+http://icecast.ndr.de/ndr/ndrblue/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_ndr-schlager.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",NDR Schlager
+http://icecast.ndr.de/ndr/ndrschlager/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_bremen-eins.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",Bremen Eins
+https://icecast.radiobremen.de/rb/bremeneins/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_bremen-zwei.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",Bremen Zwei
+https://icecast.radiobremen.de/rb/bremenzwei/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_bremen-vier.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",Bremen Vier
+https://icecast.radiobremen.de/rb/bremenvier/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_bremen-next.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",Bremen NEXT
+https://icecast.radiobremen.de/rb/bremennext/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_rbb-88-8.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",rbb 88.8
+http://www.rbb888.de/livemp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_antenne-brandenburg.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",Antenne Brandenburg
+http://www.antennebrandenburg.de/livemp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radioeins.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",radioeins
+http://www.radioeins.de/livemp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_fritz.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",Fritz
+http://dispatcher.rndfnk.com/rbb/fritz/live/mp3/mid
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio3.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",radio3
+http://www.rbbkultur.de/livemp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_rbb24-inforadio.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",rbb24 Inforadio
+http://www.inforadio.de/livemp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_mdr-sachsen.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",mdr Sachsen
+http://mdr-284280-0.cast.mdr.de/mdr/284280/0/mp3/high/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_mdr-sachsen-anhalt.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",mdr Sachsen-Anhalt
+http://mdr-284290-0.cast.mdr.de/mdr/284290/0/mp3/high/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_mdr-thueringen.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",mdr Thüringen
+http://mdr-284300-0.cast.mdr.de/mdr/284300/0/mp3/high/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_mdr-aktuell02.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",mdr Aktuell
+http://mdr-284340-0.cast.mdr.de/mdr/284340/0/mp3/high/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_mdr-jump.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",mdr Jump
+http://mdr-284321-0.cast.mdr.de/mdr/284321/0/mp3/high/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_mdr-klassik.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",mdr Klassik
+http://mdr-284350-0.cast.mdr.de/mdr/284350/0/mp3/high/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_mdr-kultur.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",mdr Kultur
+http://mdr-284311-0.cast.mdr.de/mdr/284311/0/mp3/high/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_mdr-schlagerwelt.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",mdr Schlagerwelt
+http://mdr-990601-0.cast.mdr.de/mdr/990601/0/mp3/high/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio-mdr-sputnik.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",mdr Sputnik
+http://mdr-284330-0.cast.mdr.de/mdr/284330/0/mp3/high/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_mdr-tweens.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",mdr Tweens
+http://mdr-991101-0.cast.mdr.de/mdr/991101/0/mp3/high/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_1live.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",1LIVE
+https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_1live-diggi.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",1LIVE DIGGI
+https://wdr-1live-diggi.icecastssl.wdr.de/wdr/1live/diggi/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_wdr-2.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",WDR 2
+http://wdr-wdr2-rheinland.icecast.wdr.de/wdr/wdr2/rheinland/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_wdr-3.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",WDR 3
+http://wdr-wdr3-live.icecast.wdr.de/wdr/wdr3/live/mp3/256/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_wdr-4.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",WDR 4
+http://wdr-wdr4-live.icecast.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_wdr-5.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",WDR 5
+http://wdr-wdr5-live.icecast.wdr.de/wdr/wdr5/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_wdr-maus.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",WDR Maus
+https://wdr-diemaus-live.icecastssl.wdr.de/wdr/diemaus/live/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_hr1.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",hr1
+http://dispatcher.rndfnk.com/hr/hr1/rheinmain/high
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_hr2-kultur.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",hr2-kultur
+https://dispatcher.rndfnk.com/hr/hr2/live/mp3/high
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_hr3.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",hr3
+https://dispatcher.rndfnk.com/hr/hr3/live/mp3/high
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_hr4.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",hr4
+http://dispatcher.rndfnk.com/hr/hr4/rheinmain/high
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_hr-info.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",hr INFO
+https://dispatcher.rndfnk.com/hr/hrinfo/live/high
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_swr1.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SWR1 BW
+https://liveradio.swr.de/sw331ch/swr1bw/play.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_swr1.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SWR1 RP
+https://liveradio.swr.de/sw331ch/swr1rp/play.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_swr-kultur.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SWR Kultur
+https://liveradio.swr.de/sw282p3/swr2/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_swr3.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SWR3
+https://liveradio.swr.de/sw282p3/swr3/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_swr-aktuell.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SWR Aktuell
+https://liveradio.swr.de/sw282p3/swraktuell/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_dasding.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",DASDING
+https://liveradio.swr.de/sw282p3/dasding/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_swr4.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SWR4 BW
+https://liveradio.swr.de/sw282p3/swr4bw/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_swr4.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SWR4 RP
+https://liveradio.swr.de/sw282p3/swr4rp/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_sr-1.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SR 1
+https://liveradio.sr.de/sr/sr1/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_sr-1.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SR 1 Like-O-Mat
+https://liveradio.sr.de/sr/sr1c1/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_sr-1.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SR 1 Lounge
+https://liveradio.sr.de/sr/sr1c2/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_sr-kultur.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SR kultur
+https://liveradio.sr.de/sr/sr2/mp3/256/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_sr-kultur.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SR kultur Off Beat
+https://liveradio.sr.de/sr/sr2c1/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_sr-3-saarlandwelle.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SR 3 Saarlandwelle
+https://liveradio.sr.de/sr/sr3/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_sr-3-saarlandwelle.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SR 3 Schlagerwelt
+https://liveradio.sr.de/sr/sr3c1/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_sr-3-saarlandwelle.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",SR 3 Oldiewelt
+https://liveradio.sr.de/sr/sr3c2/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_antenne-saar.de.png" tvg-country="DE" tvg-language="de; fr" group-title="Radio – ÖRR",Antenne Saar
+https://liveradio.sr.de/sr/as/mp3/128/stream.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_bayern-1.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",Bayern 1
+https://dispatcher.rndfnk.com/br/br1/obb/mp3/mid
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_bayern-2.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",Bayern 2
+https://dispatcher.rndfnk.com/br/br2/live/mp3/mid
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_bayern-3.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",Bayern 3
+https://dispatcher.rndfnk.com/br/br3/live/mp3/mid
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_br24.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",BR24
+https://dispatcher.rndfnk.com/br/br24/live/mp3/mid
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_br-klassik.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",BR-KLASSIK
+https://dispatcher.rndfnk.com/br/brklassik/live/mp3/high
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_br-heimat.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",BR Heimat
+https://dispatcher.rndfnk.com/br/brheimat/live/mp3/mid
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_br-schlager.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – ÖRR",BR Schlager
+https://dispatcher.rndfnk.com/br/brschlager/live/mp3/mid
+#EXTINF:-1 tvg-logo="https://www.oldie-antenne.de/media/cache/3/version/172254/80er90er-oldie-logo-digital-quadrat-ohne-outline-2000x2000-v1.png/ae886f0252d9e4d5.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",80er 90er OLDIE ANTENNE
+https://stream.oldie-antenne.de/oldie-antenne/stream/mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_80s80s.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",80s80s
+http://streams.80s80s.de/web/mp3-192/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_90s90s.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",90s90s
+http://streams.90s90s.de/web/mp3-192/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_absolut-bella.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",Absolut Bella
+https://edge05.live-sm.absolutradio.de/absolut-bella/stream/mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_absolut-classics.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",Absolut Classics
+https://absolut-oldieclassics.live-sm.absolutradio.de/absolut-oldieclassics/stream/mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_aida-radio.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",AIDAradio
+http://frontend.streamonkey.net/aidaradio-meergefuehl/stream/mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_antenne-sylt.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",Antenne Sylt
+https://radio21.streamabc.net/radio21-antennesylt-mp3-192-6735420
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_ballermann-radio.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",Ballermann Radio
+http://stream.bmr-radio.de/ballermann-radio.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_beats-radio.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",Beats Radio
+https://live.streams.klassikradio.de/beats-radio/stream/mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_delta-radio.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio
+https://streams.deltaradio.de/delta-live/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/6e10a029-59f9-4421-87f7-46190d02bdcc/delta_at-home_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <at home>
+https://streams.deltaradio.de/101/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/619032b6-6574-4c4d-ada7-93490969d4bc/edm_dancefloor_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <EDM Dancefloor>
+https://streams.deltaradio.de/EDM/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/f1be16eb-e708-49c6-8d6f-1fb894cd5f4f/delta_chartbuster-der-woche_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Chartbuster der Woche>
+https://streams.deltaradio.de/chartbusterderwoche/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/a57181c5-7c29-4314-b3cd-d341eef20cc5/delta_country_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Country>
+https://streams.deltaradio.de/country/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/5ba4d503-232b-4a92-b450-d16f96a548e7/delta_dance_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Top100 Dance>
+https://streams.deltaradio.de/dance/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/7441319d-3c96-439e-ba87-387aa98a78ec/deltaradio-streamicon_alternative-2.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <ALTERNATIVE>
+https://streams.deltaradio.de/delta-alternative/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/ea6c0091-9c8f-4256-a078-0b74bf31b746/delta_bbb_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <BBB>
+https://streams.deltaradio.de/delta-bbb/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/c89512e7-0c77-4811-a8ad-bff13bc10a32/delta_deutsch_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <DEUTSCH>
+https://streams.deltaradio.de/delta-deutsch/mp3-192/
+#EXTINF:-1 tvg-logo="https://www.radio.de/300/deltaradiohardrock.png?version=f30e83747b92b2c38b6edf50c096f801" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Hard Rock & Heavy Metal> (Föhnfrisur)
+https://streams.deltaradio.de/delta-foehnfrisur/mp3-192/
+#EXTINF:-1 tvg-logo="https://vo-radio.de/images/city/kiel220/delta-radio-indie-220.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <INDIE>
+https://streams.deltaradio.de/delta-indie/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/6a1c75d5-7e0f-4711-8eb0-148f9093acb8/delta_brandneu_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Brandneu>
+https://streams.deltaradio.de/delta-neu/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/9dfa995e-74b4-4c7e-ad90-0ff06e936f54/delta_rockpop_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Der beste RockPop reloaded>
+https://streams.deltaradio.de/delta-poprock/mp3-192/
+#EXTINF:-1 tvg-logo="https://www.radio.de/175/deltaradiosommer.png?version=61e6c3497f4f83328b8b8923e09719fc" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Sommer>
+https://streams.deltaradio.de/delta-sommer/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/356019db-52a3-470b-bc75-6ff773e76b17/delta_unplugged_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <UNPLUGGED>
+https://streams.deltaradio.de/delta-unplugged/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/e6ba3c25-ab7f-4da7-afb3-9ac6ab901533/delta_deutschrap_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Deutsch Rap>
+https://streams.deltaradio.de/deutschrap/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/95b66e51-5d86-46d7-8111-3cb9de08c449/delta_deutsch-rap-klassiker_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Deutsch Rap Klassiker>
+https://streams.deltaradio.de/deutschrap-klassiker/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/4e224a30-a685-42fa-98bc-e573b0446baf/goodvibes_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Good Vibes>
+https://streams.deltaradio.de/goodvibes/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/ae9a7c46-0bff-49f8-9c5c-80b0c8143f6e/delta_i-love-hamburg_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <I love Hamburg>
+https://streams.deltaradio.de/hh/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/8f9d68d8-bb2c-49bd-9dd8-d340b753d9de/delta_mallorca-party_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Mallorca Party>
+https://streams.deltaradio.de/malle/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/8d948789-cee9-4df2-8b3d-40f3b746a3d0/mitsingen_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Mitsingen>
+https://streams.deltaradio.de/mitsingen/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/06501bee-8804-4af1-8d1d-e719f0f910b2/delta_party_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Top100 Party>
+https://streams.deltaradio.de/party/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/2dd68676-b9dc-4329-9f4a-8c875625eaef/delta_tik-tok-hit-tracks_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Tik Tok Hit Tracks>
+https://streams.deltaradio.de/tiktokhittracks/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/4f988522-bb2d-47cf-8f98-df3b78e75c3b/uptempo-banger_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <Uptempo Banger>
+https://streams.deltaradio.de/uptempo/mp3-192/
+#EXTINF:-1 tvg-logo="https://agginfo.quantumcast.cloud/m/rc/branding/bed8b0e6-cade-44ac-b6a2-fc4d5be6cfc6/delta_x-mas_600x600.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",delta radio <X-Mas>
+https://streams.deltaradio.de/x-mas/mp3-192/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_punkrockers-radio.de.png" tvg-country="CH" tvg-language="de" group-title="Radio – Privat",Punkrockers-Radio [NRW-BO]
+https://stream.punkrockers-radio.de:8443/prr.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radioahuga.ch.png" tvg-country="CH" tvg-language="de" group-title="Radio – Privat",RadioAhuga! [CH-BE]
+https://stream.laut.fm/ahuga
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-bob.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB!
+https://streams.radiobob.de/bob-national/mp3-192/streams.radiobob.de/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-bob-sh.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! Schleswig-Holstein
+https://streams.radiobob.de/bob-shlive/mp3-192/streams.radiobob.de/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-bob-nrw.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! NRW
+https://streams.radiobob.de/live-nrw-mitte/mp3-192/streams.radiobob.de/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-bob.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! Hessen
+https://streams.radiobob.de/bob-live/mp3-192/streams.radiobob.de/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/classic_rock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Classic Rock>
+https://streams.radiobob.de/bob-classicrock/mp3-192/streams.radiobob.de/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/alternative_rock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Alternative>
+http://streams.radiobob.de/bob-alternative/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/harte_saite_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Harte Saite>
+http://streams.radiobob.de/bob-hartesaite/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/motorhead_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Motörhead>
+https://streams.radiobob.de/motoerhead/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/deutschrock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Deutsch>
+http://streams.radiobob.de/bob-deutsch/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-11/ozzy_osbourne-stream.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Ozzy Osbourne>
+https://streams.radiobob.de/ozzyosbourne/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/acdc_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <AC/DC>
+http://streams.radiobob.de/bob-acdc/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/kiss_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <KISS>
+https://streams.radiobob.de/kiss/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-06/iron_maiden_mit_schrift_0.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Iron Maiden>
+https://streams.radiobob.de/bob-ironmaiden/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-07/bob_wackenradio_stream_tile_mit_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Wacken Radio>
+http://streams.radiobob.de/bob-wacken/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/rock_hits_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Rock Hits>
+http://streams.radiobob.de/bob-rockhits/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/best_of_rock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Best of Rock>
+http://streams.radiobob.de/bob-bestofrock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/women_of_rock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Woman of Rock>
+https://streams.radiobob.de/womenofrock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/summer_rock_hits_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Summer Rock Hits>
+http://streams.radiobob.de/summerrock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/70er_rock_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <70er Rock>
+https://streams.radiobob.de/70errock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/80er_rock_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <80s Rock>
+http://streams.radiobob.de/bob-80srock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/90er_rock_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <90s Rock>
+http://streams.radiobob.de/bob-90srock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/2000er_rock_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <2000er Rock>
+http://streams.radiobob.de/2000er/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/rock_oldies_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Rock Oldies>
+http://streams.radiobob.de/rockoldies/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/metal_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Metal>
+http://streams.radiobob.de/bob-metal/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/hair_metal_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Hair Metal>
+https://streams.radiobob.de/hairmetal/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/singer_songwriter_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Singer/Songwriter>
+http://streams.radiobob.de/bob-singersong/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/hardrock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Hardrock>
+http://streams.radiobob.de/bob-hardrock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/grunge_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Grunge>
+http://streams.radiobob.de/bob-grunge/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/folk_rock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Folk Rock>
+https://streams.radiobob.de/folkrock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/rockabilly_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Rockabilly>
+https://streams.radiobob.de/bob-rockabilly/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/guitar_heroes_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Guitar Heroes>
+https://streams.radiobob.de/guitarheroes/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2026-01/gaming_rock_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Gaming Rock>
+https://streams.radiobob.de/gamingrock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/woodstock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Woodstock>
+https://streams.radiobob.de/woodstock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-10/rock_made_in_germany_schrift_1.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Made in Germany>
+https://streams.radiobob.de/rockmadeingermany/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/festival_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Festival>
+https://streams.radiobob.de/bob-festival/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/kuschelrock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Kuschelrock>
+http://streams.radiobob.de/bob-kuschelrock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/electro_rock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Electro Rock>
+https://streams.radiobob.de/electrorock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/queen_stream_schrift.jpg?width=360&height=360" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Queen>
+http://streams.radiobob.de/bob-queen/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/christmas_rock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Christmas>
+http://streams.radiobob.de/bob-christmas/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/power_metal_stream_schrift.jpg?width=360&height=360" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Power Metal>
+https://streams.radiobob.de/powermetal/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/mittelalter_rock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Mittelalter>
+http://streams.radiobob.de/mittelalter/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/gothic_rock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Gothic>
+http://streams.radiobob.de/gothic/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/southern_rock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Southern Rock>
+http://streams.radiobob.de/southernrock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/britpop_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Britpop>
+http://streams.radiobob.de/bob-britpop/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/metalcore_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Metalcore>
+http://streams.radiobob.de/metalcore/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/metallica_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Metallica>
+http://streams.radiobob.de/metallica/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/rockparty_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Rockparty>
+http://streams.radiobob.de/rockparty/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/unplugged_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Unplugged>
+http://streams.radiobob.de/bob-chillout/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/newcomer_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Newcomer>
+http://streams.radiobob.de/newcomer/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/tobias_sammet_rockshow_schrift.jpg?width=360&height=360" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Tobias Sammet>
+http://streams.radiobob.de/sammet/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/boss_hoss_rockshow_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <The BossHoss>
+http://streams.radiobob.de/bosshoss/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/roadtrip_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Roadtrip>
+http://streams.radiobob.de/roadtrip/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/rolling_stones_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Rolling Stones>
+https://streams.radiobob.de/rollingstones/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/fury_in_the_slaughterhouse_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Fury in the Slaughterhouse>
+http://streams.radiobob.de/fury/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/death_metal_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Death Metal>
+http://streams.radiobob.de/deathmetal/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/nu_metal_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Nu Metal>
+https://streams.radiobob.de/numetal/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/symphonic_metal_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Symphonic Metal>
+http://streams.radiobob.de/symphmetal/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/prock_rock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Prog-Rock>
+http://streams.radiobob.de/progrock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/donots_rockshow_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Donots>
+https://streams.radiobob.de/donots/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/country_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Country>
+http://streams.radiobob.de/country/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/blues_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Blues>
+https://streams.radiobob.de/blues/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/college_rock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <College Rock>
+https://streams.radiobob.de/collegerock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/emo_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Emo>
+https://streams.radiobob.de/emo/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/stoner_rock_stream_schrift.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Stoner Rock>
+https://streams.radiobob.de/stonerrock/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2025-05/ska_stream_schrift.jpg?width=360&height=360" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",RADIO BOB! <Ska>
+https://streams.radiobob.de/ska/mp3-192/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-endstation.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",Radio-Endstation [SN-L]
+https://funkturm.radio-endstation.de/listen/radio-endstation/radio.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_real-punk-radio.de.png" tvg-country="DE" tvg-language="en" group-title="Radio – Privat",Real Punk Radio
+http://149.56.155.73:8080/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_rock-antenne.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE
+https://stream.rockantenne.de/rockantenne/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/13/rahh-v1.jpg/aa29e200ce152a93.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE Hamburg
+https://mp3channels.webradio.de/rockantenne-hamburg
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/149056/ra-streamlogo-webradio-hd-large-rock-antenne-nrw-1920x1080-v1.png/a0ef71d0b4dbc1ee.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE NRW
+https://stream.rockantenne.de/rockantenne-nrw/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/16/raby-v1.jpg/105761dbe4e80b1f.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE Bayern
+https://s1-webradio.rockantenne.de/rockantenne-bayern
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/12596/ra_digitallogo_oesterreich-v1.png/09f5321df76f8639.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE Österreich
+https://stream.rockantenne.de/rockantenne-oesterreich/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/577/streamlogo_70er-rock_ra-v1.jpg/83746558bec20a51.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <70er Rock>
+https://stream.rockantenne.de/70er-rock/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/8271/streamlogo_80er-rock_ra-v1.jpg/ab1a065418a49d6a.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <80er Rock>
+https://stream.rockantenne.de/80er-rock/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/578/streamlogo_90er-rock_ra-v1.jpg/da7ae06584648f07.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <90er Rock>
+https://stream.rockantenne.de/90er-rock/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/8269/streamlogo_alternative_ra-v1.jpg/c0f02865f33369d9.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <Alternative>
+https://stream.rockantenne.de/alternative/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/8011/streamlogo_biker_hits-v1.jpg/faab8a4c83384831.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <Biker Rock>
+https://stream.rockantenne.de/biker-rock/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/8012/streamlogo_blues_rock_ra-v1.jpg/47b6ea99ee4d586c.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <Blues Rock>
+https://stream.rockantenne.de/blues-rock/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/181331/streamlogo-classic-rock-ra-hp-v1.png/b6913666335777cf.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <Classic Perlen>
+https://stream.rockantenne.de/classic-perlen/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/587/streamlogo_coversongs_ra-v1.jpg/d7fcccbfc836ae43.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <Coversongs>
+https://stream.rockantenne.de/coversongs/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/11677/streamlogo_deutsch_rock_ra-v1.jpg/186e2351e70a64cd.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <Deutschrock>
+https://stream.rockantenne.de/deutschrock/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/11678/streamlogo_hair_metall_ra-v1.jpg/2d6d4874f26be993.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <Hair Metal>
+https://stream.rockantenne.de/hair-metal/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/14257/streamlogo_hard_rock_ra_hp-v1.jpg/af1f4a2bc84b9108.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <Hard Rock>
+https://stream.rockantenne.de/rock-antenne-hard-rock/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/597/streamlogo_heavymetal_ra-v1.jpg/dc217b5ce59aca86.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <Heavy Metal>
+https://stream.rockantenne.de/heavy-metal/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/101742/streamlogo-indie-ra-hp-2000x2000-v1.jpg/28c07d1dcb477143.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <Indie>
+https://stream.rockantenne.de/indie/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/11676/streamlogo_live_rock_ra-v1.jpg/426b509d105a996e.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <Live Rock>
+https://stream.rockantenne.de/live-rock/stream/mp3
+#EXTINF:-1 tvg-logo="https://www.rockantenne.de/media/cache/3/version/584/streamlogo_rocknroll_ra-v1.jpg/38a2d6d72c3c64a8.webp" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",ROCK ANTENNE <Rock ’n’ Roll>
+https://stream.rockantenne.de/rockandroll/stream/mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_r-sh.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",R.SH
+http://streams.rsh.de/rsh-live/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.rsh.de/files/2022-12/rsh_stream-tile_partymix_0.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",R.SH <Partymix>
+http://streams.rsh.de/rsh-mittmannmix/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.rsh.de/files/streams/rsh_stream-tile_sylt.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",R.SH <auf Sylt>
+http://streams.rsh.de/rsh-sylt/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.rsh.de/files/streams/rsh_stream-tile_gute-laune-hits.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",R.SH <Gute Laune Hits>
+http://streams.rsh.de/gutelaune/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.rsh.de/files/streams/rsh_stream-tile_top40.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",R.SH <Top 40>
+http://streams.rsh.de/rsh-nordparade/mp3-192/
+#EXTINF:-1 tvg-logo="https://images.rsh.de/files/streams/rsh_stream-tile_relax.jpg" tvg-country="DE" tvg-language="de" group-title="Radio – Privat",R.SH <Relax>
+http://streams.rsh.de/relax/mp3-192/
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/alex-berlin.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",ALEX Radio [B]
+http://alex-radio.rosebud-media.de:8000/alex-radio
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_ems-vechte-welle.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",Ems-Vechte-Welle [NI-EL]
+https://live.radio-aktiv.de/evw.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_kielfm.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",Kiel FM [SH-KI]
+https://radio.oksh.de/kielfm.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_luebeck-fm.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",Lübeck FM [SH-HL]
+https://radio.oksh.de/luebeckfm.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/oldenburg-eins.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",oldenburg eins [NI-OL]
+https://oeins.de/oeins
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_os-radio.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",8 [NI-OS]
+https://live.os-radio.de/os-radio.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-aktiv.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",radio aktiv [NI-HM]
+https://live.radio-aktiv.de/r-aktiv.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-enno.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",Radio Enno [TH-NDH]
+https://stream.radio-bf.de/listen/enno/ssl.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-okerwelle.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",Radio Okerwelle [NI-BS]
+http://stream.okerwelle.de/okw.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-okj.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",Radio OKJ [TH-J]
+https://stream.radio-okj.de:8443/okj
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio-weser-tv.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",Radio Weser.TV Bremen [HB-HB]
+http://radiocast-radiowesertv.video-stream-hosting.de:8000/rwtvhb
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio-weser-tv.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",Radio Weser.TV Bremerhaven [HB-BH]
+http://radiocast-radiowesertv.video-stream-hosting.de:8000/rwtvbx
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_radio-zusa.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",Radio ZuSa [NI-UE]
+https://funkturm.zusa.de:8443/mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_srb.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",SRB [TH-SLF]
+http://tbradio.de/srb
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_srb.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",SRB <Rock>
+http://tbradio.de/srb-rock
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_stadtradio-goettingen.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",StadtRadio Göttingen [NI-GÖ]
+http://stream.stadtradio-goettingen.de:8000/stadtradio.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/tide-tv.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",Tide [HH]
+http://streaming.tidenet.de:8000/tide-192.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_wartburg-radio.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",Wartburg-Radio [TH-EA]
+https://stream.radio-bf.de/listen/wartburg_radio/ssl.mp3
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/KLiNG0NE/iptv/refs/heads/main/logos/radio_westküste-fm.de.png" tvg-country="DE" tvg-language="de" group-title="Radio – Bürger/OK",Westküste FM [SH-HEI]
+https://radio.oksh.de/westkuestefm.mp3

@@ -114,6 +114,14 @@ The owner: "have this diagnostic data saved on github with no personal info, jus
 - **Consent:** on by default, with an opt-out in Settings.
 - **Not chosen:** GoatCounter events (counts only, and reading them back needs an API token as a secret); storing in Cloudflare KV (more setup).
 
+## 3i. Fourteen more station lists (2026-12-23)
+The owner asked for radio sources checked the way video's were (overlap with what the radio has, how fresh, whether a browser can play them), named M3UPT for its Portuguese radio, and chose "do all" of the 14 recommended ([conversation record](conversations/2026-12-23-more-station-lists.md)).
+- **Method:** about 100 GitHub repos searched; 20 with real station lists cloned; links compared with every list the radio already uses (junguler, AlonDrilich/Radio Browser, IPRD, Pulham, deroverda, mikepierce); freshness from commits in the last 90 days; playability judged from https share, HLS and codecs (station servers can't be reached from the build sandbox; the in-app tester checks each station).
+- **Added (one collection each):** Portugal (M3UPT), BBC HLS, China FM, Quran and Islamic, RadioBee (India), TBR-BRD (German/European), Nepal, Germany (KLiNG0NE), Brazil, Poland (sarpio), Poland (Fala), Malaysia, Italian visual radio, Russia.
+- **How:** most aren't M3U (JSON, text), so `scripts/collections.mjs` converts them and the site serves the result; committed copies are the fallback, like `curated.json`.
+- **Not added:** AirwaveDB (91 % already here, essentially Radio Browser), eyalev/verified-radio-streams (99 % here, stale), sangre72, JointRadio, music TV from ngrch, xiandial/radio.garden-to-m3u/Codelio/OpenStations (no list file, a tool, an API copy, or small and overlapping).
+- **Caveats:** China's links mostly go through radio.0472.org (may not work everywhere); Nepal is mostly plain http (relay); Italy's are video streams (sound only here); some BBC stations are UK-only; four sources have no licence file (Brazil, sarpio, Fala, Malaysia): the lists are stream addresses with credit, and would come out on a maintainer's request.
+
 ## 4. Implementation and deployment log
 | PR | Decision implemented |
 | --- | --- |
@@ -132,6 +140,7 @@ The owner: "have this diagnostic data saved on github with no personal info, jus
 | [#15](https://github.com/jamalxcode/radio/pull/15) | Merge 1–2-station countries/genres into groups of 6+ with abbreviated names (owner request: shorter lists) |
 | [#16](https://github.com/jamalxcode/radio/pull/16) | Classic interface removed entirely (no `?classic=1`); favorites folded into presets; picker tabs and chips removed; song + artist shown; Knight Rider scanner on the Stations button (owner requests) |
 | [#17](https://github.com/jamalxcode/radio/pull/17) | Picker shows a newly opened list's stations, dropping old filters (owner question about new lists) |
+| 2026-12-23 | Fourteen regional and themed collections added to Curated collections ([conversation record](conversations/2026-12-23-more-station-lists.md)) |
 | 2026-12-22 | Anonymous playback stats collected into `diagnostics/` on GitHub via the relay and ntfy.sh, with an opt-out ([conversation record](conversations/2026-12-22-skips-and-pauses.md)) |
 | 2026-12-22 | Ten fixes for skips and pauses: playback log, buffering through the relay, retry after 2 days, faster growth, 45 s ceiling and a 30 s setting, overlap estimate, lighter links, HLS first, system player on iPhone/iPad, Shaky links ([conversation record](conversations/2026-12-22-skips-and-pauses.md)) |
 | 2026-12-18 | Curated lists: Radio Playlists by genre moved to the maintained copy (AlonDrilich); High-quality streams collection added (owner choice; [conversation record](conversations/2026-12-18-bigger-buffer-and-lists.md)) |

@@ -1,0 +1,85 @@
+#EXTM3U
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Радио России
+https://icecast-vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Вести FM
+https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_128kbps
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Радио Маяк
+https://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Радио Искатель
+https://iskatel.hostingradio.ru:8015/iskatel-128.mp3
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Ретро FM
+https://retro.hostingradio.ru:8043/retro256.mp3
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Радио Энерджи (NRJ)
+https://hls-01-gpm.hostingradio.ru/energyfm7/128/playlist.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Европа Плюс (Europa Plus)
+https://ep256.hostingradio.ru:8052/europaplus256.mp3
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",DFM
+https://dfm.hostingradio.ru/dfm96.aacp
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Новое Радио
+https://icecast-newradio.cdnvideo.ru/newradio3
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Радио Мир
+https://icecast-mirtv.cdnvideo.ru/radio_mir_256
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Дорожное радио
+https://dorognoe.hostingradio.ru/dorognoe_acc
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Радио Ваня
+https://icecast-radiovanya.cdnvideo.ru/radiovanya
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Маруся FM
+https://radio-holding.ru:9433/marusya_default
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Русское радио
+https://rusradio.hostingradio.ru/rusradio96.aacp
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Авторадио
+https://hls-01-gpm.hostingradio.ru/avtoradio7/128/playlist.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Детское радио
+https://hls-01-gpm.hostingradio.ru/detifm495/128/playlist.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Юмор FM
+https://hls-01-gpm.hostingradio.ru/humorfm7/128/playlist.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Радио Шансон
+https://hls-01-chanson.hostingradio.ru/chanson/112/playlist.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Радио 7 на семи холмах
+https://hls-01-radio7.emgsound.ru/13/112/playlist.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Радио Дача
+http://microit.n340.com:9000/VgMv0WV17ZVx1uuo_12_dacha_128_reg_1093
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Love Radio
+http://microit.n340.com:9000/VgMv0WV17ZVx1uuo_12_love_64_reg_44
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Хорошее радио
+https://hr.amgradio.ru/Horoshee
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (Pop)
+https://abs.zaycev.fm/pop256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (Disco)
+https://abs.zaycev.fm/disco256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (Club)
+https://abs.zaycev.fm/club256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (NewRock)
+https://abs.zaycev.fm/rock256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (RnB)
+https://abs.zaycev.fm/rnb256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (Шансон)
+https://abs.zaycev.fm/shanson256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (Rus)
+https://abs.zaycev.fm/rus256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (Relax)
+https://abs.zaycev.fm/relax256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (Зайчата)
+https://abs.zaycev.fm/zaychata256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (K-Pop)
+https://abs.zaycev.fm/kpop256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (Rap)
+https://abs.zaycev.fm/rap256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (Metal)
+https://abs.zaycev.fm/metal256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (Bass)
+https://abs.zaycev.fm/bass256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (Love)
+https://abs.zaycev.fm/love256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (RuRock)
+https://abs.zaycev.fm/rurock256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (Folk)
+https://abs.zaycev.fm/folk256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Зайцев FM (Classic)
+https://abs.zaycev.fm/classic256k
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",РадиоКанск
+https://azura-cast.radiokansk.ru/public/radiokansk/playlist.m3u
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Красноярск - Главный
+https://streamer01.1028.fm:8443/arstream
+#EXTINF:-1 tvg-country="RU" tvg-language="Russian",Радио 99.1 FM
+https://online.99-1.ru/hls/live.m3u8

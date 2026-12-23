@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:00:00.000Z",
+ "updated": "2026-12-23T00:00:00.000Z",
  "groups": [
   {
    "id": "iprd",
@@ -2032,6 +2032,188 @@
      "url": "https://raw.githubusercontent.com/Pulham/Internet-Radio-HQ-URL-playlists/main/Radio%20Stations.m3u"
     }
    ]
+  },
+  {
+   "id": "pt",
+   "name": "Portugal · official radio (M3UPT)",
+   "home": "https://github.com/LITUATUI/M3UPT",
+   "blurb": "The public and official Portuguese stations from M3UPT (RTP Antena 1, 2 and 3, Renascença, Rádio Comercial, TSF and regional ones), many as HLS. Updated almost daily.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/pt.m3u"
+    }
+   ],
+   "stations": 85
+  },
+  {
+   "id": "bbc",
+   "name": "BBC and more · HLS streams",
+   "home": "https://github.com/guidcruncher/radio-streams",
+   "blurb": "BBC national, local and World Service radio as HLS streams with logos, plus a few others. Some BBC stations only play in the UK.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/bbc.m3u"
+    }
+   ],
+   "stations": 59
+  },
+  {
+   "id": "cn",
+   "name": "China · FM radio",
+   "home": "https://github.com/fanmingming/live",
+   "blurb": "About 770 Chinese radio stations (national CNR channels and every province) with logos, updated daily. Most links go through radio.0472.org, which may not work in every country.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/cn.m3u"
+    }
+   ],
+   "stations": 771
+  },
+  {
+   "id": "quran",
+   "name": "Quran and Islamic radio",
+   "home": "https://github.com/uthumany/islamic-radio-api",
+   "blurb": "About 190 Quran recitation and Islamic stations from Egypt, Saudi Arabia and around the world, each with several quality levels (the best first).",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/quran.m3u"
+    }
+   ],
+   "stations": 192
+  },
+  {
+   "id": "bee",
+   "name": "RadioBee · India and South Asia",
+   "home": "https://github.com/actionanand/radio-bee-data",
+   "blurb": "About 400 stations, most of them Indian (All India Radio / Akashvani regional stations, private FM) plus Sri Lanka, the Gulf and the diaspora. Very actively maintained.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/bee.m3u"
+    }
+   ],
+   "stations": 405
+  },
+  {
+   "id": "tbr",
+   "name": "German and European stations (TBR-BRD)",
+   "home": "https://github.com/TBR-BRD/radiostations",
+   "blurb": "About 300 stations shared by a German radio app, grouped by broadcaster: public and private German radio and European favourites.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/tbr.m3u"
+    }
+   ],
+   "stations": 296
+  },
+  {
+   "id": "np",
+   "name": "Nepal · FM radio",
+   "home": "https://github.com/sandeshpanta/nepali-radio-list",
+   "blurb": "About 230 Nepali FM stations by province, checked regularly. Most are plain-HTTP streams, so they play through the relay.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/np.m3u"
+    }
+   ],
+   "stations": 234
+  },
+  {
+   "id": "de",
+   "name": "Germany · public, private and community radio",
+   "home": "https://github.com/KLiNG0NE/iptv",
+   "blurb": "About 280 German stations: ARD public radio, private stations, free radios and citizen (Bürger) radio, with logos.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/de.m3u"
+    }
+   ],
+   "stations": 277
+  },
+  {
+   "id": "br",
+   "name": "Brazil · rádios brasileiras",
+   "home": "https://github.com/CarlosGabriel4455/R-dios-Brasileiras-",
+   "blurb": "About 1,360 Brazilian stations from all over the country, with logos.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/br.m3u"
+    }
+   ],
+   "stations": 1376
+  },
+  {
+   "id": "pl",
+   "name": "Poland and more · checked stations",
+   "home": "https://github.com/sarpio/InternetRadio",
+   "blurb": "About 1,300 stations picked from Radio Browser and checked one by one, Polish first, then grouped by style.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/pl.m3u"
+    }
+   ],
+   "stations": 1339
+  },
+  {
+   "id": "fala",
+   "name": "Poland · Fala app stations",
+   "home": "https://github.com/rblaszcz/fala-stations",
+   "blurb": "About 400 stations from the Fala radio app, mostly Polish, with genres, logos and several links per station. Updated daily.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/fala.m3u"
+    }
+   ],
+   "stations": 400
+  },
+  {
+   "id": "my",
+   "name": "Malaysia · radio",
+   "home": "https://github.com/amirehwan21/car-radio-stations",
+   "blurb": "About 90 Malaysian stations (Era, Hitz, Sinar, Suria, RTM and more), checked every week, with backup links.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/my.m3u"
+    }
+   ],
+   "stations": 89
+  },
+  {
+   "id": "it",
+   "name": "Italy · visual radio",
+   "home": "https://github.com/xN1ckuz/OpenIPTVItaly",
+   "blurb": "Italian stations that broadcast with pictures (RTL 102.5, Radio Italia, Deejay, RDS and more) as HLS. The sound plays here; the picture isn't shown.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/it.m3u"
+    }
+   ],
+   "stations": 18
+  },
+  {
+   "id": "ru",
+   "name": "Russia · radio (updated daily)",
+   "home": "https://github.com/semandrr/internet-radio-ru",
+   "blurb": "About 40 major Russian stations, checked and updated automatically every day.",
+   "items": [
+    {
+     "name": "All stations",
+     "url": "lists/collections/ru.m3u"
+    }
+   ],
+   "stations": 42
   }
  ]
 }

@@ -2,7 +2,7 @@
 // in the Add-list dialog. Each entry is a playlist the browser can load directly (GitHub raw and
 // GitHub Pages allow it). Run by the daily GitHub Action after mirror-lists.mjs.
 //   node scripts/curated.mjs
-import { writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 
 const UA = { 'user-agent': 'radio.sala.company curated-lists' };
 const get = async (url) => { const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(60_000) }); if (!r.ok) throw new Error(`HTTP ${r.status} ${url}`); return r; };
@@ -82,5 +82,9 @@ try {
 
 // The committed curated.json is the fallback: only replace it when every collection answered.
 const EXPECTED = 5;
-if (groups.length === EXPECTED) await writeFile('lists/curated.json', JSON.stringify({ updated: new Date().toISOString(), groups }, null, 1) + '\n');
+// Regional and themed collections converted by scripts/collections.mjs (served from this site, committed as a fallback).
+let extra = [];
+try { extra = JSON.parse(await readFile('lists/collections/groups.json', 'utf8')).groups; console.log(`ok   collections: ${extra.length}`); }
+catch (e) { console.error('fail collections:', e.message); }
+if (groups.length === EXPECTED) await writeFile('lists/curated.json', JSON.stringify({ updated: new Date().toISOString(), groups: [...groups, ...extra] }, null, 1) + '\n');
 else { console.error(`only ${groups.length}/${EXPECTED} collections answered; keeping the committed catalogue`); process.exit(1); }
