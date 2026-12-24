@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T19:15:46.574Z",
+ "updated": "2026-12-24T00:44:38.696Z",
  "first": "2026-12-23",
  "overall": {
-  "sessions": 2,
-  "played": 2,
+  "sessions": 3,
+  "played": 3,
   "failedToStart": 0,
-  "listenHours": 0.8,
-  "avgStartSec": 2.8,
+  "listenHours": 1.5,
+  "avgStartSec": 3.4,
   "silenceSecPerHour": 0,
   "stallsPerHour": 0,
   "dropsPerHour": 0,
@@ -21,11 +21,11 @@
   "lighterLinks": 0
  },
  "last30Days": {
-  "sessions": 2,
-  "played": 2,
+  "sessions": 3,
+  "played": 3,
   "failedToStart": 0,
-  "listenHours": 0.8,
-  "avgStartSec": 2.8,
+  "listenHours": 1.5,
+  "avgStartSec": 3.4,
   "silenceSecPerHour": 0,
   "stallsPerHour": 0,
   "dropsPerHour": 0,
@@ -41,11 +41,11 @@
   "by": {
    "engine": {
     "browser": {
-     "sessions": 2,
-     "played": 2,
+     "sessions": 3,
+     "played": 3,
      "failedToStart": 0,
-     "listenHours": 0.8,
-     "avgStartSec": 2.8,
+     "listenHours": 1.5,
+     "avgStartSec": 3.4,
      "silenceSecPerHour": 0,
      "stallsPerHour": 0,
      "dropsPerHour": 0,
@@ -62,11 +62,11 @@
    },
    "browser": {
     "Safari": {
-     "sessions": 2,
-     "played": 2,
+     "sessions": 3,
+     "played": 3,
      "failedToStart": 0,
-     "listenHours": 0.8,
-     "avgStartSec": 2.8,
+     "listenHours": 1.5,
+     "avgStartSec": 3.4,
      "silenceSecPerHour": 0,
      "stallsPerHour": 0,
      "dropsPerHour": 0,
@@ -83,11 +83,11 @@
    },
    "os": {
     "iOS (phone)": {
-     "sessions": 2,
-     "played": 2,
+     "sessions": 3,
+     "played": 3,
      "failedToStart": 0,
-     "listenHours": 0.8,
-     "avgStartSec": 2.8,
+     "listenHours": 1.5,
+     "avgStartSec": 3.4,
      "silenceSecPerHour": 0,
      "stallsPerHour": 0,
      "dropsPerHour": 0,
@@ -104,11 +104,11 @@
    },
    "network": {
     "(unknown)": {
-     "sessions": 2,
-     "played": 2,
+     "sessions": 3,
+     "played": 3,
      "failedToStart": 0,
-     "listenHours": 0.8,
-     "avgStartSec": 2.8,
+     "listenHours": 1.5,
+     "avgStartSec": 3.4,
      "silenceSecPerHour": 0,
      "stallsPerHour": 0,
      "dropsPerHour": 0,
@@ -125,11 +125,11 @@
    },
    "bufferSetting": {
     "20 s": {
-     "sessions": 2,
-     "played": 2,
+     "sessions": 3,
+     "played": 3,
      "failedToStart": 0,
-     "listenHours": 0.8,
-     "avgStartSec": 2.8,
+     "listenHours": 1.5,
+     "avgStartSec": 3.4,
      "silenceSecPerHour": 0,
      "stallsPerHour": 0,
      "dropsPerHour": 0,
@@ -145,6 +145,25 @@
     }
    },
    "bitrate": {
+    "(unknown)": {
+     "sessions": 1,
+     "played": 1,
+     "failedToStart": 0,
+     "listenHours": 0.8,
+     "avgStartSec": 4.7,
+     "silenceSecPerHour": 0,
+     "stallsPerHour": 0,
+     "dropsPerHour": 0,
+     "reconnects": 0,
+     "overlap": {
+      "found": 0,
+      "estimated": 0,
+      "gap": 0,
+      "none": 0
+     },
+     "switches": 0,
+     "lighterLinks": 0
+    },
     "128 kbps": {
      "sessions": 1,
      "played": 1,
@@ -186,11 +205,11 @@
    },
    "whyNotBuffered": {
     "iphone/ipad": {
-     "sessions": 2,
-     "played": 2,
+     "sessions": 3,
+     "played": 3,
      "failedToStart": 0,
-     "listenHours": 0.8,
-     "avgStartSec": 2.8,
+     "listenHours": 1.5,
+     "avgStartSec": 3.4,
      "silenceSecPerHour": 0,
      "stallsPerHour": 0,
      "dropsPerHour": 0,
@@ -208,11 +227,11 @@
    "failure": {},
    "version": {
     "player v35": {
-     "sessions": 2,
-     "played": 2,
+     "sessions": 3,
+     "played": 3,
      "failedToStart": 0,
-     "listenHours": 0.8,
-     "avgStartSec": 2.8,
+     "listenHours": 1.5,
+     "avgStartSec": 3.4,
      "silenceSecPerHour": 0,
      "stallsPerHour": 0,
      "dropsPerHour": 0,
@@ -232,11 +251,11 @@
  "allTime": {
   "engine": {
    "browser": {
-    "sessions": 2,
-    "played": 2,
+    "sessions": 3,
+    "played": 3,
     "failedToStart": 0,
-    "listenHours": 0.8,
-    "avgStartSec": 2.8,
+    "listenHours": 1.5,
+    "avgStartSec": 3.4,
     "silenceSecPerHour": 0,
     "stallsPerHour": 0,
     "dropsPerHour": 0,
@@ -253,11 +272,11 @@
   },
   "browser": {
    "Safari": {
-    "sessions": 2,
-    "played": 2,
+    "sessions": 3,
+    "played": 3,
     "failedToStart": 0,
-    "listenHours": 0.8,
-    "avgStartSec": 2.8,
+    "listenHours": 1.5,
+    "avgStartSec": 3.4,
     "silenceSecPerHour": 0,
     "stallsPerHour": 0,
     "dropsPerHour": 0,
@@ -274,11 +293,11 @@
   },
   "os": {
    "iOS (phone)": {
-    "sessions": 2,
-    "played": 2,
+    "sessions": 3,
+    "played": 3,
     "failedToStart": 0,
-    "listenHours": 0.8,
-    "avgStartSec": 2.8,
+    "listenHours": 1.5,
+    "avgStartSec": 3.4,
     "silenceSecPerHour": 0,
     "stallsPerHour": 0,
     "dropsPerHour": 0,
@@ -295,11 +314,11 @@
   },
   "network": {
    "(unknown)": {
-    "sessions": 2,
-    "played": 2,
+    "sessions": 3,
+    "played": 3,
     "failedToStart": 0,
-    "listenHours": 0.8,
-    "avgStartSec": 2.8,
+    "listenHours": 1.5,
+    "avgStartSec": 3.4,
     "silenceSecPerHour": 0,
     "stallsPerHour": 0,
     "dropsPerHour": 0,
@@ -316,11 +335,11 @@
   },
   "bufferSetting": {
    "20 s": {
-    "sessions": 2,
-    "played": 2,
+    "sessions": 3,
+    "played": 3,
     "failedToStart": 0,
-    "listenHours": 0.8,
-    "avgStartSec": 2.8,
+    "listenHours": 1.5,
+    "avgStartSec": 3.4,
     "silenceSecPerHour": 0,
     "stallsPerHour": 0,
     "dropsPerHour": 0,
@@ -336,6 +355,25 @@
    }
   },
   "bitrate": {
+   "(unknown)": {
+    "sessions": 1,
+    "played": 1,
+    "failedToStart": 0,
+    "listenHours": 0.8,
+    "avgStartSec": 4.7,
+    "silenceSecPerHour": 0,
+    "stallsPerHour": 0,
+    "dropsPerHour": 0,
+    "reconnects": 0,
+    "overlap": {
+     "found": 0,
+     "estimated": 0,
+     "gap": 0,
+     "none": 0
+    },
+    "switches": 0,
+    "lighterLinks": 0
+   },
    "128 kbps": {
     "sessions": 1,
     "played": 1,
@@ -377,11 +415,11 @@
   },
   "whyNotBuffered": {
    "iphone/ipad": {
-    "sessions": 2,
-    "played": 2,
+    "sessions": 3,
+    "played": 3,
     "failedToStart": 0,
-    "listenHours": 0.8,
-    "avgStartSec": 2.8,
+    "listenHours": 1.5,
+    "avgStartSec": 3.4,
     "silenceSecPerHour": 0,
     "stallsPerHour": 0,
     "dropsPerHour": 0,
@@ -399,11 +437,11 @@
   "failure": {},
   "version": {
    "player v35": {
-    "sessions": 2,
-    "played": 2,
+    "sessions": 3,
+    "played": 3,
     "failedToStart": 0,
-    "listenHours": 0.8,
-    "avgStartSec": 2.8,
+    "listenHours": 1.5,
+    "avgStartSec": 3.4,
     "silenceSecPerHour": 0,
     "stallsPerHour": 0,
     "dropsPerHour": 0,
